@@ -2,8 +2,8 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.632-PRO
-  Description: Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons
+  Version: v5.4.633-PRO
+  Description: Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch
   ==================================================
 -->
 <!--
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.633 / 2026-11-29 / Super Grok（土台は v5.4.632）
+    追加: 鑑賞の空を、無限遠と半径80mで切り替える。初期値は無限遠。絵の読み直しはしない。無限遠は深度を一番奥に固定する。
 
   v5.4.632 / 2026-11-29 / Super Grok（土台は v5.4.631）
     追加: 鑑賞の各見出しの先頭に、項目ごとの印。藍の角丸に、紙色の線。
@@ -1394,7 +1397,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.632</title>
+  <title>VRM Color Editor - v5.4.633</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3037,7 +3040,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.632</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.633</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -4340,6 +4343,11 @@
           <p id="watchCamStatus" class="watch-note">自動カメラはオフです。</p>
           <button type="button" id="watchCamOpen">カメラ制御</button>
           <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16.5h18"/><path d="M6 16.5a6 6 0 0 1 12 0"/><path d="M12 5.5v2M7.2 8.2l1.2 1.2M16.8 8.2 15.6 9.4"/></svg></span>空</h4>
+          <div class="watch-choice">
+            <button type="button" id="watchSkyInfinite" aria-pressed="true">無限遠</button>
+            <button type="button" id="watchSkyFinite" aria-pressed="false">半径80m</button>
+          </div>
+          <p class="watch-note">無限遠は、空を一番奥に描きます。シーンの大きさに左右されません。半径80mは、これまでの球です。切り替えで空の絵は読み直しません。</p>
           <p class="watch-note">Poly Haven の HDRI を、全天周の空として貼ります。CC0 です。モデルのライトは変えません。鑑賞中は、ステージのGLBだけこの空を映します。強さは空の明るさです。回転は背景だけで、映り込みは回りません。追加で一覧を開きます。上段は samples の空です。選ぶと一覧は閉じ、ここにサムネールだけが残ります。削除は、空とサムネールを外します。1k が標準です。鑑賞を出ると画面からは外し、もう一度入ると戻します。シーンのJSONには入りません。</p>
           <div id="watchSkyPick">
             <img id="watchSkyPickImg" alt="" hidden>
@@ -4920,7 +4928,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.632';
+    const APP_VERSION = 'v5.4.633';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -39359,15 +39367,19 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           saturationDown: { value: 1 },
           alphaDown: { value: 1 },
           yaw: { value: 0 },
-          displayOut: { value: 1 }
+          displayOut: { value: 1 },
+          infinite: { value: 1 }
         },
         side: THREE.BackSide,
         depthWrite: false,
+        depthTest: false,
         transparent: false,
-        vertexShader: 'varying vec3 vDir; void main(){ vec4 wp = modelMatrix * vec4(position, 1.0); vDir = wp.xyz - cameraPosition; gl_Position = projectionMatrix * viewMatrix * wp; }',
+        vertexShader: 'varying vec3 vDir; uniform float infinite; void main(){ vec4 wp = modelMatrix * vec4(position, 1.0); vDir = wp.xyz - cameraPosition; vec4 clip = projectionMatrix * viewMatrix * wp; if (infinite > 0.5) clip.z = clip.w; gl_Position = clip; }',
         fragmentShader: 'uniform sampler2D map; uniform float exposure; uniform float contrast; uniform float saturation; uniform float alpha; uniform float split; uniform float exposureUp; uniform float contrastUp; uniform float saturationUp; uniform float alphaUp; uniform float exposureDown; uniform float contrastDown; uniform float saturationDown; uniform float alphaDown; uniform float yaw; uniform float displayOut; varying vec3 vDir; void main(){ vec3 d = normalize(vDir); float c = cos(yaw); float s = sin(yaw); float x = c * d.x + s * d.z; float z = -s * d.x + c * d.z; float u = atan(z, x) * 0.15915494309 + 0.5; float v = asin(clamp(d.y, -1.0, 1.0)) * 0.31830988618 + 0.5; float up = smoothstep(-0.02, 0.02, d.y); float expV = mix(exposure, mix(exposureDown, exposureUp, up), split); float conV = mix(contrast, mix(contrastDown, contrastUp, up), split); float satV = mix(saturation, mix(saturationDown, saturationUp, up), split); float alpV = mix(alpha, mix(alphaDown, alphaUp, up), split); float pole = smoothstep(0.55, 0.98, abs(d.y)); float u2 = mix(u, 0.5, pole); vec3 col = texture2D(map, vec2(u2, v), pole * 6.0).rgb * expV; col = col / (col + vec3(1.0)); col = pow(max(col, vec3(0.0)), vec3(0.454545)); col = clamp((col - vec3(0.5)) * conV + vec3(0.5), 0.0, 1.0); float luma = dot(col, vec3(0.2126, 0.7152, 0.0722)); col = clamp(mix(vec3(luma), col, satV), 0.0, 1.0); if (displayOut < 0.5) col = mix(col * 0.0773993808, pow((col + vec3(0.055)) * 0.9478672986, vec3(2.4)), step(vec3(0.04045), col)); gl_FragColor = vec4(col, alpV); }'
       });
-      const mesh = new THREE.Mesh(new THREE.SphereGeometry(80, 48, 24), mat);
+      const mesh = new THREE.Mesh(new THREE.BoxGeometry(1, 1, 1), mat);
+      mesh.userData.geoInfinite = mesh.geometry;
+      mesh.userData.geoFinite = new THREE.SphereGeometry(80, 48, 24);
       mesh.frustumCulled = false;
       mesh.renderOrder = -10;
       mesh.raycast = function () {};
@@ -41199,6 +41211,24 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const skyQuery = document.getElementById('watchSkyQuery');
       if (skyList) skyList.addEventListener('click', () => { watchSkyOpenCatalog(); });
       if (skyClear) skyClear.addEventListener('click', () => { watchSkyClear(); });
+      function watchSkyApplyMode(infinite) {
+        const mesh = watchSkyEnsure();
+        const on = !!infinite;
+        if (mesh.userData.geoInfinite && mesh.userData.geoFinite) {
+          mesh.geometry = on ? mesh.userData.geoInfinite : mesh.userData.geoFinite;
+        }
+        if (mesh.material && mesh.material.uniforms && mesh.material.uniforms.infinite) {
+          mesh.material.uniforms.infinite.value = on ? 1 : 0;
+        }
+        const farBtn = document.getElementById('watchSkyInfinite');
+        const nearBtn = document.getElementById('watchSkyFinite');
+        if (farBtn) farBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        if (nearBtn) nearBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      }
+      const skyInfinite = document.getElementById('watchSkyInfinite');
+      const skyFinite = document.getElementById('watchSkyFinite');
+      if (skyInfinite) skyInfinite.addEventListener('click', () => { watchSkyApplyMode(true); });
+      if (skyFinite) skyFinite.addEventListener('click', () => { watchSkyApplyMode(false); });
       const skyFile = document.getElementById('watchSkyFile');
       if (skyFile) skyFile.addEventListener('change', () => {
         const file = skyFile.files && skyFile.files[0];
