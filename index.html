@@ -2,8 +2,8 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.628-PRO
-  Description: Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs
+  Version: v5.4.629-PRO
+  Description: Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs
   ==================================================
 -->
 <!--
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.629 / 2026-11-29 / Super Grok（土台は v5.4.628）
+    追加: 空の一覧の上段に、samples の空をサムネールで出す。押すと HDR/samples-HDR-thumbs の JPEG を見せ、同じ名前の HDR を空に貼る。
 
   v5.4.628 / 2026-11-28 / Super Grok（土台は v5.4.627）
     追加: samples の GLB に GLB/black_cat_loaf_tap_v2.glb と GLB/tabby_bobtail_scratching_v8.glb。
@@ -1382,7 +1385,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.628</title>
+  <title>VRM Color Editor - v5.4.629</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -2272,16 +2275,17 @@
     #vrmaWatchWin .watch-check { flex-direction: row; align-items: center; gap: 8px; }
     #vrmaWatchWin .watch-card { border: 1px solid #3a3a44; border-radius: 8px; padding: 8px 8px 2px; margin: 0 0 8px; }
     #vrmaWatchWin .watch-card-title { font-size: 13px; color: #fff; margin: 0 0 8px; }
-    #watchSkyGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 6px; margin: 0; }
-    #watchSkyGrid.is-busy button { pointer-events: none; opacity: 0.4; }
-    #watchSkyGrid button.is-wait { opacity: 1; outline: 2px solid #ffe082; }
+    #watchSkyGrid, #watchSkySampleGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 6px; margin: 0; }
+    #watchSkySampleGrid { margin: 0 0 12px; }
+    #watchSkyGrid.is-busy button, #watchSkySampleGrid.is-busy button { pointer-events: none; opacity: 0.4; }
+    #watchSkyGrid button.is-wait, #watchSkySampleGrid button.is-wait { opacity: 1; outline: 2px solid #ffe082; }
     #watchSkyWait { height: 8px; background: #2a2a32; border-radius: 4px; overflow: hidden; margin: 0 0 8px; }
     #watchSkyWait[hidden] { display: none !important; }
     #watchSkyWaitFill { height: 100%; width: 0%; background: #ffe082; }
     #watchSkyStatus.is-wait, #watchSkyFloatStatus.is-wait { color: #ffe082; font-size: 13px; }
-    #watchSkyGrid button { padding: 0; border: 1px solid #3a3a44; background: #14181c; color: #d5dde3; cursor: pointer; text-align: left; }
-    #watchSkyGrid img { width: 100%; aspect-ratio: 2 / 1; height: auto; object-fit: cover; object-position: center top; display: block; background: #111; }
-    #watchSkyGrid span { display: block; padding: 4px 4px 5px; font-size: 10px; line-height: 1.3; }
+    #watchSkyGrid button, #watchSkySampleGrid button { padding: 0; border: 1px solid #3a3a44; background: #14181c; color: #d5dde3; cursor: pointer; text-align: left; }
+    #watchSkyGrid img, #watchSkySampleGrid img { width: 100%; aspect-ratio: 2 / 1; height: auto; object-fit: cover; object-position: center top; display: block; background: #111; }
+    #watchSkyGrid span, #watchSkySampleGrid span { display: block; padding: 4px 4px 5px; font-size: 10px; line-height: 1.3; }
     #watchSkySplitRows[hidden] { display: none !important; }
     #watchSkyPickImg { width: 100%; aspect-ratio: 2 / 1; height: auto; object-fit: cover; object-position: center top; display: block; border-radius: 6px; background: #111; border: 1px solid #3a3a44; }
     #watchSkyPickImg[hidden] { display: none !important; }
@@ -3015,7 +3019,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.628</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.629</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -4318,7 +4322,7 @@
           <p id="watchCamStatus" class="watch-note">自動カメラはオフです。</p>
           <button type="button" id="watchCamOpen">カメラ制御</button>
           <h4>空</h4>
-          <p class="watch-note">Poly Haven の HDRI を、全天周の空として貼ります。CC0 です。モデルのライトは変えません。鑑賞中は、ステージのGLBだけこの空を映します。強さは空の明るさです。回転は背景だけで、映り込みは回りません。追加で一覧を開きます。選ぶと一覧は閉じ、ここにサムネールだけが残ります。削除は、空とサムネールを外します。1k が標準です。鑑賞を出ると画面からは外し、もう一度入ると戻します。シーンのJSONには入りません。</p>
+          <p class="watch-note">Poly Haven の HDRI を、全天周の空として貼ります。CC0 です。モデルのライトは変えません。鑑賞中は、ステージのGLBだけこの空を映します。強さは空の明るさです。回転は背景だけで、映り込みは回りません。追加で一覧を開きます。上段は samples の空です。選ぶと一覧は閉じ、ここにサムネールだけが残ります。削除は、空とサムネールを外します。1k が標準です。鑑賞を出ると画面からは外し、もう一度入ると戻します。シーンのJSONには入りません。</p>
           <div id="watchSkyPick">
             <img id="watchSkyPickImg" alt="" hidden>
             <p id="watchSkyPickName" class="watch-note">未選択</p>
@@ -4465,6 +4469,8 @@
           <span class="vce-float-title">空の一覧</span>
         </div>
         <div class="vce-float-body" id="watchSkyBody">
+          <p id="watchSkySampleLabel" class="watch-note">samples の空</p>
+          <div id="watchSkySampleGrid"></div>
           <label class="watch-row">名前で探す<input id="watchSkyQuery" type="text" maxlength="80" spellcheck="false" autocomplete="off" placeholder="sunset, night, studio"></label>
           <p id="watchSkyFloatStatus" class="watch-note"></p>
           <div id="watchSkyFloatWait">
@@ -4894,7 +4900,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.628';
+    const APP_VERSION = 'v5.4.629';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -39267,7 +39273,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (img) {
         img.hidden = false;
         img.alt = rec.name || rec.id;
-        img.src = watchSkyThumbUrl(rec.id);
+        img.src = rec.thumb || watchSkyThumbUrl(rec.id);
       }
       if (label) label.textContent = rec.name || rec.id;
     }
@@ -39281,20 +39287,24 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (!watchSkyBusy) watchSkyParkWait('float');
       win.hidden = false;
       if (typeof raiseFloat === 'function') raiseFloat(win);
+      try { watchSkyRenderSamples(); } catch (_) {}
       watchSkyLoadCatalog();
     }
     function watchSkySetWait(on, btn) {
-      const grid = document.getElementById('watchSkyGrid');
       const bar = document.getElementById('watchSkyWait');
       const fill = document.getElementById('watchSkyWaitFill');
       const st = document.getElementById('watchSkyStatus');
       const listBtn = document.getElementById('watchSkyList');
-      if (grid) grid.classList.toggle('is-busy', !!on);
+      ['watchSkyGrid', 'watchSkySampleGrid'].forEach((id) => {
+        const grid = document.getElementById(id);
+        if (!grid) return;
+        grid.classList.toggle('is-busy', !!on);
+        if (!on) grid.querySelectorAll('button.is-wait').forEach((b) => b.classList.remove('is-wait'));
+      });
       if (bar) bar.hidden = !on;
       if (!on && fill) fill.style.width = '0%';
       if (st) st.classList.toggle('is-wait', !!on);
       if (listBtn) listBtn.disabled = !!on;
-      if (grid) grid.querySelectorAll('button.is-wait').forEach((b) => b.classList.remove('is-wait'));
       if (on && btn) btn.classList.add('is-wait');
     }
     function watchSkyProgress(got, total) {
@@ -39491,10 +39501,68 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       watchSkyShowPick(null);
       watchSkyParkWait('float');
     }
+    function watchSkySampleEntries() {
+      let pack = { kind: 'file', items: [] };
+      try { pack = samplesCatalog(); } catch (_) {}
+      const q = String((document.getElementById('watchSkyQuery') || {}).value || '').trim().toLowerCase();
+      const terms = q.split(/\s+/).filter(Boolean);
+      const rows = [];
+      (pack.items || []).forEach((item) => {
+        if (!item || item.kind !== 'hdr' || !item.url || !item.name) return;
+        if (terms.some((term) => String(item.name).toLowerCase().indexOf(term) < 0)) return;
+        const cut = item.url.lastIndexOf('/') + 1;
+        const thumbName = String(item.name).replace(/\.hdr$/i, '.jpg');
+        rows.push({
+          kind: 'hdr',
+          name: item.name,
+          url: item.url,
+          thumb: item.url.slice(0, cut) + 'samples-HDR-thumbs/' + encodeURIComponent(thumbName)
+        });
+      });
+      return { kind: pack.kind, rows: rows };
+    }
+    function watchSkyRenderSamples() {
+      const grid = document.getElementById('watchSkySampleGrid');
+      const label = document.getElementById('watchSkySampleLabel');
+      if (!grid) return;
+      const pack = watchSkySampleEntries();
+      grid.replaceChildren();
+      if (label) {
+        label.textContent = pack.kind === 'file'
+          ? '手元のファイルでは samples の空は出ません。'
+          : (pack.rows.length ? 'samples の空' : 'samples の空はありません。');
+      }
+      pack.rows.forEach((item) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.title = item.name;
+        const img = document.createElement('img');
+        img.alt = '';
+        img.loading = 'lazy';
+        img.src = item.thumb;
+        const span = document.createElement('span');
+        span.textContent = item.name.replace(/\.hdr$/i, '');
+        btn.appendChild(img);
+        btn.appendChild(span);
+        btn.addEventListener('click', () => {
+          if (watchSkyBusy) {
+            watchSkyStatus('まだ空を読んでいます。画面に出るまで、もう押さないでください。', 'panel');
+            return;
+          }
+          grid.querySelectorAll('button.is-wait').forEach((b) => b.classList.remove('is-wait'));
+          btn.classList.add('is-wait');
+          watchSkyShowPick({ id: item.name, name: item.name, thumb: item.thumb });
+          watchSkyCloseCatalog();
+          samplesLoad(item);
+        });
+        grid.appendChild(btn);
+      });
+    }
     function watchSkyRenderList() {
       const grid = document.getElementById('watchSkyGrid');
       if (!grid) return;
       grid.replaceChildren();
+      try { watchSkyRenderSamples(); } catch (_) {}
       const cat = watchSkyCatalog;
       if (!cat) return;
       const q = String((document.getElementById('watchSkyQuery') || {}).value || '').trim().toLowerCase();
@@ -39523,7 +39591,11 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         btn.addEventListener('click', () => { watchSkyApply(row.id, row.name, btn); });
         grid.appendChild(btn);
       });
-      watchSkyStatus(shown.length ? (shown.length + ' 件を表示しています。名前を押すと空に貼ります。') : '当てはまる空がありません。', 'float');
+      const sampleGrid = document.getElementById('watchSkySampleGrid');
+      const sampleCount = sampleGrid ? sampleGrid.children.length : 0;
+      if (!shown.length && !sampleCount) watchSkyStatus('当てはまる空がありません。', 'float');
+      else if (!shown.length) watchSkyStatus('Poly Haven には当てはまる空がありません。', 'float');
+      else watchSkyStatus(shown.length + ' 件を表示しています。名前を押すと空に貼ります。', 'float');
     }
     async function watchSkyLoadCatalog() {
       if (watchSkyCatalog) {
@@ -39647,11 +39719,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         watchSkyTex = tex;
         sky.material.uniforms.map.value = tex;
         watchSkyAttach();
-        watchSkyShown = { id: name || url, name: name || url };
+        watchSkyShown = { id: name || url, name: name || url, thumb: (opt && opt.thumb) || '' };
         watchSkyStatus((name || '空') + ' を空に貼りました。', 'panel');
       } catch (err) {
         if (token !== watchSkyToken) return;
         console.error(err);
+        watchSkyShowPick(watchSkyShown);
         watchSkyStatus('この空を読めませんでした。', 'panel');
       } finally {
         window.clearTimeout(kill);
@@ -41111,7 +41184,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         skyFile.value = '';
         if (file) watchSkyFromFile(file);
       });
-      if (skyQuery) skyQuery.addEventListener('input', () => { if (watchSkyCatalog) watchSkyRenderList(); });
+      if (skyQuery) skyQuery.addEventListener('input', () => {
+        try { watchSkyRenderSamples(); } catch (_) {}
+        if (watchSkyCatalog) watchSkyRenderList();
+      });
       const showGrid = document.getElementById('watchShowGrid');
       if (showGrid) showGrid.addEventListener('change', () => { try { syncVrmaStageGrid(); } catch (_) {} });
       const skySplit = document.getElementById('watchSkySplit');
@@ -41793,7 +41869,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function samplesApply(item, buf) {
       if (item.kind === 'hdr') {
         const url = URL.createObjectURL(new Blob([buf]));
-        return Promise.resolve(watchSkyFromUrl(url, item.name, { quiet: true })).finally(() => URL.revokeObjectURL(url));
+        return Promise.resolve(watchSkyFromUrl(url, item.name, { quiet: true, thumb: item.thumb || '' })).finally(() => URL.revokeObjectURL(url));
       }
       if (item.kind === 'vrma') {
         showVrmaFileOption(item.name);
