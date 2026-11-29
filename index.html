@@ -2,8 +2,8 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.631-PRO
-  Description: Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies
+  Version: v5.4.632-PRO
+  Description: Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons
   ==================================================
 -->
 <!--
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.632 / 2026-11-29 / Super Grok（土台は v5.4.631）
+    追加: 鑑賞の各見出しの先頭に、項目ごとの印。藍の角丸に、紙色の線。
 
   v5.4.631 / 2026-11-29 / Super Grok（土台は v5.4.630）
     変更: samples の空を HDR/deep_space_2k.hdr と HDR/deep_space_4k.hdr に差し替えた。サムネールは同じ名前の JPEG。
@@ -1391,7 +1394,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.631</title>
+  <title>VRM Color Editor - v5.4.632</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -2283,6 +2286,14 @@
     #vrmaWatchWin .watch-card-title { font-size: 13px; color: #fff; margin: 0 0 8px; }
     #watchSkyGrid, #watchSkySampleGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 6px; margin: 0; }
     #watchSkySampleLabel, #watchSkyHavenLabel { margin: 0 0 8px; font-size: 14px; font-weight: 700; color: #f4f1eb; letter-spacing: 0.03em; }
+    #vrmaWatchWin .vce-float-body h4,
+    #watchFaceWin h4,
+    #watchCamWin h4,
+    #watchSkySampleLabel,
+    #watchSkyHavenLabel { display: flex; align-items: center; gap: 8px; }
+    .watch-mark { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; flex: 0 0 22px; border-radius: 6px; background: #2F4A6E; color: #F4F1EB; }
+    .watch-mark svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .watch-mark svg .solid { fill: currentColor; stroke: none; }
     #watchSkySplitRule { height: 8px; margin: 16px 0 12px; background: #f4f1eb; border: 0; border-radius: 2px; }
     #watchSkyGrid.is-busy button, #watchSkySampleGrid.is-busy button { pointer-events: none; opacity: 0.4; }
     #watchSkyGrid button.is-wait, #watchSkySampleGrid button.is-wait { opacity: 1; outline: 2px solid #ffe082; }
@@ -3026,7 +3037,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.631</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.632</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -4263,16 +4274,16 @@
             <button type="button" id="watchGizmoBarHide">しまう</button>
           </div>
           <p>タブはドラッグで動かせます。×のボタンでも閉じます。</p>
-          <h4>シェーダー</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="12" r="5"/><circle cx="15" cy="12" r="5"/></svg></span>シェーダー</h4>
           <div class="watch-choice">
             <button type="button" id="watchShadeMtoon" aria-pressed="true">MToon向け</button>
             <button type="button" id="watchShadeGlb" aria-pressed="false">GLB向け</button>
           </div>
           <p class="watch-note">MToon向けは、書き出しに近いトゥーンです。ステージの金属と粗さは、読み込んだままです。GLB向けは、体もステージも金属度0、粗さ0.55に替えて、スタジオの反射で見ます。</p>
-          <h4>GLB</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 20 8v8L12 20.5 4 16V8Z"/><path d="M12 12.2 20 8M12 12.2V20.5M12 12.2 4 8"/></svg></span>GLB</h4>
           <button type="button" class="watch-move" id="watchBuiltInStage" aria-pressed="false">内蔵ステージを出す</button>
           <p class="watch-note">アプリに入っている直径6mのステージです。オンで足元に出します。オフでは、そのステージだけ外します。下から読み込んだGLBは残します。床の Mirror_Floor は、シーンを映す鏡に差し替えます。</p>
-          <h4>鏡</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M12 6.5v11"/></svg></span>鏡</h4>
           <label class="watch-row">色<input type="color" id="watchMirrorColor" value="#ffffff" title="鏡にかける色。白がそのままです"></label>
           <label class="vrma-scrub">明度<input type="range" id="watchMirrorBright" min="0" max="200" step="1" value="100" title="鏡の明るさ。100%がそのままです"><span id="watchMirrorBrightLabel">100%</span></label>
           <label class="vrma-scrub">彩度<input type="range" id="watchMirrorSat" min="0" max="200" step="1" value="100" title="鏡の色の濃さ。100%がそのまま、0%は灰色です"><span id="watchMirrorSatLabel">100%</span></label>
@@ -4289,7 +4300,7 @@
           <p class="watch-note">ステージのGLBが無いときは、床面のグリッドが出ます。下のボタンで、GLBと同じ矢印を出して位置を動かせます。足の裏に合わせられます。鑑賞を出ると、編集画面の高さへ戻します。もう一度入ると、合わせた位置に戻ります。</p>
           <label class="watch-row watch-check"><input id="watchShowGrid" type="checkbox" checked title="外すと、床面のグリッドを隠します。ステージのGLBがあるときは、これまでどおり出しません">床面のグリッド</label>
           <button type="button" class="watch-move" id="watchMoveGrid" data-watch-move="grid">床の位置を動かす</button>
-          <h4>動き</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="5.5" r="2"/><path d="M7 21l1.6-6.2L12 17l1.4 4M8.6 14.8 13 12l4.2 1.2"/><path d="M15.2 8.2 18 7"/></svg></span>動き</h4>
           <label class="watch-row">プリセット<select id="watchVrmaPreset"><option value="">未選択</option></select></label>
           <div class="file-upload-wrapper">
             <label for="watchVrmaFile" class="custom-file-btn">VRMAファイルを読み込む</label>
@@ -4297,7 +4308,7 @@
             <div id="watchVrmaName" class="file-name-display">未選択</div>
           </div>
           <p>この窓へドラッグしても読み込めます。未選択に戻すとTポーズになります。</p>
-          <h4>再生</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path class="solid" d="M10 8.8v6.4L16.2 12Z"/></svg></span>再生</h4>
           <div class="vrma-transport">
             <button type="button" id="btnWatchPlay" title="等速で再生します">再生</button>
             <button type="button" id="btnWatchHalf" title="半分の速さで進みます">遅く</button>
@@ -4316,19 +4327,19 @@
             <span id="watchScrubLabel">0:00.0 / 0:00.0</span>
           </label>
           <p>スライダーは -300% から 300% です。0% はその場で止まり、マイナスは戻ります。繰り返しは、VRMAタブのチェックのままです。</p>
-          <h4>VMC</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="7" cy="12" r="2"/><path d="M11.5 9.2a4 4 0 0 1 0 5.6M15 7a6.5 6.5 0 0 1 0 10M18.4 5a9 9 0 0 1 0 14"/></svg></span>VMC</h4>
           <button type="button" class="watch-move" id="watchVmc" aria-pressed="false">VMCを受ける</button>
           <p class="watch-note" id="watchVmcStatus">止まっています。中継を開いたまま押します。受信中は、動きと表情をVMCが優先します。</p>
           <label class="watch-row">終端から開始へ戻す秒<input type="range" id="watchLoopBridge" min="0" max="4" step="0.1" value="2" title="ループのとき、終端の姿勢から開始の姿勢まで骨を動かす秒数です。0はすぐ戻します"></label>
           <p class="watch-note" id="watchLoopBridgeLabel">2.0秒。ループのときだけ、終端の姿勢から開始の姿勢へ骨を動かしてから、再生を続けます。0秒は、すぐ先頭に戻ります。</p>
-          <h4>表情と目線</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle class="solid" cx="9" cy="11" r="1.1"/><circle class="solid" cx="15" cy="11" r="1.1"/><path d="M9 15.2c1 1.3 5 1.3 6 0"/></svg></span>表情と目線</h4>
           <p class="watch-note">表情の強さと、カメラを見るかを、別の窓で変えます。</p>
           <button type="button" id="watchFaceOpen">表情と目線を開く</button>
-          <h4>カメラ制御モード</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3.5L9 6h6l1.5 2H20v10H4Z"/><circle cx="12" cy="13" r="3"/></svg></span>カメラ制御モード</h4>
           <p class="watch-note">再生と、動画の書き出しに合わせて、選んだ骨を見ながら回り、画角を最初から最後へ寄せます。カメラをドラッグすると止まります。もう一度オンにするまで、止めた位置のままです。</p>
           <p id="watchCamStatus" class="watch-note">自動カメラはオフです。</p>
           <button type="button" id="watchCamOpen">カメラ制御</button>
-          <h4>空</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16.5h18"/><path d="M6 16.5a6 6 0 0 1 12 0"/><path d="M12 5.5v2M7.2 8.2l1.2 1.2M16.8 8.2 15.6 9.4"/></svg></span>空</h4>
           <p class="watch-note">Poly Haven の HDRI を、全天周の空として貼ります。CC0 です。モデルのライトは変えません。鑑賞中は、ステージのGLBだけこの空を映します。強さは空の明るさです。回転は背景だけで、映り込みは回りません。追加で一覧を開きます。上段は samples の空です。選ぶと一覧は閉じ、ここにサムネールだけが残ります。削除は、空とサムネールを外します。1k が標準です。鑑賞を出ると画面からは外し、もう一度入ると戻します。シーンのJSONには入りません。</p>
           <div id="watchSkyPick">
             <img id="watchSkyPickImg" alt="" hidden>
@@ -4372,12 +4383,12 @@
           <label class="watch-row">動画中の回り方<select id="watchSkyMovieDir"><option value="off" selected>自動回転のまま</option><option value="right">右へ、この回数だけ</option><option value="left">左へ、この回数だけ</option></select></label>
           <p class="watch-note">自動で回すをオンにすると、上の向きから右へ回ります。右は、回転の数を増やす向きです。1周の秒数は、1周にかかる時間です。動きを止めても回ります。動画中の回り方で右か左を選ぶと、書き出しの長さのあいだに、その回数だけ回します。そのときは1周の秒数は使いません。最初の絵は、上の向きです。書き出しが終わると、その回転は戻します。</p>
           <p id="watchSkyStatus" class="watch-note"></p>
-          <h4>太陽</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg></span>太陽</h4>
           <p class="watch-note">向きだけのライトです。影が落ちる方向も、この向きです。色と明るさは、ここで変えます。鑑賞を出ると、向きも色も明るさも戻します。</p>
           <label class="watch-row">太陽の色<input id="watchSunColor" type="color" value="#ffffff"></label>
           <label class="watch-row">太陽の明るさ<input id="watchSunIntensity" type="range" min="0" max="3" step="0.05" value="1" title="1は、鑑賞に入る前の明るさです"></label>
           <button type="button" class="watch-move" id="watchMoveSun" data-watch-move="sun">太陽の向きを動かす</button>
-          <h4>置いて照らすライト</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8l-1.6 7H9.6Z"/><path d="M12 11v3M9 20h6M10 17h4l-.6 3h-2.8Z"/></svg></span>置いて照らすライト</h4>
           <p class="watch-note">置いた場所から光るライトです。2個までです。色と強さは、それぞれの欄です。</p>
           <div class="watch-card">
             <div class="watch-card-title">ライト 1</div>
@@ -4393,7 +4404,7 @@
             <label class="watch-row">ライト2の強さ<input id="watchLight2Intensity" type="range" min="0" max="8" step="0.1" value="2"></label>
             <button type="button" class="watch-move" id="watchMoveLight2" data-watch-move="lightB">ライト2の位置を動かす</button>
           </div>
-          <h4>風</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h9.5a2.2 2.2 0 1 0-1.6-3.7"/><path d="M4 12h13a2.2 2.2 0 1 1-1.6 3.7"/><path d="M4 16h8a2 2 0 1 0-1.4 3.4"/></svg></span>風</h4>
           <p class="watch-note">髪、スカート、追加パーツのばねを押します。向きは、決めた方向のまわりで少し揺れます。保存も書き出しもしません。</p>
           <button type="button" class="watch-move" id="watchMoveWind" data-watch-move="wind">風の向きを動かす</button>
           <label class="watch-row">いちばん強いときの風<input id="watchWindPower" type="range" min="0" max="1.5" step="0.01" value="0" title="時間とともに弱まり、また強くなります"></label>
@@ -4401,7 +4412,7 @@
           <label class="watch-row">花弁が風を受ける強さ<input id="watchMoteWind" type="range" min="0" max="3" step="0.05" value="1" title="0で風を受けません"></label>
           <label class="watch-row">花弁の重力<input id="watchMoteGravity" type="range" min="-2" max="2" step="0.05" value="1" title="1は下へ落ちます。0は速さが変わりません。マイナスは上へ上がります"></label>
           <label class="watch-row">花弁の光<input id="watchMoteEmit" type="range" min="0" max="4" step="0.05" value="2.2"></label>
-          <h4>影</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h9v9H5Z"/><path d="M10 14v5h9V10h-5"/></svg></span>影</h4>
           <label class="watch-row">影の種類<select id="watchShadowMode"><option value="off">なし</option><option value="blob">1. 足元の丸い影</option><option value="planar">2. 平らな面への投影</option><option value="picture">3. 低い解像度の影絵</option></select></label>
           <label class="watch-row">影の濃さ<input id="watchPictureOpacity" type="range" min="0" max="1" step="0.01" value="0.82" title="影2と影3に効きます"></label>
           <p id="watchShadowNote">影は出しません。本当の影マップは使いません。</p>
@@ -4409,17 +4420,17 @@
           <label class="watch-row">小物の影の濃さ<input id="watchPropShadowDark" type="range" min="0" max="1" step="0.01" value="0.65" title="0で影は見えません。1で、指定した色まで寄せます"></label>
           <label class="watch-row">小物の影の色<input id="watchPropShadowColor" type="color" value="#1a2430" title="影の部分へ混ぜる色です"></label>
           <p class="watch-note">置くGLBの、透けていない面だけです。抜きのある面は入れます。ガラス、鏡、人型は入れません。止まったままだと影は作り直しません。オンのあいだは、足元の影を重ねません。濃さは影の強さです。色は、影の部分の表面へ掛ける色です。白にすると、濃さは見た目へ出ません。</p>
-          <h4>発光</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/><circle cx="12" cy="12" r="2.2"/></svg></span>発光</h4>
           <label class="watch-row">発光の強さ<input id="watchEmit" type="range" min="0" max="3" step="0.05" value="1"></label>
           <p class="watch-note">1 は、読み込んだときの発光のままです。上げると、発光が黒の部品は表面の色で光ります。鑑賞を出ると戻します。</p>
-          <h4>ハロー</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7.2"/></svg></span>ハロー</h4>
           <label class="watch-row">ハローの強さ<input id="watchBloom" type="range" min="0" max="2" step="0.05" value="0"></label>
           <label class="watch-row">光にする明るさの下限<input id="watchBloomCut" type="range" min="0.35" max="0.92" step="0.01" value="0.7" title="下げると、普通の色まで光り、画面が濁ります"></label>
           <label class="watch-row">にじむ角度<input id="watchBloomSpread" type="range" min="1" max="30" step="0.5" value="8" title="カメラから見た角度です。30度まで"></label>
           <label class="watch-row">ハローの色<input id="watchBloomColor" type="color" value="#7fd0ff"></label>
           <label class="watch-row watch-check"><input id="watchBloomComp" type="checkbox">反対色にする</label>
           <p class="watch-note">下限より明るい部分だけを、指定した角度までぼかして足します。30度は、この画面の縦の画角と同じです。</p>
-          <h4>動画</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M8 6v12M16 6v12M3.5 9.5H8M3.5 14.5H8M16 9.5h4.5M16 14.5h4.5"/></svg></span>動画</h4>
           <p class="watch-note">1920×1080、30fps。画面が遅れていても、動きは1枚ずつ1/30秒で取り直します。書き出し中は遅く見えます。ファイルは30fpsです。この間、モデルは動かせません。進み具合は画面の一番上に出ます。その欄は動画には写りません。ファイル名は、続き編集用のVRMと同じで、拡張子だけ .mp4 です。WebM になるときだけ .webm です。矢印は映しません。ばねは、開始時に静止へ戻してから進めます。画面で見ている揺れとは、少し違うことがあります。</p>
           <p id="watchMovieFormat" class="watch-note">形式を確認しています。</p>
           <label class="watch-row">長さ（秒）<input id="watchMovieSec" type="number" min="1" max="60" step="1" value="10"></label>
@@ -4444,14 +4455,14 @@
           <button type="button" id="watchMovieStart">動画を書き出す</button>
           <button type="button" id="watchMovieCancel" hidden>中止</button>
           <p id="watchMovieProgress" class="watch-note"></p>
-          <h4>シーン</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 21 8 12 12.5 3 8Z"/><path d="M3 12l9 4.5L21 12"/><path d="M3 16l9 4.5L21 16"/></svg></span>シーン</h4>
           <p class="watch-note">時間、速さ、太陽、ライト、風、影、発光、ハロー、ステージの置き方をJSONにします。VRMAやステージのGLBの中身は入れません。ファイル名は、続き編集用のVRMと同じで、末尾に「シーン」を足します。拡張子は .json です。</p>
           <label class="watch-row">ファイル名<input id="watchSceneName" type="text" maxlength="200" spellcheck="false" autocomplete="off"></label>
           <button type="button" id="watchSceneSave">シーンを書き出す</button>
           <button type="button" id="watchSceneLoad">シーンを読み込む</button>
           <input type="file" id="watchSceneFile" accept=".json,application/json" hidden>
           <p id="watchSceneStatus" class="watch-note"></p>
-          <h4>samples</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></svg></span>samples</h4>
           <p id="samplesMode" class="watch-note">開き方を見ています。</p>
           <label class="watch-row">動き<select id="samplesVrma"><option value="">なし</option></select></label>
           <label class="watch-row">GLB<select id="samplesGlb"><option value="">なし</option></select></label>
@@ -4462,10 +4473,10 @@
           <div id="samplesProgress" hidden><div id="samplesProgressFill"></div></div>
           <p id="samplesProgressText" class="watch-note" hidden></p>
           <p id="samplesStatus" class="watch-note">アプリがパスを持っているファイルです。選ぶとサーバから読み、今の画面へ出します。フォルダは HDR、GLB、VPO、VRMA、JSON、VRM です。どのファイルでも、読み終わりまでの残り割合を出します。</p>
-          <h4>読み込んだファイル</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7Z"/><path d="M14 3v4h4"/><path d="M12 11v6M9.4 15.2 12 17.8l2.6-2.6"/></svg></span>読み込んだファイル</h4>
           <p class="watch-note">ここに名前と説明だけを出します。中身はシーンのJSONに入りません。</p>
           <div id="watchExternalFiles"></div>
-          <h4>ライセンス</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="4.5"/><path d="M9.2 13.2 8 21l4-2.2L16 21l-1.2-7.8"/></svg></span>ライセンス</h4>
           <p class="watch-note">空の HDRI は Poly Haven（CC0）です。一覧は Poly Haven の API から取ります。このアプリの識別は User-Agent: VRM Color Editor です。Poly Haven の公式製品ではありません。</p>
         </div>
         <div id="vrmaWatchResize" aria-label="高さを変える"></div>
@@ -4476,10 +4487,10 @@
           <span class="vce-float-title">空の一覧</span>
         </div>
         <div class="vce-float-body" id="watchSkyBody">
-          <p id="watchSkySampleLabel">samples の空</p>
+          <p id="watchSkySampleLabel"><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.4"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.4"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.4"/></svg></span><span>samples の空</span></p>
           <div id="watchSkySampleGrid"></div>
           <div id="watchSkySplitRule" role="separator" aria-hidden="true"></div>
-          <p id="watchSkyHavenLabel">Poly Haven の空</p>
+          <p id="watchSkyHavenLabel"><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16.5h18"/><path d="M6 16.5a6 6 0 0 1 12 0"/><path d="M12 5.5v2M7.2 8.2l1.2 1.2M16.8 8.2 15.6 9.4"/></svg></span><span>Poly Haven の空</span></p>
           <label class="watch-row">名前で探す<input id="watchSkyQuery" type="text" maxlength="80" spellcheck="false" autocomplete="off" placeholder="sunset, night, studio"></label>
           <p id="watchSkyFloatStatus" class="watch-note"></p>
           <div id="watchSkyFloatWait">
@@ -4505,7 +4516,7 @@
           </div>
           <button type="button" id="watchFaceClear">表情を戻す</button>
           <div id="watchFaceList"></div>
-          <h4>カメラ目線</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.8-6 10-6 10 6 10 6-3.8 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.4"/></svg></span>カメラ目線</h4>
           <label class="watch-row watch-check"><input id="watchLookHead" type="checkbox">頭をカメラへ向ける</label>
           <label class="watch-row watch-check"><input id="watchLookEyes" type="checkbox">目をカメラへ向ける</label>
           <label class="watch-row">追いつき<input id="watchLookRate" type="range" min="0.5" max="24" step="0.5" value="6" title="小さいとゆっくり。大きいとすぐ向きます"></label>
@@ -4544,13 +4555,13 @@
           </select></label>
           <button type="button" class="watch-move" id="watchCamOffset" data-watch-move="camFocus">注視の位置をずらす</button>
           <p class="watch-note">床の中央は、内蔵ステージの床のまん中です。骨は見ません。矢印で、その位置からずらせます。ステージを動かすと、注視も一緒に動きます。</p>
-          <h4>旋回</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 5.2a6.8 6.8 0 1 1-5.6 2.6"/><path d="M6.2 4.2v4h4"/></svg></span>旋回</h4>
           <label class="watch-row">半径（m）<input id="watchCamRadius" type="range" min="0.3" max="8" step="0.05" value="2.2" title="骨からカメラまでの水平の距離です"><span class="watch-read" id="watchCamRadiusRead">2.2 m</span></label>
           <label class="watch-row">骨からの高さ（m）<input id="watchCamHeight" type="range" min="-2" max="3" step="0.05" value="0.15" title="プラスは骨より上です"><span class="watch-read" id="watchCamHeightRead">0.15 m</span></label>
           <label class="watch-row">楕円の横比率<input id="watchCamEllipse" type="range" min="0.25" max="2.5" step="0.05" value="1" title="1は円です。大きくすると左右に広い楕円です。点を足したあとは使いません"><span class="watch-read" id="watchCamEllipseRead">1（円）</span></label>
           <p class="watch-note">鑑賞モードでは、通り道が閉じた線で出ます。線の上を左クリックすると点ができます。点をドラッグすると、横にも上下にも動きます。画面の上へ引くと高くなり、下へ引くと低くなります。点の真上で Shift を押しながら左クリックすると、その点だけ消えます。点が3つ未満になると、半径と楕円の円へ戻ります。点が3つ以上あると、半径と楕円と高さのスライダーは線を動かしません。線は、点の位置そのものです。円に戻すと、スライダーが再び効きます。円の高さは「骨からの高さ」です。自動カメラがオンのとき、カメラはこの線を通ります。モデルの向こうにある線と点は隠れます。この線は動画には写りません。</p>
           <label class="watch-row watch-check"><input id="watchCamPathShow" type="checkbox" checked>通り道の線と点を出す</label>
-          <h4>点</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 16c2.2-6 4.2-7.2 7-6.2 2.2.8 3.2 4.6 7 4.2"/><circle class="solid" cx="5" cy="16" r="1.5"/><circle class="solid" cx="12" cy="9.2" r="1.5"/><circle class="solid" cx="19" cy="14" r="1.5"/></svg></span>点</h4>
           <p id="watchPathCount" class="watch-note">点はまだありません。線をクリックすると作れます。</p>
           <button type="button" class="watch-move" id="watchPathGroup">点をまとめて動かす</button>
           <p id="watchPathRead" class="watch-note">中心はまだありません。</p>
@@ -4567,7 +4578,7 @@
           </select></label>
           <p id="watchCamClockNote" class="watch-note">1周の秒数は、動きが繰り返しても戻さず、その秒で1周します。動き1回と戻りは、動き1回と、骨を最初の姿勢へ戻す秒で、ちょうど1周します。</p>
           <label class="watch-row">回り方<select id="watchCamDir"><option value="1" selected>上から見て反時計回り</option><option value="-1">上から見て時計回り</option></select></label>
-          <h4>画角</h4>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 8 3.5 19h17L16 8Z"/><path d="M10 13.5h4"/></svg></span>画角</h4>
           <p class="watch-note">最初の画角から最後の画角へ、再生時間いっぱいで滑らかに移します。途中の目盛りはありません。両端はゆっくり、真ん中は一定です。初期は、開始も終了も38度です。</p>
           <label class="watch-row">開始の画角<input id="watchCamFovStart" type="range" min="8" max="80" step="1" value="38"><span class="watch-read" id="watchCamFovStartRead">38°</span></label>
           <label class="watch-row">終了の画角<input id="watchCamFovEnd" type="range" min="8" max="80" step="1" value="38"><span class="watch-read" id="watchCamFovEndRead">38°</span></label>
@@ -4909,7 +4920,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.631';
+    const APP_VERSION = 'v5.4.632';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -39537,7 +39548,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const pack = watchSkySampleEntries();
       grid.replaceChildren();
       if (label) {
-        label.textContent = pack.kind === 'file'
+        const text = label.querySelector('span:last-child') || label;
+        text.textContent = pack.kind === 'file'
           ? '手元のファイルでは samples の空は出ません。'
           : (pack.rows.length ? 'samples の空' : 'samples の空はありません。');
       }
