@@ -80,5 +80,8 @@
 WebGLが使えるブラウザ（Chromeを推奨）
 パソコン推奨（スマホでも動く可能性はありますが、画面が狭すぎて厳しいと思われます。）
 
+## ライセンスについて
+Sample GLB/HDR assets: CC0 1.0 — see [samples/LICENSE.md](samples/LICENSE.md)
+
 ## 作者
 neoujiny
