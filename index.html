@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.663-PRO
+  Version: v5.4.665-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,12 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.665 / 2026-12-06 / Super Grok（土台は v5.4.664）
+    修正: 簡単ガイドの髪・肌・目・服は、近い場所へ画角が寄るだけで色の選択が有効にならなかった。輪郭ではなく表面の大きい部品を選び、その時点で選択完了にする。
+
+  v5.4.664 / 2026-12-06 / Super Grok（土台は v5.4.663）
+    変更: 簡単ガイドの書き出しでは、短い点滅の代わりに、黄色い⇧がガイドから「動画を書き出す」へ何度も進む。そのボタンにマウスを乗せると止まる。「矢印でもう一度示す」で再開する。
 
   v5.4.663 / 2026-12-06 / Super Grok（土台は v5.4.662）
     修正: 鑑賞で内蔵ステージを出すと、鏡の床が頭の上にあった。足の裏の高さへ、その床の上面を合わせる。位置の矢印も床へ下りる。
@@ -1492,7 +1498,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.663</title>
+  <title>VRM Color Editor - v5.4.665</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3070,6 +3076,18 @@
     #vceGuide button { font-size: 12px; padding: 6px 8px; }
     #vceGuide .vce-guide-check { font-size: 12px; line-height: 1.45; margin: 0 0 4px; color: #d5dde3; }
     .vce-guide-flash { outline: 3px solid #ffd54f !important; box-shadow: 0 0 0 4px rgba(255, 213, 79, 0.45) !important; }
+    .vce-guide-aim { outline: 3px solid #ffd54f !important; box-shadow: 0 0 0 6px rgba(255, 213, 79, 0.55) !important; }
+    .vce-guide-arrow {
+      position: fixed; z-index: 14070; width: 36px; height: 36px; margin: -18px 0 0 -18px;
+      font-size: 32px; line-height: 36px; text-align: center; color: #ffd54f;
+      text-shadow: 0 0 2px #1a1400, 0 2px 0 #1a1400; pointer-events: none;
+      animation: vceGuideArrow 1.05s ease-in forwards;
+    }
+    @keyframes vceGuideArrow {
+      0% { transform: translate(0, 0) rotate(var(--vce-ar)); opacity: 0; }
+      14% { opacity: 1; }
+      100% { transform: translate(var(--vce-ax), var(--vce-ay)) rotate(var(--vce-ar)); opacity: 1; }
+    }
     @media (max-width: 1100px) {
       #vceGuide, #vceGuideReopen { right: 148px; }
       #vceGuide { max-height: 36vh; width: min(280px, calc(100vw - 180px)); }
@@ -3217,7 +3235,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.663</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.665</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5218,7 +5236,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.663';
+    const APP_VERSION = 'v5.4.665';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -45197,6 +45215,81 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       } catch (_) {}
     }
     window.focusFeature = focusFeature;
+    let guideArrowToken = 0;
+    let guideArrowStopped = false;
+    function guideArrowClear() {
+      guideArrowToken++;
+      document.querySelectorAll('.vce-guide-arrow').forEach((el) => { try { el.remove(); } catch (_) {} });
+      const btn = document.getElementById('watchMovieStart');
+      if (btn) btn.classList.remove('vce-guide-aim');
+    }
+    function guideArrowStop() {
+      guideArrowStopped = true;
+      guideArrowClear();
+    }
+    function guideArrowRun() {
+      const token = ++guideArrowToken;
+      const once = () => {
+        if (token !== guideArrowToken || guideArrowStopped) return;
+        if (guideState.mode !== 'step' || guideState.step !== 'movie' || guideState.folded) return;
+        const panel = document.getElementById('vceGuide');
+        const btn = document.getElementById('watchMovieStart');
+        if (!panel || panel.hidden || !btn) return;
+        try { setVrmaWatch(true); } catch (_) {}
+        const block = btn.closest && btn.closest('.menu-block');
+        if (block) block.classList.remove('collapsed');
+        const float = btn.closest && btn.closest('.vce-float');
+        if (float) float.hidden = false;
+        const seen = btn.getBoundingClientRect();
+        if (seen.width < 2 || seen.bottom < 8 || seen.top > window.innerHeight - 8) {
+          try { btn.scrollIntoView({ block: 'center', inline: 'nearest' }); } catch (_) {}
+        }
+        const br = btn.getBoundingClientRect();
+        const pr = panel.getBoundingClientRect();
+        if (br.width < 2 || pr.width < 2) {
+          window.setTimeout(once, 500);
+          return;
+        }
+        btn.classList.add('vce-guide-aim');
+        const tx = br.left + br.width * 0.5;
+        const ty = br.top + br.height * 0.5;
+        let sx = pr.left + pr.width * 0.5;
+        let sy = pr.top + pr.height * 0.5;
+        const dx = tx - sx;
+        const dy = ty - sy;
+        const hx = Math.max(pr.width * 0.5, 1);
+        const hy = Math.max(pr.height * 0.5, 1);
+        const ex = Math.abs(dx) < 1 ? 1 : hx / Math.abs(dx);
+        const ey = Math.abs(dy) < 1 ? 1 : hy / Math.abs(dy);
+        const edge = Math.min(ex, ey, 1);
+        sx += dx * edge;
+        sy += dy * edge;
+        const mark = document.createElement('div');
+        mark.className = 'vce-guide-arrow';
+        mark.textContent = '⇧';
+        mark.setAttribute('aria-hidden', 'true');
+        mark.style.left = sx + 'px';
+        mark.style.top = sy + 'px';
+        mark.style.setProperty('--vce-ax', (tx - sx) + 'px');
+        mark.style.setProperty('--vce-ay', (ty - sy) + 'px');
+        mark.style.setProperty('--vce-ar', (Math.atan2(tx - sx, -(ty - sy)) * 180 / Math.PI) + 'deg');
+        document.body.appendChild(mark);
+        window.setTimeout(() => { try { mark.remove(); } catch (_) {} }, 1100);
+        window.setTimeout(once, 1400);
+      };
+      once();
+    }
+    function guideArrowSync(force) {
+      if (force) guideArrowStopped = false;
+      const panel = document.getElementById('vceGuide');
+      const on = guideState.mode === 'step' && guideState.step === 'movie' && !guideState.folded && panel && !panel.hidden;
+      if (!on || guideArrowStopped) {
+        guideArrowClear();
+        if (guideArrowStopped && force) guideArrowStopped = false;
+        if (!on || guideArrowStopped) return;
+      }
+      guideArrowRun();
+    }
     function guideFindSample(rel) {
       try {
         const pack = samplesCatalog();
@@ -45269,10 +45362,72 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       });
       window.setTimeout(() => { hit.forEach((mesh) => { mesh.userData.hoverBlink = false; }); }, 1200);
     }
+    function guideSurfaceScore(entry) {
+      const mesh = entry && entry.mesh;
+      if (!mesh || !meshMap.has(mesh.uuid)) return -999;
+      const role = mesh.userData && mesh.userData.mtoonRole;
+      const name = String((mesh.userData && (mesh.userData.glbSourceName || mesh.userData.mtoonBaseName)) || mesh.name || '') + ' ' + (entry.label || '');
+      if (role === 'inner' || /outline|アウトライン/i.test(name)) return -999;
+      let score = role === 'opaque' ? 40 : role === 'outer' ? 30 : role === 'thin' ? 10 : 20;
+      const data = meshMap.get(mesh.uuid);
+      const mats = data && data.materials ? [...data.materials.values()] : [];
+      if (mats.some((md) => md && (md.originalCanvas || md.currentCanvas))) score += 15;
+      try {
+        if (mesh.geometry && !mesh.geometry.boundingBox) mesh.geometry.computeBoundingBox();
+        const box = mesh.geometry && mesh.geometry.boundingBox;
+        if (box) {
+          const sx = Math.abs(box.max.x - box.min.x) * Math.abs(mesh.scale.x || 1);
+          const sy = Math.abs(box.max.y - box.min.y) * Math.abs(mesh.scale.y || 1);
+          const sz = Math.abs(box.max.z - box.min.z) * Math.abs(mesh.scale.z || 1);
+          const vol = sx * sy * sz;
+          if (isFinite(vol)) score += Math.min(40, vol * 8);
+        }
+      } catch (_) {}
+      return score;
+    }
+    function guideBestEntry(kind) {
+      const list = guideEntries().filter((entry) => entry.kind === kind);
+      if (!list.length) return null;
+      list.sort((a, b) => guideSurfaceScore(b) - guideSurfaceScore(a));
+      return list[0];
+    }
+    function guideCommitEntry(entry) {
+      if (!entry || !entry.mesh || typeof meshMap === 'undefined' || !meshMap.has(entry.mesh.uuid)) return false;
+      const mesh = entry.mesh;
+      const data = meshMap.get(mesh.uuid);
+      const slots = materialSlotsOf(mesh);
+      const usable = (mat) => !!(mat && !(mat.userData && mat.userData.mtoonRole === 'inner') && !/outline|アウトライン/i.test(mat.name || ''));
+      let mat = entry.mat && slots.some((item) => item && item.uuid === entry.mat.uuid) && usable(entry.mat) ? entry.mat : null;
+      if (!mat) mat = slots.find(usable) || slots[0] || null;
+      if (mat && data.materials && !data.materials.has(mat.uuid)) {
+        const known = [...data.materials.values()].find((md) => md && md.material && usable(md.material));
+        if (known) mat = known.material;
+      }
+      selectedMeshUuid = mesh.uuid;
+      selectedMaterialUuid = mat ? mat.uuid : null;
+      try { highlightMeshList(mesh.uuid); } catch (_) {}
+      const li = document.querySelector('#meshList li[data-mesh-uuid="' + mesh.uuid + '"]');
+      if (li) {
+        li.classList.add('selected');
+        try { renderMatSubrows(li, data); } catch (_) {}
+      }
+      const block = document.querySelector('[data-block-id="meshSelect"]');
+      if (block) block.classList.remove('collapsed');
+      try { loadParamsToUI(); } catch (_) {}
+      try { updateEditedPreviewLabel(); } catch (_) {}
+      try { refreshEditorGuidance(); } catch (_) {}
+      try { revealMeshListItem(mesh.uuid); } catch (_) {}
+      try { framePreviewSelection(); } catch (_) {}
+      guideFlash(selectedMaterialUuid);
+      return !!(selectedMeshUuid && selectedMaterialUuid);
+    }
     function guideUseEntry(entry) {
-      if (!entry) return;
-      try { selectMeshFromPreview(entry.mesh, entry.mat); } catch (_) {}
-      guideFlash(entry.mat && entry.mat.uuid);
+      if (!guideCommitEntry(entry)) {
+        guideState.other = true;
+        guideState.note = 'その場所は、色の編集対象にできませんでした。一覧から選んでください。';
+        guideShow();
+        return;
+      }
       focusFeature('mtoon-color');
       if (guideState.step === 'hair') guideNext();
     }
@@ -45288,7 +45443,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (step === 'watch') focusFeature('watch-mode');
       if (step === 'motion') guideApplyPreset();
       if (step === 'camera') guideApplyCamera();
-      if (step === 'movie') guideApplyMovie(30);
+      if (step === 'movie') {
+        guideArrowStopped = false;
+        guideApplyMovie(30);
+      }
     }
     function guideNext() {
       const order = guideOrder();
@@ -45310,6 +45468,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (reopen) reopen.hidden = false;
       guideState.mode = 'ask';
       guideState.step = '';
+      guideArrowStop();
     }
     async function guideLoadYuco() {
       guideState.note = '見本の YUCO を読んでいます。このモデルは CC0 ではありません。ファイルの中の利用条件に従ってください。';
@@ -45454,6 +45613,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const row = guideActions();
         panel.appendChild(row);
         row.appendChild(guideButton('ひらく', () => { guideState.folded = false; guideShow(); }));
+        guideArrowSync();
         return;
       }
       if (guideState.mode === 'ask') {
@@ -45464,6 +45624,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         panel.appendChild(row);
         row.appendChild(guideButton('はい', () => guideGo(guideVrmReady() ? 'hair' : 'vrm')));
         row.appendChild(guideButton('いいえ', guideClose));
+        guideArrowSync();
         return;
       }
       if (guideState.mode === 'done') {
@@ -45473,17 +45634,18 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const row = guideActions();
         panel.appendChild(row);
         row.appendChild(guideButton('閉じる', guideClose));
+        guideArrowSync();
         return;
       }
       const copy = {
         vrm: ['モデルを開く', '自分のVRMを開いてください。開かないときは、見本の YUCO を読みます。この見本は CC0 ではありません。'],
-        hair: ['変えたい場所を押す', 'モデルの髪を直接クリックしてください。光った範囲が、これから変える場所です。押しにくいときは下のボタンです。'],
+        hair: ['変えたい場所を押す', 'モデルの髪を直接クリックするか、下のボタンを押してください。ボタンを押した時点で、その場所の選択は完了します。'],
         color: ['色を変える', '色相（色あい）を動かしてください。明るさと彩度も変えてよい項目です。影の色（シェードカラー）は、そのままで大丈夫です。'],
         watch: ['鑑賞へ移る', '上の「鑑賞モード」を押すと、ステージと空と動画の画面になります。'],
         place: ['足元にステージを置く', '内蔵のステージを、足の裏に合わせます。空は夕焼けにします。'],
         motion: ['プリセット1で動かす', 'プリセット1を選んで、再生します。'],
         camera: ['カメラを左右に往復させる', '自動カメラの往復を使います。旋回とは同時には動きません。'],
-        movie: ['30秒の動画を書き出す', '長さは30秒、残像はなしにします。先に3秒だけ試してから、本番を書き出せます。']
+        movie: ['30秒の動画を書き出す', '長さは30秒、残像はなしにします。黄色い矢印が「動画を書き出す」まで何度も進みます。そのボタンにマウスを乗せると、矢印は止まります。先に3秒だけ試せます。']
       };
       const pair = copy[guideState.step] || ['', ''];
       const h = document.createElement('p');
@@ -45518,7 +45680,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
               guideShow();
               return;
             }
-            const found = guideEntries().find((entry) => entry.kind === pair[0]);
+            const found = guideBestEntry(pair[0]);
             if (!found) {
               guideState.other = true;
               guideState.note = 'その名前の場所は見当たりません。一覧から選んでください。';
@@ -45566,11 +45728,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         panel.appendChild(weight);
         row.appendChild(guideButton('3秒だけ試す', () => { guideApplyMovie(3); focusFeature('movie-start'); }));
         row.appendChild(guideButton('30秒に戻す', () => { guideApplyMovie(30); focusFeature('movie-sec'); }));
-        row.appendChild(guideButton('書き出しボタンを光らせる', () => focusFeature('movie-start')));
+        row.appendChild(guideButton('矢印でもう一度示す', () => guideArrowSync(true)));
       }
       panel.appendChild(row);
       row.appendChild(guideButton('畳む', () => { guideState.folded = true; guideShow(); }));
       row.appendChild(guideButton('やめる', guideClose));
+      guideArrowSync();
     }
     window.addEventListener('vce-vrm-ready', () => { if (guideState.step === 'vrm') guideNext(); });
     window.addEventListener('vce-mesh-picked', () => {
@@ -45590,6 +45753,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       window.setTimeout(() => { if (guideState.step === 'watch' && vrmaWatchOn) guideNext(); }, 0);
     });
     const guideMovieBtn = document.getElementById('watchMovieStart');
+    if (guideMovieBtn) guideMovieBtn.addEventListener('mouseenter', () => {
+      if (guideState.step === 'movie') guideArrowStop();
+    });
     if (guideMovieBtn) guideMovieBtn.addEventListener('click', () => {
       if (guideState.step !== 'movie') return;
       const sec = document.getElementById('watchMovieSec');
