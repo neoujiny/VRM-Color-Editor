@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.662-PRO
+  Version: v5.4.663-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,10 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.663 / 2026-12-06 / Super Grok（土台は v5.4.662）
+    修正: 鑑賞で内蔵ステージを出すと、鏡の床が頭の上にあった。足の裏の高さへ、その床の上面を合わせる。位置の矢印も床へ下りる。
+    変更: お試し簡単ガイドは、庭のGLBではなく内蔵ステージを足の裏に置く。夕焼けの空はそのまま。ガイドの枠は、右下の「鑑賞を終える」の左へずらす。
 
   v5.4.662 / 2026-12-06 / Super Grok（土台は v5.4.661）
     追加: samples の VRM に VRM/YUCO_L_1.vrm。CC0 ではない。利用条件はファイルの中の表記に従う。GLB と HDR の CC0 は変えない。
@@ -1488,7 +1492,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.662</title>
+  <title>VRM Color Editor - v5.4.663</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3058,8 +3062,8 @@
     })();
   </script>
   <style>
-    #vceGuideReopen { position: fixed; right: 12px; bottom: 12px; z-index: 14040; padding: 6px 10px; font-size: 12px; background: #2a2a2e; color: #d5dde3; border: 1px solid #555; border-radius: 8px; }
-    #vceGuide { position: fixed; right: 12px; bottom: 12px; z-index: 14050; width: min(320px, calc(100vw - 24px)); max-height: min(420px, 46vh); overflow: auto; background: #1e1e24; color: #eee; border: 1px solid rgba(150, 205, 255, 0.55); border-radius: 10px; box-shadow: 0 12px 32px rgba(0,0,0,.45); padding: 12px; }
+    #vceGuideReopen { position: fixed; right: 168px; bottom: 16px; z-index: 14040; padding: 6px 10px; font-size: 12px; background: #2a2a2e; color: #d5dde3; border: 1px solid #555; border-radius: 8px; }
+    #vceGuide { position: fixed; right: 168px; bottom: 16px; z-index: 14050; width: min(320px, calc(100vw - 24px)); max-height: min(420px, 46vh); overflow: auto; background: #1e1e24; color: #eee; border: 1px solid rgba(150, 205, 255, 0.55); border-radius: 10px; box-shadow: 0 12px 32px rgba(0,0,0,.45); padding: 12px; }
     #vceGuide h3 { margin: 0 0 8px; font-size: 14px; color: #fff; }
     #vceGuide p { margin: 0 0 8px; font-size: 12px; line-height: 1.5; color: #d5dde3; }
     #vceGuide .vce-guide-actions, #vceGuide .vce-guide-parts { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
@@ -3067,7 +3071,8 @@
     #vceGuide .vce-guide-check { font-size: 12px; line-height: 1.45; margin: 0 0 4px; color: #d5dde3; }
     .vce-guide-flash { outline: 3px solid #ffd54f !important; box-shadow: 0 0 0 4px rgba(255, 213, 79, 0.45) !important; }
     @media (max-width: 1100px) {
-      #vceGuide { max-height: 36vh; width: min(280px, calc(100vw - 16px)); }
+      #vceGuide, #vceGuideReopen { right: 148px; }
+      #vceGuide { max-height: 36vh; width: min(280px, calc(100vw - 180px)); }
     }
   </style>
 </head>
@@ -3212,7 +3217,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.662</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.663</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5213,7 +5218,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.662';
+    const APP_VERSION = 'v5.4.663';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -6648,9 +6653,28 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       });
       return bestUp != null ? bestUp : bestAny;
     }
+    function watchDeckTopY(group) {
+      if (!group || !group.traverse) return null;
+      let floor = null;
+      group.updateWorldMatrix(true, true);
+      group.traverse((obj) => {
+        if (floor || !obj.isMesh) return;
+        const ud = obj.userData || {};
+        if (obj.name === 'Mirror_Floor' || ud.mirror === true) floor = obj;
+      });
+      if (!floor) return null;
+      const box = new THREE.Box3().setFromObject(floor);
+      if (box.isEmpty()) return null;
+      return box.max.y;
+    }
     function alignWatchPropToFeet(group) {
       if (!group || group.userData.watchUserMoved) return;
       const foot = vceEditedFootPlant();
+      const deckY = watchDeckTopY(group);
+      if (deckY != null) {
+        group.position.y += (foot ? foot.y : 0) - deckY;
+        return;
+      }
       if (!foot) return;
       const floorY = vrmaStageFloorY(group, foot.x, foot.z, foot.y);
       if (floorY == null) return;
@@ -45303,11 +45327,16 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
     }
     async function guidePlace() {
-      guideState.note = '庭のステージを置いています。';
+      guideState.note = '内蔵ステージを、足の裏に合わせています。';
       guideShow();
       try {
         try { setVrmaWatch(true); } catch (_) {}
-        await guideLoadSample('GLB/silver-garden-stage-v2.glb');
+        const has = typeof watchProps !== 'undefined' && watchProps.some((prop) => prop && prop.builtIn);
+        if (!has) {
+          const buf = watchBuiltInStageBuffer();
+          const ok = await loadVrmaStageBuffer(buf, '内蔵ステージ', { builtIn: true });
+          if (!ok) throw new Error('stage');
+        }
         if (guideState.step !== 'place') return;
         guideState.note = '夕焼けの空を置いています。';
         guideShow();
@@ -45315,7 +45344,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         if (guideState.step === 'place') guideNext();
       } catch (_) {
         if (guideState.step !== 'place') return;
-        guideState.note = 'ステージか空を読めませんでした。次へで先に進めます。';
+        guideState.note = 'ステージか空を置けませんでした。次へで先に進めます。';
         guideShow();
       }
     }
@@ -45451,7 +45480,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         hair: ['変えたい場所を押す', 'モデルの髪を直接クリックしてください。光った範囲が、これから変える場所です。押しにくいときは下のボタンです。'],
         color: ['色を変える', '色相（色あい）を動かしてください。明るさと彩度も変えてよい項目です。影の色（シェードカラー）は、そのままで大丈夫です。'],
         watch: ['鑑賞へ移る', '上の「鑑賞モード」を押すと、ステージと空と動画の画面になります。'],
-        place: ['庭と空を置く', '空の見える庭のステージと、夕焼けの空を置きます。'],
+        place: ['足元にステージを置く', '内蔵のステージを、足の裏に合わせます。空は夕焼けにします。'],
         motion: ['プリセット1で動かす', 'プリセット1を選んで、再生します。'],
         camera: ['カメラを左右に往復させる', '自動カメラの往復を使います。旋回とは同時には動きません。'],
         movie: ['30秒の動画を書き出す', '長さは30秒、残像はなしにします。先に3秒だけ試してから、本番を書き出せます。']
@@ -45512,7 +45541,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       } else if (guideState.step === 'watch') {
         row.appendChild(guideButton('鑑賞にする', () => { try { setVrmaWatch(true); } catch (_) {} guideNext(); }));
       } else if (guideState.step === 'place') {
-        row.appendChild(guideButton('庭と空を置く', () => { guidePlace(); }));
+        row.appendChild(guideButton('ステージと空を置く', () => { guidePlace(); }));
         row.appendChild(guideButton('次へ', guideNext));
       } else if (guideState.step === 'motion') {
         row.appendChild(guideButton('もう一度選ぶ', guideApplyPreset));
