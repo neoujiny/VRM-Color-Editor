@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.665-PRO
+  Version: v5.4.667-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,12 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.667 / 2026-12-06 / Super Grok（土台は v5.4.666）
+    修正: 簡単ガイドで、体の部品についた衣装名を服として選ばない。服の部品についた肌の名前も、肌として選ばない。
+
+  v5.4.666 / 2026-12-06 / Super Grok（土台は v5.4.665）
+    修正: 簡単ガイドの髪ボタンが、VRoidの頭の地毛を選んでいた。顔についている地毛は髪にせず、髪という名前の部品を選ぶ。
 
   v5.4.665 / 2026-12-06 / Super Grok（土台は v5.4.664）
     修正: 簡単ガイドの髪・肌・目・服は、近い場所へ画角が寄るだけで色の選択が有効にならなかった。輪郭ではなく表面の大きい部品を選び、その時点で選択完了にする。
@@ -1498,7 +1504,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.665</title>
+  <title>VRM Color Editor - v5.4.667</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3235,7 +3241,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.665</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.667</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5236,7 +5242,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.665';
+    const APP_VERSION = 'v5.4.667';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -45319,12 +45325,22 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         samplesLoad(item);
       });
     }
-    function guidePartKind(text) {
-      const s = String(text || '').toLowerCase();
-      if (/hair|髪|前髪|後髪|pony|bangs|ツイン/.test(s)) return 'hair';
-      if (/eye|瞳|目玉|白目|まゆ|眉|lash|hitomi/.test(s)) return 'eye';
-      if (/cloth|服|wear|shirt|skirt|dress|tops|bottom|outfit|costume|靴|sock|sleeve|袖|pants|onepiece/.test(s)) return 'cloth';
-      if (/skin|肌|face|顔|body|体|hada|cheek|mouth|歯|tooth/.test(s)) return 'skin';
+    function guidePartKind(meshName, matName) {
+      const mesh = String(meshName || '').toLowerCase();
+      const mat = String(matName == null ? meshName : matName).toLowerCase();
+      const both = mesh + ' ' + mat;
+      const scalp = /地毛|hairback|hair_back|scalp|underhair|アンダーヘア/.test(both);
+      const clothRe = /cloth|服|wear|shirt|skirt|dress|tops|bottom|outfit|costume|靴|sock|sleeve|袖|pants|onepiece|suit|スーツ|下着|underwear|uniform|制服/;
+      const meshCloth = clothRe.test(mesh);
+      const matCloth = clothRe.test(mat);
+      const bodyMesh = /body|体|skin|肌|face|顔|head|頭/.test(mesh) && !meshCloth && !/hair|髪/.test(mesh);
+      const meshHair = /hair|髪|前髪|後髪|pony|bangs|ツイン/.test(mesh);
+      const matHair = /hair|髪|前髪|後髪|pony|bangs|ツイン/.test(mat);
+      if (scalp || (bodyMesh && matHair) || (bodyMesh && matCloth)) return 'other';
+      if (meshHair || (matHair && !bodyMesh)) return 'hair';
+      if (/eye|瞳|目玉|白目|まゆ|眉|lash|hitomi|eyeline|eyelash/.test(both)) return 'eye';
+      if (meshCloth || (matCloth && !bodyMesh)) return 'cloth';
+      if ((/skin|肌|hada|cheek|mouth|歯|tooth/.test(mat) || bodyMesh) && !meshCloth) return 'skin';
       return 'other';
     }
     function guideEntries() {
@@ -45341,7 +45357,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
             mesh: data.mesh,
             mat: mat,
             label: (data.name || '部品') + ' / ' + matName,
-            kind: guidePartKind((data.name || '') + ' ' + matName)
+            kind: guidePartKind(data.name || data.mesh.name || '', matName)
           });
         });
       });
@@ -45368,7 +45384,18 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const role = mesh.userData && mesh.userData.mtoonRole;
       const name = String((mesh.userData && (mesh.userData.glbSourceName || mesh.userData.mtoonBaseName)) || mesh.name || '') + ' ' + (entry.label || '');
       if (role === 'inner' || /outline|アウトライン/i.test(name)) return -999;
+      if (/地毛|hairback|hair_back|scalp|underhair|アンダーヘア/.test(name.toLowerCase())) return -999;
+      const meshName = String((mesh.userData && (mesh.userData.glbSourceName || mesh.userData.mtoonBaseName)) || mesh.name || '');
+      const meshCloth = /cloth|服|wear|shirt|skirt|dress|tops|bottom|outfit|costume|靴|sock|sleeve|袖|pants|onepiece|suit|スーツ|下着|underwear|uniform|制服/i.test(meshName);
+      const bodyMesh = /body|体|skin|肌|face|顔|head|頭/i.test(meshName) && !meshCloth && !/hair|髪/i.test(meshName);
+      if (bodyMesh && /hair|髪|cloth|服|wear|shirt|skirt|dress|tops|bottom|outfit|costume|靴|sock|sleeve|袖|pants|onepiece|suit|下着|underwear/i.test(entry.label || '')) return -999;
+      if (meshCloth && entry.kind === 'skin') return -999;
       let score = role === 'opaque' ? 40 : role === 'outer' ? 30 : role === 'thin' ? 10 : 20;
+      if (/hair|髪|前髪|後髪|pony|bangs|ツイン/i.test(meshName)) score += 80;
+      if (meshCloth) score += 80;
+      if (bodyMesh && entry.kind === 'skin') score += 80;
+      const matLabel = entry.mat ? String((entry.mat.userData && entry.mat.userData.originalMaterialName) || entry.mat.name || '') : '';
+      if (entry.kind === 'skin' && /skin|肌/i.test(matLabel)) score += 30;
       const data = meshMap.get(mesh.uuid);
       const mats = data && data.materials ? [...data.materials.values()] : [];
       if (mats.some((md) => md && (md.originalCanvas || md.currentCanvas))) score += 15;
