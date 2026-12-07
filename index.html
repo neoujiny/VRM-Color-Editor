@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.667-PRO
+  Version: v5.4.672-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,21 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.672 / 2026-12-07 / Super Grok（土台は v5.4.671）
+    変更: サンプルGLBの見本を、空と同じく GLB フォルダの中へ移した。置き場所は samples/GLB/samples-GLB-thumbs です。
+
+  v5.4.671 / 2026-12-07 / Super Grok（土台は v5.4.670）
+    変更: サンプルGLBの静止画を、灰色のJPGから透過PNGにした。動かしているWebPと同じ背景に載る。
+
+  v5.4.670 / 2026-12-07 / Super Grok（土台は v5.4.669）
+    変更: コントロールパネルの「GLBを追加」を「GLBを読み込む」にした。その下の枠へ .glb をドラッグ＆ドロップしても読み込める。
+
+  v5.4.669 / 2026-12-07 / Super Grok（土台は v5.4.668）
+    変更: サンプルGLBの見本を、空の一覧と同じ浮動窓にした。コントロールパネルの「GLBを追加」の上に「サンプルGLB」を置き、その窓を開く。
+
+  v5.4.668 / 2026-12-07 / Super Grok（土台は v5.4.667）
+    追加: samples の GLB のうち、黒猫、ウミガメ、トラ猫、カモメに見本を出す。静止画は samples/GLB-thumbs の JPG。マウスを乗せた1枚だけ、同じ名前の WebP が動く。押すと、その GLB を読む。
 
   v5.4.667 / 2026-12-06 / Super Grok（土台は v5.4.666）
     修正: 簡単ガイドで、体の部品についた衣装名を服として選ばない。服の部品についた肌の名前も、肌として選ばない。
@@ -1504,7 +1519,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.667</title>
+  <title>VRM Color Editor - v5.4.672</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -2330,7 +2345,7 @@
     body.vrma-watch #splitDivider,
     body.vrma-watch #splitLabelLeft,
     body.vrma-watch #splitLabelRight,
-    body.vrma-watch .vce-float:not(#vrmaWatchWin):not(#vceColorPop):not(#watchSkyWin):not(#watchFaceWin):not(#watchCamWin):not(#watchLoopWin):not(#watchGuestWin),
+    body.vrma-watch .vce-float:not(#vrmaWatchWin):not(#vceColorPop):not(#watchSkyWin):not(#watchGlbWin):not(#watchFaceWin):not(#watchCamWin):not(#watchLoopWin):not(#watchGuestWin),
     body.vrma-watch #stampPicker,
     body.vrma-watch #stampAimStatus,
     body.vrma-watch #vceDialog,
@@ -2340,8 +2355,8 @@
       display: none !important;
     }
     body.vrma-watch #vrmaWatchWin { z-index: 80000; }
-    #vrmaWatchWin, #watchSkyWin, #watchFaceWin, #watchCamWin, #watchLoopWin, #watchGuestWin { display: flex; flex-direction: column; overflow: visible; }
-    #vrmaWatchWin > .vce-float-head, #watchSkyWin > .vce-float-head, #watchFaceWin > .vce-float-head, #watchCamWin > .vce-float-head, #watchLoopWin > .vce-float-head, #watchGuestWin > .vce-float-head { flex: 0 0 auto; }
+    #vrmaWatchWin, #watchSkyWin, #watchGlbWin, #watchFaceWin, #watchCamWin, #watchLoopWin, #watchGuestWin { display: flex; flex-direction: column; overflow: visible; }
+    #vrmaWatchWin > .vce-float-head, #watchSkyWin > .vce-float-head, #watchGlbWin > .vce-float-head, #watchFaceWin > .vce-float-head, #watchCamWin > .vce-float-head, #watchLoopWin > .vce-float-head, #watchGuestWin > .vce-float-head { flex: 0 0 auto; }
     #vrmaWatchResize {
       position: relative; flex: 0 0 14px; height: 14px; z-index: 4;
       cursor: ns-resize; touch-action: none;
@@ -2440,6 +2455,12 @@
     #watchSkyGrid button, #watchSkySampleGrid button { padding: 0; border: 1px solid #3a3a44; background: #14181c; color: #d5dde3; cursor: pointer; text-align: left; }
     #watchSkyGrid img, #watchSkySampleGrid img { width: 100%; aspect-ratio: 2 / 1; height: auto; object-fit: cover; object-position: center top; display: block; background: #111; }
     #watchSkyGrid span, #watchSkySampleGrid span { display: block; padding: 4px 4px 5px; font-size: 10px; line-height: 1.3; }
+    #samplesGlbGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 6px; margin: 0 0 8px; }
+    #samplesGlbGrid:empty { display: none; }
+    #samplesGlbGrid button { padding: 0; border: 1px solid #3a3a44; background: #14181c; color: #d5dde3; cursor: pointer; text-align: left; }
+    #samplesGlbGrid button.is-on { outline: 2px solid #ffe082; }
+    #samplesGlbGrid img { width: 100%; aspect-ratio: 1 / 1; height: auto; object-fit: contain; display: block; background: #d4d4d4; }
+    #samplesGlbGrid span { display: block; padding: 3px 4px 4px; font-size: 10px; line-height: 1.3; }
     #watchSkySplitRows[hidden] { display: none !important; }
     #watchSkyPickImg { width: 100%; aspect-ratio: 2 / 1; height: auto; object-fit: cover; object-position: center top; display: block; border-radius: 6px; background: #111; border: 1px solid #3a3a44; }
     #watchSkyPickImg[hidden] { display: none !important; }
@@ -2452,6 +2473,18 @@
       cursor: nwse-resize; touch-action: none;
       background: linear-gradient(135deg, transparent 50%, #c4b8a4 50%);
     }
+    #watchGlbWin { width: 360px; display: flex; flex-direction: column; overflow: visible; }
+    #watchGlbWin .vce-float-body { height: 420px; overflow: auto; overscroll-behavior: contain; }
+    #watchGlbWin .watch-note { margin: 0 0 8px; font-size: 11px; color: #8e99a4; line-height: 1.45; }
+    #watchGlbWinResize {
+      position: relative; align-self: flex-end; flex: 0 0 18px; width: 28px; height: 18px; z-index: 4;
+      cursor: nwse-resize; touch-action: none;
+      background: linear-gradient(135deg, transparent 50%, #c4b8a4 50%);
+    }
+    #watchGlbSamples { display: block; width: 100%; margin: 0 0 8px; box-sizing: border-box; background: #2F4A6E; border-color: #24384f; }
+    #watchGlbSamples:hover { background: #3d5d86; }
+    #vrmaWatchWin #watchPropDrop { margin: 0 0 8px; min-height: 72px; display: flex; align-items: center; justify-content: center; }
+    #watchPropDrop.vrm-file-over { border-color: #81c784; color: #e8f5e9; background: rgba(129, 199, 132, 0.16); }
     #watchFaceWin { width: 320px; }
     #watchFaceWin .vce-float-body { height: 420px; overflow: auto; overscroll-behavior: contain; }
     #watchFacePresets { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
@@ -3241,7 +3274,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.667</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.672</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -4502,11 +4535,12 @@
           <label class="vrma-scrub">透明度<input type="range" id="watchMirrorAlpha" min="0" max="100" step="1" value="100" title="鏡の不透明度。100%がそのまま、0%は映りません"><span id="watchMirrorAlphaLabel">100%</span></label>
           <label class="watch-row"><input type="checkbox" id="watchHideDeckUnderside" checked style="width:16px; height:16px; margin:0;"> 床裏の金属パネルを隠す</label>
           <p class="watch-note">床の鏡です。色、明度、彩度、コントラスト、透明度を変えます。100%と白が、そのままの映りです。床裏を隠すと、Deck_Underside の金属パネルだけ消えます。</p>
+          <button type="button" id="watchGlbSamples" class="custom-file-btn">サンプルGLB</button>
           <div class="file-upload-wrapper">
-            <label for="watchPropFile" class="custom-file-btn">GLBを追加</label>
+            <label for="watchPropFile" class="custom-file-btn">GLBを読み込む</label>
             <input type="file" id="watchPropFile" accept=".glb,.gltf,model/gltf-binary" multiple style="display:none;">
           </div>
-          <div id="watchPropDrop" class="vrm-drop-hint">この枠へ .glb をドロップして追加します</div>
+          <div id="watchPropDrop" class="vrm-drop-hint">この枠へ .glb をドラッグ＆ドロップして読み込めます</div>
           <div id="watchPropList"></div>
           <p class="watch-note">いくつでも追加できます。目玉で、そのGLBだけ表示を切り替えます。名前を押すと選び、位置・回転・大きさのギズモが出ます。中のメッシュは、色彩編集のパーツ一覧にも出ます。VRMの書き出しには入りません。</p>
           <p class="watch-note">ステージのGLBが無いときは、床面のグリッドが出ます。下のボタンで、GLBと同じ矢印を出して位置を動かせます。足の裏に合わせられます。鑑賞を出ると、編集画面の高さへ戻します。もう一度入ると、合わせた位置に戻ります。</p>
@@ -4745,6 +4779,17 @@
           <div id="watchSkyGrid"></div>
         </div>
         <div id="watchSkyWinResize" aria-label="大きさを変える"></div>
+      </aside>
+      <aside id="watchGlbWin" class="vce-float" hidden style="width:360px; left:400px; top:120px;" aria-label="サンプルGLB">
+        <div class="vce-float-head" id="watchGlbHead">
+          <button type="button" class="vce-float-close" id="watchGlbWinClose" title="閉じる">×</button>
+          <span class="vce-float-title">サンプルGLB</span>
+        </div>
+        <div class="vce-float-body" id="watchGlbBody">
+          <p id="samplesGlbThumbNote" class="watch-note">マウスを乗せると動きます。押すとそのGLBを読みます。</p>
+          <div id="samplesGlbGrid"></div>
+        </div>
+        <div id="watchGlbWinResize" aria-label="大きさを変える"></div>
       </aside>
       <aside id="watchGuestWin" class="vce-float" hidden style="width:320px; left:736px; top:88px;" aria-label="2体目の表情と目線">
         <div class="vce-float-head" id="watchGuestHead">
@@ -5242,7 +5287,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.667';
+    const APP_VERSION = 'v5.4.672';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -39880,6 +39925,21 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const win = document.getElementById('watchSkyWin');
       if (win) win.hidden = true;
     }
+    function watchGlbClose() {
+      const win = document.getElementById('watchGlbWin');
+      if (win) win.hidden = true;
+    }
+    function watchGlbOpen() {
+      const win = document.getElementById('watchGlbWin');
+      if (!win) return;
+      win.hidden = false;
+      if (typeof raiseFloat === 'function') raiseFloat(win);
+      try {
+        const pack = samplesCatalog();
+        const glb = (pack.items || []).filter((item) => item && item.kind === 'glb');
+        samplesRenderGlbThumbs(glb);
+      } catch (_) {}
+    }
     function watchSkyOpenCatalog() {
       const win = document.getElementById('watchSkyWin');
       if (!win) return;
@@ -40444,6 +40504,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const watchWin = document.getElementById('vrmaWatchWin');
       if (watchWin) watchWin.hidden = true;
       watchSkyCloseCatalog();
+      watchGlbClose();
       watchFaceClose();
       watchLookRelease();
     }
@@ -43027,6 +43088,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const skyClear = document.getElementById('watchSkyClear');
       const skyQuery = document.getElementById('watchSkyQuery');
       if (skyList) skyList.addEventListener('click', () => { watchSkyOpenCatalog(); });
+      const glbSamples = document.getElementById('watchGlbSamples');
+      if (glbSamples) glbSamples.addEventListener('click', () => { watchGlbOpen(); });
       if (skyClear) skyClear.addEventListener('click', () => { watchSkyClear(); });
       function watchSkyApplyMode(infinite) {
         const mesh = watchSkyEnsure();
@@ -43306,6 +43369,43 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         skyGrip.addEventListener('pointermove', move);
         skyGrip.addEventListener('pointerup', up);
         skyGrip.addEventListener('pointercancel', up);
+      });
+      const glbWin = document.getElementById('watchGlbWin');
+      const glbHead = document.getElementById('watchGlbHead');
+      const glbClose = document.getElementById('watchGlbWinClose');
+      const glbGrip = document.getElementById('watchGlbWinResize');
+      if (glbClose) glbClose.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        watchGlbClose();
+      });
+      if (glbWin && glbHead && typeof vceBindFloatHead === 'function') vceBindFloatHead(glbWin, glbHead);
+      if (glbGrip && glbWin) glbGrip.addEventListener('pointerdown', (e) => {
+        if (e.button != null && e.button !== 0) return;
+        const body = document.getElementById('watchGlbBody');
+        if (!body) return;
+        e.preventDefault();
+        e.stopPropagation();
+        try { glbGrip.setPointerCapture(e.pointerId); } catch (_) {}
+        const startX = e.clientX;
+        const startY = e.clientY;
+        const startW = glbWin.getBoundingClientRect().width;
+        const startH = body.getBoundingClientRect().height;
+        const move = (ev) => {
+          const nextW = Math.max(240, Math.min(window.innerWidth - 16, startW + (ev.clientX - startX)));
+          const nextH = Math.max(160, Math.min(window.innerHeight - 80, startH + (ev.clientY - startY)));
+          glbWin.style.width = nextW + 'px';
+          body.style.height = nextH + 'px';
+          body.style.maxHeight = nextH + 'px';
+        };
+        const up = () => {
+          glbGrip.removeEventListener('pointermove', move);
+          glbGrip.removeEventListener('pointerup', up);
+          glbGrip.removeEventListener('pointercancel', up);
+        };
+        glbGrip.addEventListener('pointermove', move);
+        glbGrip.addEventListener('pointerup', up);
+        glbGrip.addEventListener('pointercancel', up);
       });
       document.querySelectorAll('#vrmaWatchWin .watch-move').forEach((btn) => {
         btn.addEventListener('click', () => {
@@ -43719,6 +43819,13 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     const VCE_HDR_THUMB = {
       'kyoto_higashiyama_june_15h_4k.hdr': 'kyoto_higashiyama_june_15h.jpg'
     };
+    const VCE_GLB_THUMB = {
+      'black_cat_loaf_tap_v2.glb': { id: 'black_cat', label: '黒猫' },
+      'green_sea_turtle_swim.glb': { id: 'sea_turtle', label: 'ウミガメ' },
+      'tabby_bobtail_scratching_v8.glb': { id: 'tabby_cat', label: 'トラ猫' },
+      'seagull_pair.glb': { id: 'seagull_pair', label: 'カモメ' }
+    };
+    const samplesGlbMotion = {};
     function samplesCatalog() {
       const kind = vcePageKind();
       if (kind === 'file') return { kind: kind, items: [] };
@@ -43892,6 +43999,62 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         fail('samples の ' + item.name + ' を読めませんでした。');
       });
     }
+    function samplesGlbMark(name) {
+      const grid = document.getElementById('samplesGlbGrid');
+      if (!grid) return;
+      grid.querySelectorAll('button').forEach((btn) => {
+        btn.classList.toggle('is-on', btn.dataset.glb === name);
+      });
+    }
+    function samplesRenderGlbThumbs(items) {
+      const grid = document.getElementById('samplesGlbGrid');
+      const note = document.getElementById('samplesGlbThumbNote');
+      const sel = document.getElementById('samplesGlb');
+      if (!grid) return;
+      grid.replaceChildren();
+      const thumbs = (items || []).filter((item) => item && item.url && VCE_GLB_THUMB[item.name]);
+      if (note) {
+        note.hidden = false;
+        note.textContent = thumbs.length
+          ? 'マウスを乗せると動きます。押すとそのGLBを読みます。'
+          : '手元のファイルでは samples のGLBは出ません。';
+      }
+      thumbs.forEach((item) => {
+        const spec = VCE_GLB_THUMB[item.name];
+        const cut = item.url.lastIndexOf('/') + 1;
+        const still = item.url.slice(0, cut) + 'samples-GLB-thumbs/' + spec.id + '_thumb.png';
+        const motion = item.url.slice(0, cut) + 'samples-GLB-thumbs/' + spec.id + '_thumb.webp';
+        if (!samplesGlbMotion[motion]) {
+          const pre = new Image();
+          pre.decoding = 'async';
+          pre.src = motion;
+          samplesGlbMotion[motion] = pre;
+        }
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.dataset.glb = item.name;
+        btn.title = item.name;
+        const img = document.createElement('img');
+        img.alt = '';
+        img.draggable = false;
+        img.src = still;
+        const span = document.createElement('span');
+        span.textContent = spec.label;
+        btn.appendChild(img);
+        btn.appendChild(span);
+        btn.addEventListener('pointerenter', () => { img.src = motion; });
+        btn.addEventListener('pointerleave', () => { img.src = still; });
+        btn.addEventListener('click', () => {
+          const index = items.findIndex((row) => row && row.name === item.name);
+          if (sel && index >= 0) sel.value = String(index);
+          samplesGlbMark(item.name);
+          samplesLoad(item);
+        });
+        grid.appendChild(btn);
+      });
+      const current = sel && items[Number(sel.value)];
+      samplesGlbMark(current ? current.name : '');
+    }
     function samplesRender(pack) {
       const modeEl = document.getElementById('samplesMode');
       const status = document.getElementById('samplesStatus');
@@ -43919,6 +44082,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       };
       bind('samplesVrma', groups.vrma);
       bind('samplesGlb', groups.glb);
+      samplesRenderGlbThumbs(groups.glb);
       bind('samplesVpo', groups.vpo);
       bind('samplesVrm', groups.vrm);
       bind('samplesScene', groups.scene);
