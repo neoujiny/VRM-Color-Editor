@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.676-PRO
+  Version: v5.4.677-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.677 / 2026-12-08 / Super Grok（土台は v5.4.676）
+    追加: シーンのセット「車窓」。samples/asset/train_window_set の車内、近い景色、遠い景色を等倍の同じ原点に出し、12秒の動きを揃える。空は2KのHDR。陽は低い午後の光、影は車体のまわりだけ。窓ガラスは影を落とさない。しまうと陽と影の設定を戻す。
 
   v5.4.676 / 2026-12-08 / Super Grok（土台は v5.4.675）
     追加: samples に GLB/spire_basilica.glb と GLB/spire_basilica_back100m.glb。見本は spire_basilica_thumb の透過PNGとWebPを、両方で使う。
@@ -1531,7 +1534,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.676</title>
+  <title>VRM Color Editor - v5.4.677</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -2493,8 +2496,9 @@
       cursor: nwse-resize; touch-action: none;
       background: linear-gradient(135deg, transparent 50%, #c4b8a4 50%);
     }
-    #watchGlbSamples { display: block; width: 100%; margin: 0 0 8px; box-sizing: border-box; background: #2F4A6E; border-color: #24384f; }
-    #watchGlbSamples:hover { background: #3d5d86; }
+    #watchGlbSamples, #watchSceneTrain { display: block; width: 100%; margin: 0 0 8px; box-sizing: border-box; background: #2F4A6E; border-color: #24384f; }
+    #watchGlbSamples:hover, #watchSceneTrain:hover { background: #3d5d86; }
+    #watchSceneTrain[aria-pressed="true"] { background: #1c3a44; }
     #vrmaWatchWin #watchPropDrop { margin: 0 0 8px; min-height: 72px; display: flex; align-items: center; justify-content: center; }
     #watchPropDrop.vrm-file-over { border-color: #81c784; color: #e8f5e9; background: rgba(129, 199, 132, 0.16); }
     #watchFaceWin { width: 320px; }
@@ -3286,7 +3290,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.676</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.677</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -4547,6 +4551,9 @@
           <label class="vrma-scrub">透明度<input type="range" id="watchMirrorAlpha" min="0" max="100" step="1" value="100" title="鏡の不透明度。100%がそのまま、0%は映りません"><span id="watchMirrorAlphaLabel">100%</span></label>
           <label class="watch-row"><input type="checkbox" id="watchHideDeckUnderside" checked style="width:16px; height:16px; margin:0;"> 床裏の金属パネルを隠す</label>
           <p class="watch-note">床の鏡です。色、明度、彩度、コントラスト、透明度を変えます。100%と白が、そのままの映りです。床裏を隠すと、Deck_Underside の金属パネルだけ消えます。</p>
+          <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16h18"/><path d="M5 16V9l7-4 7 4v7"/><path d="M9 16v-4h6v4"/></svg></span>シーン</h4>
+          <button type="button" id="watchSceneTrain" class="custom-file-btn" aria-pressed="false">車窓のセット</button>
+          <p id="watchSceneTrainNote" class="watch-note">車内、流れる景色、空を同じ位置に出します。通常のGLBのように縮小したり、横へずらしたりしません。もう一度押すと外します。</p>
           <button type="button" id="watchGlbSamples" class="custom-file-btn">サンプルGLB</button>
           <div class="file-upload-wrapper">
             <label for="watchPropFile" class="custom-file-btn">GLBを読み込む</label>
@@ -5299,7 +5306,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.676';
+    const APP_VERSION = 'v5.4.677';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -6764,7 +6771,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function alignVrmaStageToFeet() {
       if (!vrmaStageRoot.children.length || vrmaStageUserMoved) return;
       vrmaStageRoot.children.forEach((child) => {
-        if (child.userData && child.userData.watchProp && !child.userData.watchUserMoved) alignWatchPropToFeet(child);
+        if (child.userData && (child.userData.vceSceneSet || child.userData.watchUserMoved)) return;
+        if (child.userData && child.userData.watchProp) alignWatchPropToFeet(child);
       });
     }
     function watchPropTargets() {
@@ -6951,6 +6959,15 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const index = watchProps.findIndex((prop) => prop.id === id);
       if (index < 0) return;
       const prop = watchProps[index];
+      if (prop.sceneSet && !watchRemoveProp.batch) {
+        const ids = watchProps.filter((item) => item && item.sceneSet === prop.sceneSet).map((item) => item.id);
+        watchRemoveProp.batch = true;
+        try { ids.forEach((itemId) => watchRemoveProp(itemId)); }
+        finally { watchRemoveProp.batch = false; }
+        try { watchSceneRestoreLight(); } catch (_) {}
+        try { watchSceneTrainButton(); } catch (_) {}
+        return;
+      }
       watchProps.splice(index, 1);
       if (prop.mixer) prop.mixer.stopAllAction();
       try { if (typeof watchLoopMark === 'function') watchLoopMark(); } catch (_) {}
@@ -7269,6 +7286,189 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         resolve(false);
       });
       });
+    }
+
+    const VCE_SCENE_SETS = {
+      train_window_set: {
+        id: 'train_window_set',
+        label: '車窓',
+        folder: 'asset/train_window_set/',
+        sky: 'train_window_sky_2k.hdr',
+        skyName: '車窓の空',
+        sun: [-0.406, 0.276, 0.871],
+        members: [
+          { file: 'train_window_car_interior.glb', role: 'interior', label: '車内' },
+          { file: 'train_window_near_loop.glb', role: 'near', label: '近い景色' },
+          { file: 'train_window_backdrop_layers.glb', role: 'far', label: '遠い景色' }
+        ],
+        shadow: { cx: 0, cy: 1, cz: 0.8, radius: 29 }
+      }
+    };
+    let watchSceneBusy = false;
+    let watchSceneLightSaved = null;
+    function watchSceneTrainButton() {
+      const btn = document.getElementById('watchSceneTrain');
+      if (!btn) return;
+      const on = watchProps.some((prop) => prop && prop.sceneSet === 'train_window_set');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '車窓のセットをしまう' : '車窓のセット';
+    }
+    function watchSceneTrainNote(text) {
+      const note = document.getElementById('watchSceneTrainNote');
+      if (note && text) note.textContent = text;
+    }
+    function watchSceneNoShadow(obj) {
+      let node = obj;
+      while (node) {
+        if (node.name === 'Window_Glass') return true;
+        if (node.userData && node.userData.castShadow === false) return true;
+        node = node.parent;
+      }
+      return false;
+    }
+    function watchSceneApplyLight(set) {
+      const dir = lightsEdited && lightsEdited.dir;
+      const amb = lightsEdited && lightsEdited.amb;
+      if (!dir || !amb || watchSceneLightSaved) return;
+      const shadow = document.getElementById('watchPropShadow');
+      const inten = document.getElementById('watchSunIntensity');
+      watchSceneLightSaved = {
+        pos: dir.position.clone(),
+        intensity: inten ? inten.value : String(dir.intensity),
+        amb: amb.intensity,
+        shadow: !!(shadow && shadow.checked)
+      };
+      if (set.sun && set.sun.length === 3) dir.position.set(set.sun[0], set.sun[1], set.sun[2]);
+      if (inten) inten.value = '3';
+      try { watchSyncSun(); } catch (_) {}
+      amb.intensity = 0.12;
+      if (shadow && !shadow.checked) {
+        shadow.checked = true;
+        shadow.dispatchEvent(new Event('change'));
+      }
+      watchPropShadowSig = '';
+    }
+    function watchSceneRestoreLight() {
+      if (!watchSceneLightSaved) return;
+      const saved = watchSceneLightSaved;
+      watchSceneLightSaved = null;
+      const dir = lightsEdited && lightsEdited.dir;
+      const amb = lightsEdited && lightsEdited.amb;
+      if (dir && saved.pos) dir.position.copy(saved.pos);
+      if (amb && isFinite(saved.amb)) amb.intensity = saved.amb;
+      const inten = document.getElementById('watchSunIntensity');
+      if (inten && saved.intensity != null) inten.value = saved.intensity;
+      try { watchSyncSun(); } catch (_) {}
+      const shadow = document.getElementById('watchPropShadow');
+      if (shadow && shadow.checked !== !!saved.shadow) {
+        shadow.checked = !!saved.shadow;
+        shadow.dispatchEvent(new Event('change'));
+      }
+      watchPropShadowSig = '';
+    }
+    function watchSceneAdopt(gltf, set, member) {
+      const scene = gltf.scene || (gltf.scenes && gltf.scenes[0]);
+      if (!scene) return null;
+      const group = new THREE.Group();
+      group.name = member.label;
+      group.userData.watchProp = true;
+      group.userData.watchVisible = true;
+      group.userData.vceStage = true;
+      group.userData.vceSceneSet = set.id;
+      scene.traverse((obj) => {
+        obj.userData.vceStage = true;
+        obj.userData.watchPropId = '';
+        if (!obj.isMesh) return;
+        obj.userData.editorOnly = false;
+        if (member.role === 'far' || watchSceneNoShadow(obj)) obj.userData.vceNoShadow = true;
+        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+        mats.forEach((mat) => { if (mat) mat.side = THREE.DoubleSide; });
+      });
+      group.add(scene);
+      group.position.set(0, 0, 0);
+      group.rotation.set(0, 0, 0);
+      group.scale.set(1, 1, 1);
+      vrmaStageRoot.add(group);
+      let mixer = null;
+      const clips = gltf.animations || [];
+      const clipDurations = [];
+      if (clips.length) {
+        mixer = new THREE.AnimationMixer(scene);
+        clips.forEach((clip) => {
+          const action = mixer.clipAction(clip);
+          action.reset().setLoop(THREE.LoopRepeat, Infinity).play();
+          if (clip && isFinite(clip.duration) && clip.duration > 0.05) clipDurations.push(clip.duration);
+        });
+        vrmaStageMixer = mixer;
+      }
+      const prop = {
+        id: 'wp-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+        name: member.label,
+        root: group,
+        mixer: mixer,
+        builtIn: false,
+        sceneSet: set.id,
+        sceneRole: member.role,
+        sceneShadow: member.role === 'interior' ? set.shadow : null,
+        clipDurations: clipDurations.slice()
+      };
+      scene.traverse((obj) => { if (obj.isMesh) obj.userData.watchPropId = prop.id; });
+      watchProps.push(prop);
+      try { watchTagPropMeshes(prop); } catch (err) { console.error(err); }
+      return prop;
+    }
+    async function watchSceneTrainToggle() {
+      const set = VCE_SCENE_SETS.train_window_set;
+      if (watchSceneBusy) return;
+      const existing = watchProps.filter((prop) => prop && prop.sceneSet === set.id);
+      if (existing.length) {
+        watchRemoveProp(existing[0].id);
+        watchSceneTrainNote('車内、流れる景色、空を同じ位置に出します。通常のGLBのように縮小したり、横へずらしたりしません。もう一度押すと外します。');
+        return;
+      }
+      if (typeof vcePageKind === 'function' && vcePageKind() === 'file') {
+        watchSceneTrainNote('このページはファイルとして開いています。samples の車窓は読めません。');
+        return;
+      }
+      watchSceneBusy = true;
+      watchSceneTrainButton();
+      watchSceneTrainNote('車窓を読んでいます。終わるまで、もう押さないでください。');
+      const base = new URL('samples/', location.href);
+      const made = [];
+      try {
+        const loader = new GLTFLoader();
+        for (let i = 0; i < set.members.length; i++) {
+          const member = set.members[i];
+          const url = samplesSafe(base, set.folder + member.file);
+          if (!url) throw new Error('url');
+          const res = await fetch(url, { cache: 'no-store' });
+          if (!res.ok) throw new Error('http ' + res.status);
+          const buf = await res.arrayBuffer();
+          const gltf = await new Promise((resolve, reject) => loader.parse(buf, '', resolve, () => reject(new Error('glb'))));
+          const prop = watchSceneAdopt(gltf, set, member);
+          if (!prop) throw new Error('empty');
+          made.push(prop);
+        }
+        try { if (typeof watchLoopMark === 'function') watchLoopMark(); } catch (_) {}
+        watchSyncStageName();
+        syncVrmaStageVis();
+        if (made[0]) watchFocusProp(made[0].id);
+        if (typeof watchSceneRenderFiles === 'function') watchSceneRenderFiles();
+        watchSceneApplyLight(set);
+        const skyUrl = samplesSafe(base, set.folder + set.sky);
+        if (skyUrl && typeof watchSkyFromUrl === 'function') {
+          try { await watchSkyFromUrl(skyUrl, set.skyName, { quiet: true }); } catch (err) { console.error(err); }
+        }
+        try { vceSyncViewFar(); } catch (_) {}
+        watchSceneTrainNote('車窓を出しました。景色は12秒で一周します。陽は低い午後の光に、影は車体のまわりだけにしています。');
+      } catch (err) {
+        console.error(err);
+        if (made.length) watchRemoveProp(made[0].id);
+        watchSceneTrainNote('車窓を読めませんでした。samples/asset/train_window_set に、3つのGLBと空のHDRがあるか確認してください。');
+      } finally {
+        watchSceneBusy = false;
+        watchSceneTrainButton();
+      }
     }
 
     document.getElementById('toggleGrid').addEventListener('change', (e) => {
@@ -38167,7 +38367,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       renderer.shadowMap.type = THREE.PCFShadowMap;
       renderer.shadowMap.autoUpdate = false;
       dir.castShadow = true;
-      dir.shadow.mapSize.set(1024, 1024);
       dir.shadow.bias = -0.0008;
       dir.shadow.normalBias = 0.02;
       dir.shadow.radius = 1;
@@ -38190,19 +38389,31 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (moving || sig !== watchPropShadowSig || !watchPropFit) {
         _watchPropBox.makeEmpty();
         let any = false;
+        const sceneProp = (typeof watchProps !== 'undefined' && watchProps) ? watchProps.find((prop) => prop && prop.sceneShadow && prop.root) : null;
         watchEachPropShadowMesh((mesh) => {
           const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
-          const solid = !!mesh.visible && mats.some(watchPropMatSolid);
+          const blocked = !!(mesh.userData && mesh.userData.vceNoShadow);
+          const solid = !blocked && !!mesh.visible && mats.some(watchPropMatSolid);
           mesh.castShadow = solid;
           mesh.receiveShadow = solid;
           if (solid) mats.forEach((mat) => { if (watchPropMatSolid(mat)) watchPropShadowInstall(mat); });
-          if (!solid) return;
+          if (!solid || sceneProp) return;
           _watchPropMeshBox.setFromObject(mesh);
           if (_watchPropMeshBox.isEmpty()) return;
           _watchPropBox.union(_watchPropMeshBox);
           any = true;
         });
-        if (!any) {
+        if (sceneProp) {
+          sceneProp.root.updateWorldMatrix(true, false);
+          _watchPropCenter.set(sceneProp.sceneShadow.cx, sceneProp.sceneShadow.cy, sceneProp.sceneShadow.cz).applyMatrix4(sceneProp.root.matrixWorld);
+          watchPropFit = {
+            x: _watchPropCenter.x, y: _watchPropCenter.y, z: _watchPropCenter.z,
+            radius: sceneProp.sceneShadow.radius, scene: true,
+            ax: _watchPropAim.x, ay: _watchPropAim.y, az: _watchPropAim.z
+          };
+          watchPropShadowSig = sig;
+          renderer.shadowMap.needsUpdate = true;
+        } else if (!any) {
           watchPropFit = null;
           renderer.shadowMap.enabled = false;
           renderer.shadowMap.needsUpdate = false;
@@ -38219,7 +38430,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
       if (!watchPropFit) return;
       const fit = watchPropFit;
-      const dist = fit.radius * 3;
+      const dist = fit.scene ? Math.max(40, fit.radius * 2) : fit.radius * 3;
+      const mapSize = fit.scene ? 2048 : 1024;
+      if (dir.shadow.mapSize.x !== mapSize) dir.shadow.mapSize.set(mapSize, mapSize);
       dir.target.position.set(fit.x, fit.y, fit.z);
       dir.position.set(fit.x, fit.y, fit.z).addScaledVector(_watchPropAim.set(fit.ax, fit.ay, fit.az), dist);
       dir.target.updateMatrixWorld();
@@ -38228,8 +38441,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       dir.shadow.camera.right = fit.radius;
       dir.shadow.camera.top = fit.radius;
       dir.shadow.camera.bottom = -fit.radius;
-      dir.shadow.camera.near = Math.max(0.05, dist * 0.25);
-      dir.shadow.camera.far = dist + fit.radius * 2;
+      dir.shadow.camera.near = fit.scene ? 1 : Math.max(0.05, dist * 0.25);
+      dir.shadow.camera.far = fit.scene ? 180 : dist + fit.radius * 2;
       dir.shadow.camera.updateProjectionMatrix();
       if (moving) renderer.shadowMap.needsUpdate = true;
     }
@@ -43162,6 +43375,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (skyList) skyList.addEventListener('click', () => { watchSkyOpenCatalog(); });
       const glbSamples = document.getElementById('watchGlbSamples');
       if (glbSamples) glbSamples.addEventListener('click', () => { watchGlbOpen(); });
+      const sceneTrain = document.getElementById('watchSceneTrain');
+      if (sceneTrain) sceneTrain.addEventListener('click', () => { watchSceneTrainToggle(); });
       if (skyClear) skyClear.addEventListener('click', () => { watchSkyClear(); });
       function watchSkyApplyMode(infinite) {
         const mesh = watchSkyEnsure();
