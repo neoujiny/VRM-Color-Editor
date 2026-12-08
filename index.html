@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.674-PRO
+  Version: v5.4.676-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,12 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.676 / 2026-12-08 / Super Grok（土台は v5.4.675）
+    追加: samples に GLB/spire_basilica.glb と GLB/spire_basilica_back100m.glb。見本は spire_basilica_thumb の透過PNGとWebPを、両方で使う。
+
+  v5.4.675 / 2026-12-08 / Super Grok（土台は v5.4.674）
+    追加: 読み込んだGLBの一番遠い角が100mを超えるときだけ、カメラの奥をそこまで広げる。GLBを外すと100mに戻る。手前は0.1mのまま。
 
   v5.4.674 / 2026-12-07 / Super Grok（土台は v5.4.673）
     追加: サンプルGLBの見本を、samples の GLB 13件すべてにした。静止画は透過PNG、マウスを乗せた1枚だけ WebP。
@@ -1525,7 +1531,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.674</title>
+  <title>VRM Color Editor - v5.4.676</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3280,7 +3286,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.674</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.676</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5293,7 +5299,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.674';
+    const APP_VERSION = 'v5.4.676';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -38227,6 +38233,65 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       dir.shadow.camera.updateProjectionMatrix();
       if (moving) renderer.shadowMap.needsUpdate = true;
     }
+    const VCE_VIEW_FAR = 100;
+    const vceFarCorner = new THREE.Vector3();
+    function vceRootShown(root) {
+      let node = root;
+      while (node) {
+        if (node.visible === false) return false;
+        node = node.parent;
+      }
+      return true;
+    }
+    function vceLocalBounds(root) {
+      if (!root) return null;
+      if (!root.userData) root.userData = {};
+      if (root.userData.vceLocalBox) return root.userData.vceLocalBox;
+      root.updateWorldMatrix(true, true);
+      const world = new THREE.Box3().setFromObject(root);
+      if (world.isEmpty()) return null;
+      const inv = new THREE.Matrix4().copy(root.matrixWorld).invert();
+      const local = new THREE.Box3();
+      const xs = [world.min.x, world.max.x];
+      const ys = [world.min.y, world.max.y];
+      const zs = [world.min.z, world.max.z];
+      for (let ix = 0; ix < 2; ix++) for (let iy = 0; iy < 2; iy++) for (let iz = 0; iz < 2; iz++) {
+        vceFarCorner.set(xs[ix], ys[iy], zs[iz]).applyMatrix4(inv);
+        local.expandByPoint(vceFarCorner);
+      }
+      if (local.isEmpty()) return null;
+      root.userData.vceLocalBox = local;
+      return local;
+    }
+    function vceFarReach(cam) {
+      let reach = VCE_VIEW_FAR;
+      const consider = (root) => {
+        if (!root || !vceRootShown(root)) return;
+        const box = vceLocalBounds(root);
+        if (!box) return;
+        root.updateWorldMatrix(true, false);
+        const m = root.matrixWorld;
+        const xs = [box.min.x, box.max.x];
+        const ys = [box.min.y, box.max.y];
+        const zs = [box.min.z, box.max.z];
+        for (let ix = 0; ix < 2; ix++) for (let iy = 0; iy < 2; iy++) for (let iz = 0; iz < 2; iz++) {
+          const dist = vceFarCorner.set(xs[ix], ys[iy], zs[iz]).applyMatrix4(m).distanceTo(cam.position);
+          if (dist > reach) reach = dist;
+        }
+      };
+      if (typeof watchProps !== 'undefined' && watchProps) watchProps.forEach((prop) => { if (prop && prop.root) consider(prop.root); });
+      if (typeof attachGroups !== 'undefined' && attachGroups) attachGroups.forEach((group) => { if (group && group.root) consider(group.root); });
+      return reach;
+    }
+    function vceSyncViewFar() {
+      [cameraSingle, cameraLeft, cameraRight].forEach((cam) => {
+        if (!cam) return;
+        const next = Math.max(VCE_VIEW_FAR, vceFarReach(cam) * 1.02);
+        if (Math.abs(cam.far - next) < 0.5) return;
+        cam.far = next;
+        cam.updateProjectionMatrix();
+      });
+    }
     function watchBeforeRender(step) {
       if (!vrmaWatchOn || !watchReady) return;
       try { watchAutoCamApply(); } catch (_) {}
@@ -38297,6 +38362,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         }
       } catch (err) { console.error(err); }
       try { watchPropShadowFrame(); } catch (err) { console.error(err); }
+      try { vceSyncViewFar(); } catch (err) { console.error(err); }
     }
     function watchAfterRender(camera) {
       if (!vrmaWatchOn || !watchReady || !vrmEdited) return;
@@ -43805,6 +43871,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       'GLB/seagull_pair.glb',
       'GLB/silver-garden-stage-v2.glb',
       'GLB/spiral_cocoon_v2.glb',
+      'GLB/spire_basilica.glb',
+      'GLB/spire_basilica_back100m.glb',
       'GLB/tabby_bobtail_scratching_v8.glb',
       'GLB/vtol.glb',
       'GLB/xmas-table-v2.glb',
@@ -43836,6 +43904,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       'seagull_pair.glb': { id: 'seagull_pair', label: 'カモメ' },
       'silver-garden-stage-v2.glb': { id: 'silver-garden-stage-v2', label: '銀閣寺' },
       'spiral_cocoon_v2.glb': { id: 'spiral_cocoon_v2', label: '螺旋の繭' },
+      'spire_basilica.glb': { id: 'spire_basilica', label: '大聖堂' },
+      'spire_basilica_back100m.glb': { id: 'spire_basilica', label: '大聖堂（100m後ろ）' },
       'tabby_bobtail_scratching_v8.glb': { id: 'tabby_cat', label: 'トラ猫' },
       'vtol.glb': { id: 'vtol', label: 'VTOL' },
       'xmas-table-v2.glb': { id: 'xmas-table-v2', label: 'クリスマス' }
@@ -44698,7 +44768,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
 
       try {
         if (vrmaWatchOn) watchBeforeRender(watchStep);
-        else watchHideWatchGizmos();
+        else {
+          watchHideWatchGizmos();
+          vceSyncViewFar();
+        }
       } catch (err) { console.error(err); }
       if (vrmEdited) {
         const leftW = Math.floor(viewerWidth * splitRatio); const rightW = viewerWidth - leftW;
