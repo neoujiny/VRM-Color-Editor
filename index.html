@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.678-PRO
+  Version: v5.4.679-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.679 / 2026-12-08 / Super Grok（土台は v5.4.678）
+    変更: 車窓は、中景と遠景を先に広い奥行きで描き、そのあと人型・車内・近景を描く。中景は100mでは切れない。遠い景色は光を足さない。影の範囲は車体のまわり29m、光の方向の奥行きは5〜160m。窓ガラスは影を落とさない。床と座席と線路が影を受ける。人型のMToonも影を受ける。
 
   v5.4.678 / 2026-12-08 / Super Grok（土台は v5.4.677）
     修正: 動きの無いGLBが先にあると、その後ろのGLBの再生が止まっていた。動きのあるものだけ進める。車窓の近景と遠景が動く。
@@ -1537,7 +1540,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.678</title>
+  <title>VRM Color Editor - v5.4.679</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3293,7 +3296,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.678</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.679</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5309,7 +5312,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.678';
+    const APP_VERSION = 'v5.4.679';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -7338,11 +7341,19 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const inten = document.getElementById('watchSunIntensity');
       watchSceneLightSaved = {
         pos: dir.position.clone(),
+        arrow: watchSunArrow ? watchSunArrow.quaternion.clone() : null,
         intensity: inten ? inten.value : String(dir.intensity),
         amb: amb.intensity,
         shadow: !!(shadow && shadow.checked)
       };
-      if (set.sun && set.sun.length === 3) dir.position.set(set.sun[0], set.sun[1], set.sun[2]);
+      if (set.sun && set.sun.length === 3) {
+        const aim = new THREE.Vector3(set.sun[0], set.sun[1], set.sun[2]);
+        if (aim.lengthSq() > 1e-8) {
+          aim.normalize();
+          dir.position.copy(aim);
+          if (watchSunArrow) watchSunArrow.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), aim);
+        }
+      }
       if (inten) inten.value = '3';
       try { watchSyncSun(); } catch (_) {}
       amb.intensity = 0.12;
@@ -7359,6 +7370,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const dir = lightsEdited && lightsEdited.dir;
       const amb = lightsEdited && lightsEdited.amb;
       if (dir && saved.pos) dir.position.copy(saved.pos);
+      if (saved.arrow && watchSunArrow) watchSunArrow.quaternion.copy(saved.arrow);
       if (amb && isFinite(saved.amb)) amb.intensity = saved.amb;
       const inten = document.getElementById('watchSunIntensity');
       if (inten && saved.intensity != null) inten.value = saved.intensity;
@@ -7369,6 +7381,51 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         shadow.dispatchEvent(new Event('change'));
       }
       watchPropShadowSig = '';
+      try { watchSceneVrmReceive(false); } catch (_) {}
+    }
+    function watchSceneToUnlit(mat) {
+      if (!mat || mat.isMeshBasicMaterial) return mat;
+      if (mat.userData && mat.userData.vceUnlit) return mat.userData.vceUnlit;
+      const basic = new THREE.MeshBasicMaterial({
+        map: mat.map || null,
+        color: mat.color ? mat.color.clone() : new THREE.Color(0xffffff),
+        transparent: !!mat.transparent || (mat.opacity != null && mat.opacity < 0.999),
+        opacity: mat.opacity == null ? 1 : mat.opacity,
+        alphaTest: mat.alphaTest || 0,
+        side: mat.side || THREE.DoubleSide,
+        depthWrite: mat.depthWrite !== false,
+        vertexColors: !!mat.vertexColors,
+        toneMapped: false
+      });
+      basic.name = mat.name || '';
+      if (mat.alphaMap) basic.alphaMap = mat.alphaMap;
+      if (!mat.userData) mat.userData = {};
+      mat.userData.vceUnlit = basic;
+      return basic;
+    }
+    function watchSceneMarkMesh(obj, role) {
+      const name = obj.name || '';
+      obj.userData.vceSceneRole = role;
+      if (role === 'far') {
+        obj.layers.set(1);
+        obj.userData.vceNoShadow = true;
+        obj.userData.vceCast = false;
+        obj.userData.vceReceive = false;
+        return;
+      }
+      if (watchSceneNoShadow(obj)) {
+        obj.userData.vceNoShadow = true;
+        obj.userData.vceCast = false;
+        obj.userData.vceReceive = false;
+        return;
+      }
+      if (role === 'near') {
+        obj.userData.vceCast = /Near_Pole|Near_Tree|Near_Wood|Near_Concrete/.test(name);
+        obj.userData.vceReceive = /Near_Ground|Near_Ballast/.test(name);
+        return;
+      }
+      obj.userData.vceCast = name === 'Car_Walls' || name === 'Car_Ceiling' || name === 'Car_Body_Exterior' || name === 'Car_Trim_Frames_Doors' || name === 'Car_Gangway_Door_Panels';
+      obj.userData.vceReceive = name === 'Car_Floor' || name === 'Car_Seats' || name === 'Car_Seat_Bases';
     }
     function watchSceneAdopt(gltf, set, member) {
       const scene = gltf.scene || (gltf.scenes && gltf.scenes[0]);
@@ -7382,11 +7439,16 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       scene.traverse((obj) => {
         obj.userData.vceStage = true;
         obj.userData.watchPropId = '';
+        if (member.role === 'far') obj.layers.set(1);
         if (!obj.isMesh) return;
         obj.userData.editorOnly = false;
-        if (member.role === 'far' || watchSceneNoShadow(obj)) obj.userData.vceNoShadow = true;
+        watchSceneMarkMesh(obj, member.role);
         const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
         mats.forEach((mat) => { if (mat) mat.side = THREE.DoubleSide; });
+        if (member.role === 'far') {
+          const next = mats.map(watchSceneToUnlit);
+          obj.material = Array.isArray(obj.material) ? next : next[0];
+        }
       });
       group.add(scene);
       group.position.set(0, 0, 0);
@@ -9467,7 +9529,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function renderLeftPreview(cam) {
       if (typeof texBudgetPreviewActive === 'function' && texBudgetPreviewActive()) {
         const swaps = texBudgetApplyPreview();
-        try { renderer.render(sceneEdited, viewCamera(cam)); }
+        try { watchSceneRender(viewCamera(cam)); }
         finally { texBudgetRestorePreview(swaps); }
         return;
       }
@@ -38396,12 +38458,20 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const sceneProp = (typeof watchProps !== 'undefined' && watchProps) ? watchProps.find((prop) => prop && prop.sceneShadow && prop.root) : null;
         watchEachPropShadowMesh((mesh) => {
           const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+          if (mesh.userData && mesh.userData.vceSceneRole) {
+            const cast = !!mesh.userData.vceCast && !!mesh.visible;
+            const receive = !!mesh.userData.vceReceive && !!mesh.visible;
+            mesh.castShadow = cast;
+            mesh.receiveShadow = receive;
+            if (receive) mats.forEach((mat) => { if (watchPropMatSolid(mat)) watchPropShadowInstall(mat); });
+            return;
+          }
           const blocked = !!(mesh.userData && mesh.userData.vceNoShadow);
           const solid = !blocked && !!mesh.visible && mats.some(watchPropMatSolid);
           mesh.castShadow = solid;
           mesh.receiveShadow = solid;
           if (solid) mats.forEach((mat) => { if (watchPropMatSolid(mat)) watchPropShadowInstall(mat); });
-          if (!solid || sceneProp) return;
+          if (!solid) return;
           _watchPropMeshBox.setFromObject(mesh);
           if (_watchPropMeshBox.isEmpty()) return;
           _watchPropBox.union(_watchPropMeshBox);
@@ -38424,17 +38494,18 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           dir.castShadow = false;
           watchPropShadowSig = sig;
           return;
+        } else {
+          _watchPropBox.getCenter(_watchPropCenter);
+          const size = _watchPropBox.getSize(new THREE.Vector3());
+          const radius = Math.max(0.45, 0.5 * Math.sqrt(size.x * size.x + size.y * size.y + size.z * size.z));
+          watchPropFit = { x: _watchPropCenter.x, y: _watchPropCenter.y, z: _watchPropCenter.z, radius: radius, ax: _watchPropAim.x, ay: _watchPropAim.y, az: _watchPropAim.z };
+          watchPropShadowSig = sig;
+          renderer.shadowMap.needsUpdate = true;
         }
-        _watchPropBox.getCenter(_watchPropCenter);
-        const size = _watchPropBox.getSize(new THREE.Vector3());
-        const radius = Math.max(0.45, 0.5 * Math.sqrt(size.x * size.x + size.y * size.y + size.z * size.z));
-        watchPropFit = { x: _watchPropCenter.x, y: _watchPropCenter.y, z: _watchPropCenter.z, radius: radius, ax: _watchPropAim.x, ay: _watchPropAim.y, az: _watchPropAim.z };
-        watchPropShadowSig = sig;
-        renderer.shadowMap.needsUpdate = true;
       }
       if (!watchPropFit) return;
       const fit = watchPropFit;
-      const dist = fit.scene ? Math.max(40, fit.radius * 2) : fit.radius * 3;
+      const dist = fit.scene ? 90 : fit.radius * 3;
       const mapSize = fit.scene ? 2048 : 1024;
       if (dir.shadow.mapSize.x !== mapSize) dir.shadow.mapSize.set(mapSize, mapSize);
       dir.target.position.set(fit.x, fit.y, fit.z);
@@ -38445,8 +38516,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       dir.shadow.camera.right = fit.radius;
       dir.shadow.camera.top = fit.radius;
       dir.shadow.camera.bottom = -fit.radius;
-      dir.shadow.camera.near = fit.scene ? 1 : Math.max(0.05, dist * 0.25);
-      dir.shadow.camera.far = fit.scene ? 180 : dist + fit.radius * 2;
+      dir.shadow.camera.near = fit.scene ? 5 : Math.max(0.05, dist * 0.25);
+      dir.shadow.camera.far = fit.scene ? 160 : dist + fit.radius * 2;
       dir.shadow.camera.updateProjectionMatrix();
       if (moving) renderer.shadowMap.needsUpdate = true;
     }
@@ -38508,6 +38579,82 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         cam.far = next;
         cam.updateProjectionMatrix();
       });
+    }
+    function watchSceneFarActive() {
+      return typeof watchProps !== 'undefined' && watchProps.some((prop) => prop && prop.sceneRole === 'far' && prop.root);
+    }
+    function watchSceneCloseFar(cam) {
+      let reach = 100;
+      if (!cam) return reach;
+      watchProps.forEach((prop) => {
+        if (!prop || !prop.root || prop.sceneRole === 'far' || !prop.sceneSet) return;
+        const box = vceLocalBounds(prop.root);
+        if (!box) return;
+        prop.root.updateWorldMatrix(true, false);
+        const m = prop.root.matrixWorld;
+        const xs = [box.min.x, box.max.x];
+        const ys = [box.min.y, box.max.y];
+        const zs = [box.min.z, box.max.z];
+        for (let ix = 0; ix < 2; ix++) for (let iy = 0; iy < 2; iy++) for (let iz = 0; iz < 2; iz++) {
+          const dist = vceFarCorner.set(xs[ix], ys[iy], zs[iz]).applyMatrix4(m).distanceTo(cam.position);
+          if (dist > reach) reach = dist;
+        }
+      });
+      return Math.max(100, reach * 1.02);
+    }
+    function watchSceneRender(cam) {
+      if (!cam || !watchSceneFarActive()) {
+        renderer.render(sceneEdited, cam);
+        return;
+      }
+      const prevNear = cam.near;
+      const prevFar = cam.far;
+      const prevMask = cam.layers.mask;
+      const prevAuto = renderer.autoClear;
+      cam.layers.set(1);
+      cam.near = 1;
+      cam.far = Math.max(prevFar, 100);
+      cam.updateProjectionMatrix();
+      renderer.autoClear = true;
+      renderer.render(sceneEdited, cam);
+      renderer.clearDepth();
+      cam.layers.set(0);
+      cam.near = 0.1;
+      cam.far = watchSceneCloseFar(cam);
+      cam.updateProjectionMatrix();
+      renderer.autoClear = false;
+      renderer.render(sceneEdited, cam);
+      renderer.autoClear = prevAuto;
+      cam.near = prevNear;
+      cam.far = prevFar;
+      cam.layers.mask = prevMask;
+      cam.updateProjectionMatrix();
+    }
+    function watchSceneSkyLayer() {
+      if (!watchSky) return;
+      const layer = watchSceneFarActive() ? 1 : 0;
+      watchSky.layers.set(layer);
+      watchSky.traverse((obj) => obj.layers.set(layer));
+    }
+    function watchSceneVrmReceive(on) {
+      if (typeof vrmEdited === 'undefined' || !vrmEdited || !vrmEdited.scene) return;
+      const id = vrmEdited.scene.uuid;
+      if (watchSceneVrmReceive.id === id && watchSceneVrmReceive.on === !!on) return;
+      vrmEdited.scene.traverse((obj) => {
+        if (!obj.isMesh) return;
+        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+        if (mats.some((mat) => mat && mat.side === THREE.BackSide)) return;
+        if (on) {
+          if (obj.userData.vcePrevReceive == null) obj.userData.vcePrevReceive = !!obj.receiveShadow;
+          obj.receiveShadow = true;
+        } else if (obj.userData.vcePrevReceive != null) {
+          obj.receiveShadow = !!obj.userData.vcePrevReceive;
+          delete obj.userData.vcePrevReceive;
+        }
+        mats.forEach((mat) => { if (mat) mat.needsUpdate = true; });
+      });
+      watchSceneVrmReceive.id = id;
+      watchSceneVrmReceive.on = !!on;
     }
     function watchBeforeRender(step) {
       if (!vrmaWatchOn || !watchReady) return;
@@ -38579,6 +38726,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         }
       } catch (err) { console.error(err); }
       try { watchPropShadowFrame(); } catch (err) { console.error(err); }
+      try { watchSceneSkyLayer(); } catch (err) { console.error(err); }
+      try { watchSceneVrmReceive(watchSceneFarActive()); } catch (err) { console.error(err); }
       try { vceSyncViewFar(); } catch (err) { console.error(err); }
     }
     function watchAfterRender(camera) {
@@ -39675,7 +39824,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         watchMovieBind(rt);
         renderer.autoClear = true;
         renderer.clear(true, true, true);
-        renderer.render(sceneEdited, cam);
+        watchSceneRender(cam);
         try { watchRenderPlanar(cam, 0, 0, 1920, 1080); } catch (err) { console.error(err); }
         watchMovieBind(rt);
         const bloom = watchNum('watchBloom', 0, 0, 2);
@@ -44999,18 +45148,18 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           const cam = document.body.classList.contains('power-dual') ? cameraRight : cameraSingle;
           if (viewerHeight > 0) { cam.aspect = viewerWidth / viewerHeight; cam.updateProjectionMatrix(); }
           renderer.setViewport(0, 0, viewerWidth, viewerHeight); renderer.setScissorTest(false);
-          renderer.render(sceneEdited, viewCamera(cam));
+          watchSceneRender(viewCamera(cam));
           renderPartFrames(viewCamera(cam));
           renderGizmoOverlay(viewCamera(cam), 0, 0, viewerWidth, viewerHeight);
         } else if (currentPreviewMode === 'single') {
           renderer.setViewport(0, 0, viewerWidth, viewerHeight); renderer.setScissorTest(false);
-          renderer.render(sceneEdited, viewCamera(cameraSingle));
+          watchSceneRender(viewCamera(cameraSingle));
           renderPartFrames(viewCamera(cameraSingle));
           renderGizmoOverlay(viewCamera(cameraSingle), 0, 0, viewerWidth, viewerHeight);
         } else if (currentPreviewMode === 'split') {
           renderer.setScissorTest(true);
           renderer.setViewport(0, 0, viewerWidth, viewerHeight); renderer.setScissor(0, 0, leftW, viewerHeight); renderLeftPreview(cameraSingle);
-          renderer.setViewport(0, 0, viewerWidth, viewerHeight); renderer.setScissor(leftW, 0, rightW, viewerHeight); renderer.render(sceneEdited, viewCamera(cameraSingle));
+          renderer.setViewport(0, 0, viewerWidth, viewerHeight); renderer.setScissor(leftW, 0, rightW, viewerHeight); watchSceneRender(viewCamera(cameraSingle));
           renderPartFrames(viewCamera(cameraSingle));
           renderer.setScissorTest(false);
           renderGizmoOverlay(viewCamera(cameraSingle), 0, 0, viewerWidth, viewerHeight);
@@ -45021,14 +45170,14 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           renderLeftPreview(cameraSingle);
           renderer.setViewport(leftW, 0, rightW, viewerHeight); renderer.setScissor(leftW, 0, rightW, viewerHeight);
           if(viewerHeight > 0) cameraSingle.aspect = rightW / viewerHeight; cameraSingle.updateProjectionMatrix();
-          renderer.render(sceneEdited, viewCamera(cameraSingle));
+          watchSceneRender(viewCamera(cameraSingle));
           renderPartFrames(viewCamera(cameraSingle));
           renderer.setScissorTest(false);
           renderGizmoOverlay(viewCamera(cameraSingle), leftW, 0, rightW, viewerHeight);
         } else if (currentPreviewMode === 'dual') {
           renderer.setScissorTest(true);
           renderer.setViewport(0, 0, leftW, viewerHeight); renderer.setScissor(0, 0, leftW, viewerHeight); renderLeftPreview(cameraLeft);
-          renderer.setViewport(leftW, 0, rightW, viewerHeight); renderer.setScissor(leftW, 0, rightW, viewerHeight); renderer.render(sceneEdited, viewCamera(cameraRight));
+          renderer.setViewport(leftW, 0, rightW, viewerHeight); renderer.setScissor(leftW, 0, rightW, viewerHeight); watchSceneRender(viewCamera(cameraRight));
           renderPartFrames(viewCamera(cameraRight));
           renderer.setScissorTest(false);
           renderGizmoOverlay(viewCamera(cameraRight), leftW, 0, rightW, viewerHeight);
