@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.682-PRO
+  Version: v5.4.683-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.683 / 2026-12-10 / Super Grok（土台は v5.4.682）
+    差し替え: 車窓 v2 を v3 に変更。samples/asset/train_window_set_v3。空は4K。吊り革のクリップは読み込み時から再生。遠い景色は焼き込みの発光を使う。v1の車窓はそのまま。
 
   v5.4.682 / 2026-12-09 / Super Grok（土台は v5.4.681）
     追加: 車窓と車窓v2の読み込み中、鑑賞画面の中央に進み具合の輪を出す。車内、近い景色、遠い景色、空の4つで進む。終わると消える。
@@ -1549,7 +1552,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.682</title>
+  <title>VRM Color Editor - v5.4.683</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3317,7 +3320,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.682</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.683</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -4587,9 +4590,9 @@
           <p class="watch-note">床の鏡です。色、明度、彩度、コントラスト、透明度を変えます。100%と白が、そのままの映りです。床裏を隠すと、Deck_Underside の金属パネルだけ消えます。</p>
           <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16h18"/><path d="M5 16V9l7-4 7 4v7"/><path d="M9 16v-4h6v4"/></svg></span>シーン</h4>
           <button type="button" id="watchSceneTrain" class="custom-file-btn" aria-pressed="false">車窓のセット</button>
-          <button type="button" id="watchSceneTrain2" class="custom-file-btn" aria-pressed="false">車窓 v2（ロングシート）</button>
-          <button type="button" id="watchSceneTrain2Box" class="custom-file-btn" aria-pressed="false">車窓 v2（ボックスシート）</button>
-          <p id="watchSceneTrainNote" class="watch-note">車内、流れる景色、空を同じ位置に出します。通常のGLBのように縮小したり、横へずらしたりしません。もう一度押すと外します。v2は右が市街、左が海岸で、48秒で一周します。</p>
+          <button type="button" id="watchSceneTrain2" class="custom-file-btn" aria-pressed="false">車窓 v3（ロングシート）</button>
+          <button type="button" id="watchSceneTrain2Box" class="custom-file-btn" aria-pressed="false">車窓 v3（ボックスシート）</button>
+          <p id="watchSceneTrainNote" class="watch-note">車内、流れる景色、空を同じ位置に出します。通常のGLBのように縮小したり、横へずらしたりしません。もう一度押すと外します。v3は右が市街、左が海岸で、48秒で一周します。吊り革は揺れます。</p>
           <button type="button" id="watchGlbSamples" class="custom-file-btn">サンプルGLB</button>
           <div class="file-upload-wrapper">
             <label for="watchPropFile" class="custom-file-btn">GLBを読み込む</label>
@@ -5342,7 +5345,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.682';
+    const APP_VERSION = 'v5.4.683';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -7342,12 +7345,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         amb: 0.12,
         done: '車窓を出しました。景色は12秒で一周します。陽は低い午後の光に、影は車体のまわりだけにしています。'
       },
-      train_window_set_v2: {
-        id: 'train_window_set_v2',
-        label: '車窓 v2',
-        folder: 'asset/train_window_set_v2/',
-        sky: 'train_window_sky_2k.hdr',
-        skyName: '車窓 v2の空',
+      train_window_set_v3: {
+        id: 'train_window_set_v3',
+        label: '車窓 v3',
+        folder: 'asset/train_window_set_v3/',
+        sky: 'train_window_sky_4k.hdr',
+        skyName: '車窓 v3の空',
         sun: [-0.3378, 0.1564, -0.9281],
         sunColor: '#ffd2a0',
         members: [
@@ -7357,14 +7360,14 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         ],
         shadow: { cx: 0, cy: 1, cz: 0.8, radius: 29 },
         amb: 0.18,
-        done: '車窓 v2を出しました。右が市街、左が海岸です。景色は48秒で一周します。陽は夕方前の海側です。'
+        done: '車窓 v3を出しました。右が市街、左が海岸です。景色は48秒で一周します。吊り革は揺れます。空は4Kです。'
       },
-      train_window_set_v2_box: {
-        id: 'train_window_set_v2_box',
-        label: '車窓 v2 ボックス',
-        folder: 'asset/train_window_set_v2/',
-        sky: 'train_window_sky_2k.hdr',
-        skyName: '車窓 v2の空',
+      train_window_set_v3_box: {
+        id: 'train_window_set_v3_box',
+        label: '車窓 v3 ボックス',
+        folder: 'asset/train_window_set_v3/',
+        sky: 'train_window_sky_4k.hdr',
+        skyName: '車窓 v3の空',
         sun: [-0.3378, 0.1564, -0.9281],
         sunColor: '#ffd2a0',
         members: [
@@ -7374,7 +7377,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         ],
         shadow: { cx: 0, cy: 1, cz: 0.8, radius: 29 },
         amb: 0.18,
-        done: '車窓 v2のボックスシートを出しました。右が市街、左が海岸です。景色は48秒で一周します。原点は立ったままの位置です。'
+        done: '車窓 v3のボックスシートを出しました。右が市街、左が海岸です。景色は48秒で一周します。吊り革は揺れます。空は4Kです。'
       }
     };
     let watchSceneBusy = false;
@@ -7382,8 +7385,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function watchSceneTrainButton() {
       const rows = [
         ['watchSceneTrain', 'train_window_set', '車窓のセットをしまう', '車窓のセット'],
-        ['watchSceneTrain2', 'train_window_set_v2', '車窓 v2をしまう', '車窓 v2（ロングシート）'],
-        ['watchSceneTrain2Box', 'train_window_set_v2_box', '車窓 v2をしまう', '車窓 v2（ボックスシート）']
+        ['watchSceneTrain2', 'train_window_set_v3', '車窓 v3をしまう', '車窓 v3（ロングシート）'],
+        ['watchSceneTrain2Box', 'train_window_set_v3_box', '車窓 v3をしまう', '車窓 v3（ボックスシート）']
       ];
       rows.forEach((row) => {
         const btn = document.getElementById(row[0]);
@@ -7464,19 +7467,26 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function watchSceneToUnlit(mat) {
       if (!mat || mat.isMeshBasicMaterial) return mat;
       if (mat.userData && mat.userData.vceUnlit) return mat.userData.vceUnlit;
+      const glow = mat.emissiveMap || null;
+      const inten = glow ? (mat.emissiveIntensity == null ? 1 : mat.emissiveIntensity) : 1;
+      const color = glow
+        ? (mat.emissive ? mat.emissive.clone() : new THREE.Color(1, 1, 1)).multiplyScalar(inten)
+        : (mat.color ? mat.color.clone() : new THREE.Color(0xffffff));
       const basic = new THREE.MeshBasicMaterial({
-        map: mat.map || null,
-        color: mat.color ? mat.color.clone() : new THREE.Color(0xffffff),
+        map: glow || mat.map || null,
+        color: color,
         transparent: !!mat.transparent || (mat.opacity != null && mat.opacity < 0.999),
         opacity: mat.opacity == null ? 1 : mat.opacity,
         alphaTest: mat.alphaTest || 0,
         side: mat.side || THREE.DoubleSide,
         depthWrite: mat.depthWrite !== false,
         vertexColors: !!mat.vertexColors,
-        toneMapped: false
+        toneMapped: !!glow,
+        fog: false
       });
       basic.name = mat.name || '';
-      if (mat.alphaMap) basic.alphaMap = mat.alphaMap;
+      if (glow && mat.map && mat.map !== glow) basic.alphaMap = mat.map;
+      else if (mat.alphaMap) basic.alphaMap = mat.alphaMap;
       if (!mat.userData) mat.userData = {};
       mat.userData.vceUnlit = basic;
       return basic;
@@ -7623,7 +7633,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const same = watchProps.filter((prop) => prop && prop.sceneSet === set.id);
       if (same.length) {
         watchRemoveProp(same[0].id);
-        watchSceneTrainNote('車内、流れる景色、空を同じ位置に出します。通常のGLBのように縮小したり、横へずらしたりしません。もう一度押すと外します。v2は右が市街、左が海岸で、48秒で一周します。');
+        watchSceneTrainNote('車内、流れる景色、空を同じ位置に出します。通常のGLBのように縮小したり、横へずらしたりしません。もう一度押すと外します。v3は右が市街、左が海岸で、48秒で一周します。吊り革は揺れます。');
         return;
       }
       const other = watchProps.find((prop) => prop && prop.sceneSet && prop.sceneSet !== set.id);
@@ -43690,9 +43700,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const sceneTrain = document.getElementById('watchSceneTrain');
       if (sceneTrain) sceneTrain.addEventListener('click', () => { watchSceneToggle('train_window_set'); });
       const sceneTrain2 = document.getElementById('watchSceneTrain2');
-      if (sceneTrain2) sceneTrain2.addEventListener('click', () => { watchSceneToggle('train_window_set_v2'); });
+      if (sceneTrain2) sceneTrain2.addEventListener('click', () => { watchSceneToggle('train_window_set_v3'); });
       const sceneTrain2Box = document.getElementById('watchSceneTrain2Box');
-      if (sceneTrain2Box) sceneTrain2Box.addEventListener('click', () => { watchSceneToggle('train_window_set_v2_box'); });
+      if (sceneTrain2Box) sceneTrain2Box.addEventListener('click', () => { watchSceneToggle('train_window_set_v3_box'); });
       if (skyClear) skyClear.addEventListener('click', () => { watchSkyClear(); });
       function watchSkyApplyMode(infinite) {
         const mesh = watchSkyEnsure();
