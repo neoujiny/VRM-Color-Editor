@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.684-PRO
+  Version: v5.4.685-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.685 / 2026-12-10 / Super Grok（土台は v5.4.684）
+    修正: 車窓v3の白い中景。焼き込みの海を消しても、毎フレームの表示戻しで復活していた。戻さない。延長した水面だけを残す。
 
   v5.4.684 / 2026-12-10 / Super Grok（土台は v5.4.683）
     修正: 車窓v3の海。近景の海と同じ材質で、40m先から4kmまで一枚。波は48秒の時計に合わせ、遠いほど水平線の色に溶ける。焼き込みの海帯は出さない。
@@ -1556,7 +1559,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.684</title>
+  <title>VRM Color Editor - v5.4.685</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3324,7 +3327,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.684</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.685</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5349,7 +5352,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.684';
+    const APP_VERSION = 'v5.4.685';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -38823,18 +38826,23 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           if (!src && mat && ((obj.name || '').indexOf('Near_Sea') === 0 || mat.name === 'Near_Sea')) src = mat;
         });
       });
-      if (!src) return;
       far.root.traverse((obj) => {
         if (!obj.isMesh) return;
+        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+        let hide = mats.some((mat) => mat && (mat.name === 'Left_Sea_Mid' || mat.name === 'Left_Sea_Far' || mat.name === 'Left_Sea_Far2' || (mat.name || '').indexOf('Left_Sun_Glint') === 0));
         let node = obj;
-        let hide = false;
-        while (node && node !== far.root) {
+        while (!hide && node && node !== far.root) {
           const name = node.name || '';
-          if (name.indexOf('Left_Sea') === 0 || name.indexOf('Left_Sun_Glint') === 0 || name.indexOf('SunGlint') >= 0) hide = true;
+          if (name.indexOf('Left_Sea') === 0 || name.indexOf('Layer_Left_Sea') === 0 || name.indexOf('Left_Sun_Glint') === 0 || name.indexOf('Layer_Left_SunGlint') === 0) hide = true;
           node = node.parent;
         }
-        if (hide) obj.visible = false;
+        if (!hide) return;
+        obj.visible = false;
+        obj.userData.vceKeepHidden = true;
+        const rec = typeof meshMap !== 'undefined' && meshMap.get ? meshMap.get(obj.uuid) : null;
+        if (rec) rec.hidden = true;
       });
+      if (!src) return;
       const mat = src.clone();
       mat.name = 'VCE_Far_Sea';
       mat.side = THREE.FrontSide;
@@ -38849,6 +38857,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         tex.needsUpdate = true;
       });
       const fog = watchSceneHorizonColor();
+      fog.r = Math.min(1, fog.r);
+      fog.g = Math.min(1, fog.g);
+      fog.b = Math.min(1, fog.b);
       mat.onBeforeCompile = (shader) => {
         shader.uniforms.seaScroll = { value: 0 };
         shader.uniforms.seaFogColor = { value: fog };
@@ -45339,6 +45350,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       for (const meshData of meshMap.values()) {
         if (!meshData.mesh || meshData.hidden || meshData.deleted) continue;
         const mesh = meshData.mesh;
+        if (mesh.userData && mesh.userData.vceKeepHidden) {
+          mesh.visible = false;
+          continue;
+        }
         if (vrmaWatchOn) mesh.userData.hoverBlink = false;
         if (mesh.userData && (mesh.userData.paintSoloHidden || mesh.userData.powerSoloHidden || mesh.userData.powerPickHidden)) {
           mesh.visible = false;
