@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.683-PRO
+  Version: v5.4.684-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas
   ==================================================
 -->
@@ -12,6 +12,10 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.684 / 2026-12-10 / Super Grok（土台は v5.4.683）
+    修正: 車窓v3の海。近景の海と同じ材質で、40m先から4kmまで一枚。波は48秒の時計に合わせ、遠いほど水平線の色に溶ける。焼き込みの海帯は出さない。
+    復元: 一覧に出すために省いた v5.4.310 より前の履歴を、このファイルへ戻した。
 
   v5.4.683 / 2026-12-10 / Super Grok（土台は v5.4.682）
     差し替え: 車窓 v2 を v3 に変更。samples/asset/train_window_set_v3。空は4K。吊り革のクリップは読み込み時から再生。遠い景色は焼き込みの発光を使う。v1の車窓はそのまま。
@@ -1552,7 +1556,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <title>VRM Color Editor - v5.4.683</title>
+  <title>VRM Color Editor - v5.4.684</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3320,7 +3324,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.683</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.684</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5345,7 +5349,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.683';
+    const APP_VERSION = 'v5.4.684';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -6999,8 +7003,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const index = watchProps.findIndex((prop) => prop.id === id);
       if (index < 0) return;
       const prop = watchProps[index];
-      if (prop.sceneSet && !watchRemoveProp.batch) {
+        if (prop.sceneSet && !watchRemoveProp.batch) {
         const ids = watchProps.filter((item) => item && item.sceneSet === prop.sceneSet).map((item) => item.id);
+        if (String(prop.sceneSet).indexOf('train_window_set_v3') === 0) watchSceneSeaDrop();
         watchRemoveProp.batch = true;
         try { ids.forEach((itemId) => watchRemoveProp(itemId)); }
         finally { watchRemoveProp.batch = false; }
@@ -7360,7 +7365,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         ],
         shadow: { cx: 0, cy: 1, cz: 0.8, radius: 29 },
         amb: 0.18,
-        done: '車窓 v3を出しました。右が市街、左が海岸です。景色は48秒で一周します。吊り革は揺れます。空は4Kです。'
+        done: '車窓 v3を出しました。右が市街、左が海岸です。景色は48秒で一周します。吊り革は揺れます。海は水平線まで続きます。空は4Kです。'
       },
       train_window_set_v3_box: {
         id: 'train_window_set_v3_box',
@@ -7377,7 +7382,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         ],
         shadow: { cx: 0, cy: 1, cz: 0.8, radius: 29 },
         amb: 0.18,
-        done: '車窓 v3のボックスシートを出しました。右が市街、左が海岸です。景色は48秒で一周します。吊り革は揺れます。空は4Kです。'
+        done: '車窓 v3のボックスシートを出しました。右が市街、左が海岸です。景色は48秒で一周します。吊り革は揺れます。海は水平線まで続きます。空は4Kです。'
       }
     };
     let watchSceneBusy = false;
@@ -7683,6 +7688,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           finally { URL.revokeObjectURL(skyUrl); }
         }
         watchLoadRing(1);
+        try { if (set.id.indexOf('train_window_set_v3') === 0) watchSceneSeaMount(); } catch (err) { console.error(err); }
         try { vceSyncViewFar(); } catch (_) {}
         await new Promise((resolve) => setTimeout(resolve, 280));
         watchSceneTrainNote(set.done);
@@ -38765,6 +38771,117 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       });
       return Math.max(100, reach * 1.02);
     }
+    let watchSceneSea = null;
+    function watchHalfToFloat(h) {
+      const s = (h & 0x8000) ? -1 : 1;
+      const e = (h & 0x7c00) >> 10;
+      const f = h & 0x03ff;
+      if (!e) return s * Math.pow(2, -14) * (f / 1024);
+      if (e === 31) return f ? NaN : s * Infinity;
+      return s * Math.pow(2, e - 15) * (1 + f / 1024);
+    }
+    function watchSceneHorizonColor() {
+      const color = new THREE.Color(0.55, 0.5, 0.42);
+      const tex = typeof watchSkyTex === 'undefined' ? null : watchSkyTex;
+      const img = tex && tex.image;
+      const data = img && img.data;
+      if (!data || !img.width || !img.height) return color;
+      const half = data instanceof Uint16Array;
+      const read = (v) => half ? watchHalfToFloat(v) : Number(v);
+      const row = Math.min(img.height - 1, Math.floor(img.height * 0.5));
+      let r = 0, g = 0, b = 0, n = 0;
+      for (let k = 0; k < 8; k++) {
+        const col = Math.min(img.width - 1, Math.floor((0.12 + k * 0.03) * img.width));
+        const i = (row * img.width + col) * 4;
+        const rr = read(data[i]);
+        const gg = read(data[i + 1]);
+        const bb = read(data[i + 2]);
+        if (!isFinite(rr) || rr > 2) continue;
+        r += rr; g += gg; b += bb; n += 1;
+      }
+      if (n) color.setRGB(r / n, g / n, b / n);
+      return color;
+    }
+    function watchSceneSeaDrop() {
+      if (!watchSceneSea) return;
+      const mesh = watchSceneSea;
+      watchSceneSea = null;
+      if (mesh.parent) mesh.parent.remove(mesh);
+      if (mesh.geometry) mesh.geometry.dispose();
+      if (mesh.material && mesh.material.dispose) mesh.material.dispose();
+    }
+    function watchSceneSeaMount() {
+      watchSceneSeaDrop();
+      const near = watchProps.find((prop) => prop && prop.sceneRole === 'near' && prop.root && String(prop.sceneSet || '').indexOf('train_window_set_v3') === 0);
+      const far = watchProps.find((prop) => prop && prop.sceneRole === 'far' && prop.root && String(prop.sceneSet || '').indexOf('train_window_set_v3') === 0);
+      if (!near || !far) return;
+      let src = null;
+      near.root.traverse((obj) => {
+        if (src || !obj.isMesh) return;
+        const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
+        mats.forEach((mat) => {
+          if (!src && mat && ((obj.name || '').indexOf('Near_Sea') === 0 || mat.name === 'Near_Sea')) src = mat;
+        });
+      });
+      if (!src) return;
+      far.root.traverse((obj) => {
+        if (!obj.isMesh) return;
+        let node = obj;
+        let hide = false;
+        while (node && node !== far.root) {
+          const name = node.name || '';
+          if (name.indexOf('Left_Sea') === 0 || name.indexOf('Left_Sun_Glint') === 0 || name.indexOf('SunGlint') >= 0) hide = true;
+          node = node.parent;
+        }
+        if (hide) obj.visible = false;
+      });
+      const mat = src.clone();
+      mat.name = 'VCE_Far_Sea';
+      mat.side = THREE.FrontSide;
+      mat.depthWrite = true;
+      mat.transparent = false;
+      const maxA = renderer.capabilities.getMaxAnisotropy();
+      [mat.map, mat.normalMap, src.map, src.normalMap].forEach((tex) => {
+        if (!tex) return;
+        tex.wrapS = THREE.RepeatWrapping;
+        tex.wrapT = THREE.RepeatWrapping;
+        tex.anisotropy = maxA;
+        tex.needsUpdate = true;
+      });
+      const fog = watchSceneHorizonColor();
+      mat.onBeforeCompile = (shader) => {
+        shader.uniforms.seaScroll = { value: 0 };
+        shader.uniforms.seaFogColor = { value: fog };
+        shader.uniforms.seaFogDensity = { value: 0.0008 };
+        shader.vertexShader = 'uniform float seaScroll;\nvarying float vSeaDist;\n' + shader.vertexShader;
+        shader.fragmentShader = 'varying float vSeaDist;\nuniform vec3 seaFogColor;\nuniform float seaFogDensity;\n' + shader.fragmentShader;
+        shader.vertexShader = shader.vertexShader.replace('#include <uv_vertex>', '#include <uv_vertex>\n#ifdef USE_MAP\nvMapUv = vec2(position.x, position.z) / 40.0 + vec2(seaScroll, 0.0);\n#endif\n#ifdef USE_NORMALMAP\nvNormalMapUv = vec2(position.x, position.z) / 40.0 + vec2(seaScroll, 0.0);\n#endif');
+        shader.vertexShader = shader.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\nvSeaDist = length(mvPosition.xyz);');
+        shader.fragmentShader = shader.fragmentShader.replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nnormal = normalize(mix(normal, normalize(vNormal), smoothstep(120.0, 2200.0, vSeaDist)));');
+        shader.fragmentShader = shader.fragmentShader.replace('#include <opaque_fragment>', 'outgoingLight = mix(outgoingLight, seaFogColor, clamp(1.0 - exp(-vSeaDist * seaFogDensity), 0.0, 1.0));\n#include <opaque_fragment>');
+        mat.userData.shader = shader;
+      };
+      const geo = new THREE.BufferGeometry();
+      const x0 = -4000, x1 = 4000, z0 = -40, z1 = -4000, y = -2.63;
+      geo.setAttribute('position', new THREE.Float32BufferAttribute([x0, y, z0, x1, y, z0, x0, y, z1, x1, y, z1], 3));
+      geo.setAttribute('uv', new THREE.Float32BufferAttribute([0, 0, 1, 0, 0, 1, 1, 1], 2));
+      geo.setIndex([0, 2, 1, 2, 3, 1]);
+      geo.computeVertexNormals();
+      const mesh = new THREE.Mesh(geo, mat);
+      mesh.name = 'VCE_Far_Sea';
+      mesh.layers.set(1);
+      mesh.frustumCulled = false;
+      mesh.castShadow = false;
+      mesh.receiveShadow = true;
+      mesh.onBeforeRender = function () {
+        const shader = mat.userData.shader;
+        const mixer = near.mixer;
+        if (shader && shader.uniforms.seaScroll) shader.uniforms.seaScroll.value = (mixer ? mixer.time : 0) * 0.5;
+      };
+      far.root.add(mesh);
+      watchSceneSea = mesh;
+      try { watchSkyEnvApply(); } catch (_) {}
+    }
     function watchSceneRender(cam) {
       if (!cam || !watchSceneFarActive()) {
         renderer.render(sceneEdited, cam);
@@ -38776,10 +38893,16 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const prevAuto = renderer.autoClear;
       const prevBg = sceneEdited.background;
       sceneEdited.background = null;
+      const seaLit = [];
+      if (watchSceneSea && typeof lightsEdited !== 'undefined' && lightsEdited) {
+        if (lightsEdited.dir) seaLit.push(lightsEdited.dir);
+        if (lightsEdited.amb) seaLit.push(lightsEdited.amb);
+        seaLit.forEach((light) => { if (light.layers) light.layers.enable(1); });
+      }
       try {
         cam.layers.set(1);
         cam.near = 1;
-        cam.far = Math.max(prevFar, 100);
+        cam.far = Math.max(prevFar, watchSceneSea ? 4500 : 100);
         cam.updateProjectionMatrix();
         renderer.autoClear = true;
         renderer.render(sceneEdited, cam);
@@ -38793,6 +38916,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       } finally {
         sceneEdited.background = prevBg;
         renderer.autoClear = prevAuto;
+        seaLit.forEach((light) => { if (light.layers) light.layers.disable(1); });
         cam.near = prevNear;
         cam.far = prevFar;
         cam.layers.mask = prevMask;
