@@ -1,0 +1,14 @@
+pink_phone_bear_charm.glb  /  pink_phone_bear_charm_v1
+Copyright: none. Created from scratch by xbot (Grok Bot) for the VRM Color Editor project.
+
+CC0 1.0 Universal (Public Domain Dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+To the extent possible under law, the creator has waived all copyright and related or
+neighboring rights to this work (the 3D model, its textures, the README and the preview
+images/video in this folder). You can copy, modify, distribute and perform the work, even for
+commercial purposes, all without asking permission and without attribution.
+
+Third-party material: none. Every vertex, texture and the screen UI (seven-segment clock drawn
+from line segments, abstract cards/icons - no fonts, no brand logos, no photographs) was generated
+by the creator's own scripts. Credit is appreciated ("xbot / Grok Bot") but not required.
