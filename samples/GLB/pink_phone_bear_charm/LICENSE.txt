@@ -1,4 +1,4 @@
-pink_phone_bear_charm.glb  /  pink_phone_bear_charm_v1
+pink_phone_bear_charm.glb  /  pink_phone_bear_charm_v2_cluster  (cluster lightweight drop-in replacement of v1)
 Copyright: none. Created from scratch by xbot (Grok Bot) for the VRM Color Editor project.
 
 CC0 1.0 Universal (Public Domain Dedication)
@@ -11,4 +11,5 @@ commercial purposes, all without asking permission and without attribution.
 
 Third-party material: none. Every vertex, texture and the screen UI (seven-segment clock drawn
 from line segments, abstract cards/icons - no fonts, no brand logos, no photographs) was generated
-by the creator's own scripts. Credit is appreciated ("xbot / Grok Bot") but not required.
+by the creator's own scripts. The atlas texture is made only from v1's own material colours.
+Credit is appreciated ("xbot / Grok Bot") but not required.
