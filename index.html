@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.788-PRO
+  Version: v5.4.789-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas, Night Train Window v4, Train Exit Restore, Slide Clock, VRMA Preset Credit, Seated Train VRMA Samples, Watch VRM Tune, Skinned Face Cull, Night Train Both Windows, Train Banner Hover, Mirror Keeps VRoid Eyes, Window Reflection Sharp, VRoid Eye Depth, One Window Reflects, Phone YUCO Guide, Either YUCO, Charm Spring Once, Shade Range Offset, Stage Mirror Screen Size, Watch Focus Point, Slide Height And Reach, Loop Row Slide, Swan Sample Redraw, Watch Blink, Watch Splat Brush, Splat Library Inside Html, Splat Draws After Sky, Splat Readback And Dense Center, Splat Shader Precision, Splat Gizmo And Brush Ring, Splat Gizmo Brace, Splat Erase Click And Trim, Splat Keep Distance Slider, Splat Hides Outside Watch, Safari Color Slider, Tint Color Button, Tint Sliders Vertical, Color History In Tabs, Float Tint Vertical, Float Blend Color And Opacity, Guide Hides Colliders, Guide Movie Two Steps, Watch Panel Tabs, White Patrol Cat Sample, VMC Relay Downloads, Navigator Mode, Navigator Position, Navigator Movie Seconds, VMC Pose Owns Eyes, VMC VRM1 Joint Direction, VMC Eyes Not Crossed, VMC Lip Sync, Watch Webcam Track, VMC Face Blink Mouth Gaze, VMC Link Silence, VMC Status While Receiving, VMC Status Ticker, VMC Bone Apply Count, VMC Gaze And Morph Gain, VMC Eyes Not Pinned Sideways, VMC Eye Delta From Sender, VMC VRM1 Bone Pitch, VMC VRM1 Eye Same Rotation, VMC VRM1 Normalized Bones, VMC VRM1 Rotation Direction, VMC VRM1 Raw Bones Again, VMC VRM1 Head Pitch Sign, VMC VRM1 Yaw And Arm Swing, Watch Camera Yaw And Finger Bend, Watch Camera V0 And V1, Watch Camera Yaw From The Picture, Watch Camera Arms Follow The Hands, Watch Camera Device Choice, Watch Camera Resolution Choice, Watch Camera Preview Window, Watch Camera Mirror Eyes Blink Roll, Watch Camera Hand Mirror X And Palm Curl, Watch Camera Wrist Follows Hand, Watch Camera Hand Beside Face, Watch Camera Tab Title, Watch Camera Movie File, Watch Camera Hand Hold Then Rest, Watch Camera Hand Face Sliders, Watch Camera Hand Swap Button, Watch Camera Hand Shown Clamp
   ==================================================
 -->
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.789 / 2026-12-27 / Super Grok（土台は v5.4.788）
+    変更: 待機の前腕は休息の向きのままにし、上腕だけを下ろす。表示の初期値は T ポーズにしない。手を見つけたフレームでも、骨へ T ポーズを残さない。もう片方が追従中なら、2本目の手は待たずにその腕へ載せる。
 
   v5.4.788 / 2026-12-27 / Super Grok（土台は v5.4.787）
     変更: 手の有無は、頭・首・視線・表情へ影響させない。顔を見失っても、直前の顔を保持し、追跡を止めたときだけ初期化する。手を見失った腕は、Tポーズへ戻さず、下ろした待機姿勢へ出力の制限を通して移す。左右の手はラベルで一つにまとめず、画面の左右と直前の位置で別々に追う。適用の例外は捨てずに記録する。
@@ -1849,7 +1852,7 @@
       }
     })();
   </script>
-  <title>VRM Color Editor - v5.4.788</title>
+  <title>VRM Color Editor - v5.4.789</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3664,7 +3667,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.788</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.789</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5903,7 +5906,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.788';
+    const APP_VERSION = 'v5.4.789';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -48513,7 +48516,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const prev = camWristNow[side];
         if (!prev) return;
         let best = -1;
-        let bestD = 0.45;
+        let bestD = 0.22;
         for (let i = 0; i < found.length; i++) {
           if (used[i]) continue;
           const d = Math.hypot(found[i].x - prev.x, found[i].y - prev.y);
@@ -48526,7 +48529,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         let side = camScreenSide(found[i].x);
         if (chosen[side]) side = side === 'left' ? 'right' : 'left';
         if (chosen[side]) continue;
-        if (!camWristNow[side] && found[i].score > 0 && found[i].score < 0.35) continue;
         chosen[side] = found[i];
         used[i] = true;
       }
@@ -48534,14 +48536,15 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const pick = chosen[side];
         if (!pick) {
           camMissRun[side] += 1;
-          if (camMissRun[side] >= 3) camAcceptRun[side] = 0;
+          if (camMissRun[side] >= 8) camAcceptRun[side] = 0;
           return;
         }
         camMissRun[side] = 0;
         const prev = camWristNow[side];
+        const otherLive = !!camWristNow[side === 'left' ? 'right' : 'left'];
         if (!prev) {
           camAcceptRun[side] += 1;
-          if (camAcceptRun[side] < 2) return;
+          if (camAcceptRun[side] < 2 && !otherLive) return;
         } else if (Math.hypot(pick.x - prev.x, pick.y - prev.y) > 0.35) {
           camFastRun[side] += 1;
           if (camFastRun[side] < 2) return;
@@ -48591,7 +48594,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const make = (delegate) => camVision.HandLandmarker.createFromOptions(camFileset, {
         baseOptions: { modelAssetPath: handModel, delegate: delegate },
         runningMode: 'VIDEO',
-        numHands: 2
+        numHands: 2,
+        minHandDetectionConfidence: 0.3,
+        minHandPresenceConfidence: 0.3,
+        minTrackingConfidence: 0.3
       });
       try { camHands = await make(camGpu ? 'GPU' : 'CPU'); }
       catch (_) { try { camHands = await make('CPU'); } catch (_) { camHands = null; } }
@@ -48687,6 +48693,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         mem[name] = rest.clone();
         return mem[name];
       }
+      if (lower) {
+        mem[name] = rest.clone();
+        return mem[name];
+      }
       let node = null;
       try { node = vrm.humanoid.getRawBoneNode(name); } catch (_) { node = null; }
       const restWorld = vmcRestWorld(vrm, name);
@@ -48715,7 +48725,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         if (_camPc.lengthSq() > 1e-6) _camPc.normalize();
         else _camPc.set(0, 0, 1);
       } else _camPc.set(0, 0, 1);
-      if (upper) _camPb.set(outSign * 0.26, -1, 0).addScaledVector(_camPc, 0.18);
+      if (upper) _camPb.set(outSign * 0.22, -1, 0).addScaledVector(_camPc, 0.12);
       else _camPb.set(outSign * 0.12, -1, 0).addScaledVector(_camPc, 0.42);
       _camPb.normalize();
       _camDelta.setFromUnitVectors(_camPa, _camPb);
@@ -48776,6 +48786,15 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const restL = vmcRestQuat(vrm, side + 'LowerArm');
       const restH = hand && vmcRestQuat(vrm, side + 'Hand');
       if (!restU || !restL) return false;
+      const shownU = camShownGet(vrm, side + 'UpperArm');
+      const shownL = camShownGet(vrm, side + 'LowerArm');
+      const shownH = hand && camShownGet(vrm, side + 'Hand');
+      const restoreShown = () => {
+        if (shownU) upper.quaternion.copy(shownU);
+        if (shownL) lower.quaternion.copy(shownL);
+        if (hand && shownH) hand.quaternion.copy(shownH);
+      };
+      try {
       upper.quaternion.copy(restU);
       lower.quaternion.copy(restL);
       if (hand && restH && wrist.qw != null) hand.quaternion.copy(restH);
@@ -48807,7 +48826,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       );
       _camAimTo.copy(_camAimTarget).sub(_camAimShoulder);
       const raw = _camAimTo.length();
-      if (raw < 1e-5) return false;
+      if (raw < 1e-5) { restoreShown(); return false; }
       const img = Math.hypot(face.x - wrist.x, face.y - wrist.y);
       const capT = Math.max(0, Math.min(1, (img - 0.12) / 0.28));
       const dist = Math.min(Math.max(raw, Math.abs(a - b) + 0.02), (a + b) * (0.62 + 0.28 * capT));
@@ -48841,7 +48860,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       else _camAimHint.set(0, 0, -0.1);
       _camAimHint.normalize().applyQuaternion(_camAimQ2);
       _camAimDir.copy(_camAimTarget).sub(_camAimShoulder);
-      if (_camAimDir.lengthSq() < 1e-8) return false;
+      if (_camAimDir.lengthSq() < 1e-8) { restoreShown(); return false; }
       _camAimDir.normalize();
       _camAimQ3.setFromUnitVectors(_camAimHint, _camAimDir).multiply(_camAimQ2);
       lower.quaternion.copy(_camAimQ.invert()).multiply(_camAimQ3);
@@ -48849,6 +48868,11 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       lower.matrixWorldNeedsUpdate = true;
       camApplyWrist(vrm, side, hand, lower, wrist.qw == null ? null : wrist);
       return true;
+      } catch (err) {
+        console.error(err);
+        restoreShown();
+        return false;
+      }
     }
     function camWriteFace(vrm) {
       const em = vrm && vrm.expressionManager;
@@ -48884,14 +48908,14 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     }
     function camApplyOne(vrm, dt) {
       if (!vrm || !vrm.humanoid) return;
+      const aimed = { left: false, right: false };
+      try {
       camWriteBone(vrm, 'neck', camHeadNow.yaw * 0.35, camHeadNow.pitch * 0.35, camHeadNow.roll * 0.35);
       camWriteBone(vrm, 'head', camHeadNow.yaw * 0.65, camHeadNow.pitch * 0.65, camHeadNow.roll * 0.65);
       camWriteBone(vrm, 'leftEye', camHeadNow.eyeYaw, camHeadNow.eyePitch, 0);
       camWriteBone(vrm, 'rightEye', camHeadNow.eyeYaw, camHeadNow.eyePitch, 0);
-      const aimed = {
-        left: camAimArm(vrm, 'left', camWristNow.left) === true,
-        right: camAimArm(vrm, 'right', camWristNow.right) === true
-      };
+      aimed.left = camAimArm(vrm, 'left', camWristNow.left) === true;
+      aimed.right = camAimArm(vrm, 'right', camWristNow.right) === true;
       if (camHandsOn || Object.keys(camCurlNow).length) {
         Object.keys(camCurlNow).forEach((name) => {
           if (!camHandsOn && camCurlNow[name] < 0.02) return;
@@ -48940,6 +48964,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         camBlendSide(vrm, 'left', camArmState.left.weight);
         camBlendSide(vrm, 'right', camArmState.right.weight);
       }
+      } catch (err) { console.error(err); }
       camExitClamp(vrm, aimed);
       try { if (vrm.scene) vrm.scene.updateMatrixWorld(true); } catch (_) {}
       camWriteFace(vrm);
@@ -48973,8 +48998,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           if (!node) return;
           if (!mem[name]) {
             mem[name] = new THREE.Quaternion();
-            const rest = vmcRestQuat(vrm, name);
-            mem[name].copy(rest || node.quaternion);
+            const idle = camIdleQuat(vrm, name);
+            mem[name].copy(idle || node.quaternion);
           }
           const shown = mem[name];
           const idle = camIdleQuat(vrm, name);
@@ -49026,19 +49051,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           }
           if (!live && gap === 1 && camWristNow[side]) return;
           if (live) {
-            st.lostAt = 0;
             if (!camWristNow[side]) {
               camWristNow[side] = { x: live.x, y: live.y, qx: live.qx, qy: live.qy, qz: live.qz, qw: live.qw };
-              st.returning = true;
-              st.weight = 0;
             }
-            if (st.returning) {
-              st.weight = camDamp(st.weight, 1, step, 5);
-              if (st.weight > 0.985) {
-                st.weight = 1;
-                st.returning = false;
-              }
-            } else st.weight = 1;
+            st.lostAt = 0;
+            st.returning = false;
+            st.weight = 1;
               camWristNow[side].x = camDamp(camWristNow[side].x, live.x, step, 8);
               camWristNow[side].y = camDamp(camWristNow[side].y, live.y, step, 8);
               if (live.qw != null) {
