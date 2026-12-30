@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.813-PRO
+  Version: v5.4.814-PRO
   Description: Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas, Night Train Window v4, Train Exit Restore, Slide Clock, VRMA Preset Credit, Seated Train VRMA Samples, Watch VRM Tune, Skinned Face Cull, Night Train Both Windows, Train Banner Hover, Mirror Keeps VRoid Eyes, Window Reflection Sharp, VRoid Eye Depth, One Window Reflects, Phone YUCO Guide, Either YUCO, Charm Spring Once, Shade Range Offset, Stage Mirror Screen Size, Watch Focus Point, Slide Height And Reach, Loop Row Slide, Swan Sample Redraw, Watch Blink, Watch Splat Brush, Splat Library Inside Html, Splat Draws After Sky, Splat Readback And Dense Center, Splat Shader Precision, Splat Gizmo And Brush Ring, Splat Gizmo Brace, Splat Erase Click And Trim, Splat Keep Distance Slider, Splat Hides Outside Watch, Safari Color Slider, Tint Color Button, Tint Sliders Vertical, Color History In Tabs, Float Tint Vertical, Float Blend Color And Opacity, Guide Hides Colliders, Guide Movie Two Steps, Watch Panel Tabs, White Patrol Cat Sample, VMC Relay Downloads, Navigator Mode, Navigator Position, Navigator Movie Seconds, VMC Pose Owns Eyes, VMC VRM1 Joint Direction, VMC Eyes Not Crossed, VMC Lip Sync, Watch Webcam Track, VMC Face Blink Mouth Gaze, VMC Link Silence, VMC Status While Receiving, VMC Status Ticker, VMC Bone Apply Count, VMC Gaze And Morph Gain, VMC Eyes Not Pinned Sideways, VMC Eye Delta From Sender, VMC VRM1 Bone Pitch, VMC VRM1 Eye Same Rotation, VMC VRM1 Normalized Bones, VMC VRM1 Rotation Direction, VMC VRM1 Raw Bones Again, VMC VRM1 Head Pitch Sign, VMC VRM1 Yaw And Arm Swing, Watch Camera Yaw And Finger Bend, Watch Camera V0 And V1, Watch Camera Yaw From The Picture, Watch Camera Arms Follow The Hands, Watch Camera Device Choice, Watch Camera Resolution Choice, Watch Camera Preview Window, Watch Camera Mirror Eyes Blink Roll, Watch Camera Hand Mirror X And Palm Curl, Watch Camera Wrist Follows Hand, Watch Camera Hand Beside Face, Watch Camera Tab Title, Watch Camera Movie File, Watch Camera Hand Hold Then Rest, Watch Camera Hand Face Sliders, Watch Camera Hand Swap Button, Watch Camera Hand Shown Clamp, Watch Camera Hand Height Independent, VMC VRM1 ReverseX Quaternion, Watch Pose VRMA Export, Watch Camera Bone Gizmo Lock, Watch Bone Joint Rings
   ==================================================
 -->
@@ -12,6 +12,9 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.814 / 2026-12-30 / Super Grok（土台は v5.4.813）
+    修正: 手の追跡は、手の位置、届く範囲、肘の向き、手首の向きをワールドの軸で決めていた。体が回ると手が空間に残り、腕が胴を突き抜けた。胸の向き（無ければ胸、背骨、腰）に合わせて、これらの軸を毎フレーム回す。見失ったあとの保持と待機は、もともと親の骨から見た回転なので変更しない。
 
   v5.4.813 / 2026-12-30 / Super Grok（土台は v5.4.812）
     修正: 正規プレビューがオンのとき、追跡中の腰の高さが止まっていた。VRMAを写す前に、腰の位置も素の骨へ写す。
@@ -1936,7 +1939,7 @@
       }
     })();
   </script>
-  <title>VRM Color Editor - v5.4.813</title>
+  <title>VRM Color Editor - v5.4.814</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3768,7 +3771,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.813</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.814</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5238,7 +5241,7 @@
             <option value="1" selected>1体目</option>
             <option value="2">2体目</option>
           </select></label>
-          <p class="watch-note">選んだ片方だけが動きます。2体目を選んでも出ていなければ、追跡は入りません。もう片方は再生のままです。同じ体をVMCが受けているときは、VMCが優先します。腰から下はVRMAの位置と回転です。首と頭と目は、そのVRMAの向きにカメラの差分を重ねます。手の追跡をオフにしているときは、腕もVRMAです。表情はカメラのままです。</p>
+          <p class="watch-note">選んだ片方だけが動きます。2体目を選んでも出ていなければ、追跡は入りません。もう片方は再生のままです。同じ体をVMCが受けているときは、VMCが優先します。腰から下はVRMAの位置と回転です。首と頭と目は、そのVRMAの向きにカメラの差分を重ねます。手の追跡がオンのとき、腕は胸の向きについて回ります。オフのときは、腕もVRMAです。表情はカメラのままです。</p>
           <label class="watch-row">使うカメラ<select id="watchWebCamDevice" title="内蔵カメラと、USBでつないだWebカメラから選びます"><option value="">このパソコンのカメラ</option></select></label>
           <label class="watch-row">解像度<select id="watchWebCamSize" title="カメラに頼む映像の大きさです。対応していない場合は、開いた大きさを表示します"><option value="320x240">320×240（軽い）</option><option value="640x480" selected>640×480（標準）</option><option value="1280x720">1280×720（HD）</option><option value="1920x1080">1920×1080（フルHD）</option></select></label>
           <button type="button" class="watch-move" id="watchWebCam" aria-pressed="false">カメラで追跡</button>
@@ -6049,7 +6052,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.813';
+    const APP_VERSION = 'v5.4.814';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -49608,6 +49611,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       _camHTarget.set(wrist.qx, wrist.qy, wrist.qz, wrist.qw);
       _camHDesired.copy(cache[side]).invert();
       _camHDesired.premultiply(_camHTarget).multiply(restWorld);
+      camBodyFrameDelta(vrm, _camBodyQ);
+      _camHDesired.premultiply(_camBodyQ);
       lower.updateWorldMatrix(true, false);
       lower.getWorldQuaternion(_camHQ);
       hand.quaternion.copy(_camHQ.invert()).multiply(_camHDesired);
@@ -49900,6 +49905,36 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       camPlaceNow.forward = camDamp(camPlaceNow.forward, rawForward, camPlaceStep, 8);
       return camPlaceNow;
     }
+    const _camBodyQ = new THREE.Quaternion();
+    const _camBodyInv = new THREE.Quaternion();
+    const _camBodyV = new THREE.Vector3();
+    const _camBodyT = new THREE.Vector3();
+    const _camBodyN = new THREE.Vector3();
+    const _camBodyRootQ = new THREE.Quaternion();
+    const _camBodyRestQ = new THREE.Quaternion();
+    function camBodyFrameDelta(vrm, out) {
+      out.identity();
+      if (!vrm || !vrm.humanoid) return out;
+      const names = ['upperChest', 'chest', 'spine', 'hips'];
+      for (let i = 0; i < names.length; i++) {
+        let node = null;
+        try { node = vrm.humanoid.getRawBoneNode(names[i]); } catch (_) { node = null; }
+        if (!node) continue;
+        node.updateWorldMatrix(true, false);
+        node.getWorldQuaternion(out);
+        const rest = vmcRestWorld(vrm, names[i]);
+        if (rest) {
+          _camBodyRootQ.identity();
+          if (vrm.scene) vrm.scene.getWorldQuaternion(_camBodyRootQ);
+          _camBodyRestQ.copy(_camBodyRootQ).multiply(rest);
+          out.multiply(_camBodyInv.copy(_camBodyRestQ).invert());
+        }
+        if (out.lengthSq() < 1e-8) out.identity();
+        else out.normalize();
+        return out;
+      }
+      return out;
+    }
     function camAimArm(vrm, side, wrist) {
       if (!camHandsOn || !wrist) return false;
       let upper = null;
@@ -49935,6 +49970,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       upper.getWorldPosition(_camAimShoulder);
       lower.getWorldPosition(_camAimPole);
       _camAimPole.sub(_camAimShoulder);
+      camBodyFrameDelta(vrm, _camBodyQ);
+      _camBodyInv.copy(_camBodyQ).invert();
+      _camAimPole.applyQuaternion(_camBodyInv);
       _camAimPole.y = 0;
       if (_camAimPole.lengthSq() < 1e-6) _camAimPole.set(side === 'left' ? 1 : -1, 0, 0);
       else _camAimPole.normalize();
@@ -49942,6 +49980,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       _camAimPole.y -= 1;
       _camAimPole.z -= 0.35;
       _camAimPole.normalize();
+      _camAimPole.applyQuaternion(_camBodyQ);
       const a = lower.position.length() || 0.25;
       const b = (hand && hand.position.length()) || a;
       const reach = a + b;
@@ -49958,51 +49997,56 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const place = camHandPlace();
       const spanX = reach * 2.5 * place.span;
       const spanY = reach * 1.55;
-      _camAimTarget.set(
-        _camPos.x + (face.x - wrist.x) * spanX,
-        _camPos.y + (face.y - (wrist.y - 0.07)) * spanY + place.lift,
-        _camAimShoulder.z + reach * place.forward
-      );
+      const lat = (face.x - wrist.x) * spanX;
+      const vert = (face.y - (wrist.y - 0.07)) * spanY + place.lift;
+      const fwd = reach * place.forward;
+      _camBodyV.copy(_camAimShoulder).sub(_camPos).applyQuaternion(_camBodyInv);
+      _camAimTarget.set(lat, vert, _camBodyV.z + fwd).applyQuaternion(_camBodyQ).add(_camPos);
       const maxReach = Math.max(Math.abs(a - b) + 0.02, (a + b) * 0.97);
-      let dx = _camAimTarget.x - _camAimShoulder.x;
-      let dy = _camAimTarget.y - _camAimShoulder.y;
-      let dz = _camAimTarget.z - _camAimShoulder.z;
+      _camBodyT.copy(_camAimTarget).sub(_camAimShoulder).applyQuaternion(_camBodyInv);
+      let dx = _camBodyT.x;
+      let dy = _camBodyT.y;
+      let dz = _camBodyT.z;
       let raw = Math.hypot(dx, dy, dz);
       if (raw > maxReach) {
         const spare = maxReach * maxReach - dy * dy;
         const horiz = dx * dx + dz * dz;
         if (spare > 1e-6 && horiz > 1e-8) {
           const fit = Math.sqrt(spare / horiz);
-          _camAimTarget.x = _camAimShoulder.x + dx * fit;
-          _camAimTarget.z = _camAimShoulder.z + dz * fit;
+          dx *= fit;
+          dz *= fit;
         } else {
           const fit = maxReach / Math.max(raw, 1e-6);
-          _camAimTarget.set(_camAimShoulder.x + dx * fit, _camAimShoulder.y + dy * fit, _camAimShoulder.z + dz * fit);
+          dx *= fit;
+          dy *= fit;
+          dz *= fit;
         }
-        dx = _camAimTarget.x - _camAimShoulder.x;
-        dy = _camAimTarget.y - _camAimShoulder.y;
-        dz = _camAimTarget.z - _camAimShoulder.z;
+        _camAimTarget.set(dx, dy, dz).applyQuaternion(_camBodyQ).add(_camAimShoulder);
         raw = Math.hypot(dx, dy, dz);
       }
+      dx = _camAimTarget.x - _camAimShoulder.x;
+      dy = _camAimTarget.y - _camAimShoulder.y;
+      dz = _camAimTarget.z - _camAimShoulder.z;
       if (raw < 1e-5) { restoreShown(); return false; }
       _camAimTo.set(dx, dy, dz);
       const dist = Math.min(raw, Math.max(Math.abs(a - b) + 0.02, (a + b) - 0.01));
       _camAimTo.multiplyScalar(1 / raw);
       _camAimN.crossVectors(_camAimTo, _camAimPole);
-      if (_camAimN.lengthSq() < 1e-4 && camElbowN[side + 'On']) _camAimN.copy(camElbowN[side]);
+      _camBodyN.copy(camElbowN[side]).applyQuaternion(_camBodyQ);
+      if (_camAimN.lengthSq() < 1e-4 && camElbowN[side + 'On']) _camAimN.copy(_camBodyN);
       else {
         if (_camAimN.lengthSq() < 1e-6) _camAimN.set(0, 0, 1);
         _camAimN.normalize();
       }
       _camAimHint.crossVectors(_camAimN, _camAimTo);
       if (_camAimHint.dot(_camAimPole) < 0) _camAimN.negate();
-      if (camElbowN[side + 'On'] && _camAimN.dot(camElbowN[side]) > 0) {
+      if (camElbowN[side + 'On'] && _camAimN.dot(_camBodyN) > 0) {
         const keepPole = 1 - Math.exp(-13 * Math.max(0.001, camPlaceStep));
-        _camAimN.lerp(camElbowN[side], keepPole).normalize();
+        _camAimN.lerp(_camBodyN, keepPole).normalize();
         _camAimHint.crossVectors(_camAimN, _camAimTo);
         if (_camAimHint.dot(_camAimPole) < 0) _camAimN.negate();
       }
-      camElbowN[side].copy(_camAimN);
+      camElbowN[side].copy(_camAimN).applyQuaternion(_camBodyInv);
       camElbowN[side + 'On'] = true;
       const cosA = (a * a + dist * dist - b * b) / (2 * a * dist);
       const ang = Math.acos(Math.max(-1, Math.min(1, cosA)));
