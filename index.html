@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.823-PRO
+  Version: v5.4.824-PRO
   Description: Watch Guest Rest Order, Watch Exit Camera Window, Watch Camera Pose Record Fix, Watch Camera Pose Record, Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas, Night Train Window v4, Train Exit Restore, Slide Clock, VRMA Preset Credit, Seated Train VRMA Samples, Watch VRM Tune, Skinned Face Cull, Night Train Both Windows, Train Banner Hover, Mirror Keeps VRoid Eyes, Window Reflection Sharp, VRoid Eye Depth, One Window Reflects, Phone YUCO Guide, Either YUCO, Charm Spring Once, Shade Range Offset, Stage Mirror Screen Size, Watch Focus Point, Slide Height And Reach, Loop Row Slide, Swan Sample Redraw, Watch Blink, Watch Splat Brush, Splat Library Inside Html, Splat Draws After Sky, Splat Readback And Dense Center, Splat Shader Precision, Splat Gizmo And Brush Ring, Splat Gizmo Brace, Splat Erase Click And Trim, Splat Keep Distance Slider, Splat Hides Outside Watch, Safari Color Slider, Tint Color Button, Tint Sliders Vertical, Color History In Tabs, Float Tint Vertical, Float Blend Color And Opacity, Guide Hides Colliders, Guide Movie Two Steps, Watch Panel Tabs, White Patrol Cat Sample, VMC Relay Downloads, Navigator Mode, Navigator Position, Navigator Movie Seconds, VMC Pose Owns Eyes, VMC VRM1 Joint Direction, VMC Eyes Not Crossed, VMC Lip Sync, Watch Webcam Track, VMC Face Blink Mouth Gaze, VMC Link Silence, VMC Status While Receiving, VMC Status Ticker, VMC Bone Apply Count, VMC Gaze And Morph Gain, VMC Eyes Not Pinned Sideways, VMC Eye Delta From Sender, VMC VRM1 Bone Pitch, VMC VRM1 Eye Same Rotation, VMC VRM1 Normalized Bones, VMC VRM1 Rotation Direction, VMC VRM1 Raw Bones Again, VMC VRM1 Head Pitch Sign, VMC VRM1 Yaw And Arm Swing, Watch Camera Yaw And Finger Bend, Watch Camera V0 And V1, Watch Camera Yaw From The Picture, Watch Camera Arms Follow The Hands, Watch Camera Device Choice, Watch Camera Resolution Choice, Watch Camera Preview Window, Watch Camera Mirror Eyes Blink Roll, Watch Camera Hand Mirror X And Palm Curl, Watch Camera Wrist Follows Hand, Watch Camera Hand Beside Face, Watch Camera Tab Title, Watch Camera Movie File, Watch Camera Hand Hold Then Rest, Watch Camera Hand Face Sliders, Watch Camera Hand Swap Button, Watch Camera Hand Shown Clamp, Watch Camera Hand Height Independent, VMC VRM1 ReverseX Quaternion, Watch Pose VRMA Export, Watch Camera Bone Gizmo Lock, Watch Bone Joint Rings
   ==================================================
 -->
@@ -12,6 +12,12 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.824 / 2026-12-31 / Super Grok（土台は v5.4.823）
+    修正: カメラトラッキングの対象を替えたとき、前の体の表情を消し、手の目標と記録を切る。
+    修正: 2体目を隠すとき、その体の表情と骨の自動更新を戻す。差し替えのときも、ギズモの押した表示を消す。
+    修正: VMCを止めたときは、VMCを受けていた体だけを戻す。カメラトラッキング中の体の骨の自動更新は上書きしない。
+    追加: 続けたまま編集へ戻ると、上の鑑賞ボタンが「鑑賞モード」と「カメラ作動中」を交互に出し、縁がゆっくり光る。マウスを乗せると右半分に「カメラ終了」が出る。
 
   v5.4.823 / 2026-12-31 / Super Grok（土台は v5.4.822）
     修正: 2体目のVRM 0.xが後ろを向かない。置いたあとに、正面の回転を消していた。
@@ -1982,7 +1988,7 @@
       }
     })();
   </script>
-  <title>VRM Color Editor - v5.4.823</title>
+  <title>VRM Color Editor - v5.4.824</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -2065,6 +2071,42 @@
     }
     #btnWatchModeTop:hover { background: #6a1b9a; }
     #btnWatchModeTop.on { outline: 2px solid #fff; background: #6a1b9a; }
+    .watch-mode-slot { display: inline-flex; align-items: stretch; flex: 0 0 auto; }
+    #btnWatchModeTop .wlab-b { display: none; }
+    .watch-mode-slot.cam-live #btnWatchModeTop {
+      display: inline-grid; place-items: center;
+      animation: watchCamEdge 2.8s ease-in-out infinite;
+    }
+    .watch-mode-slot.cam-live #btnWatchModeTop .wlab { grid-area: 1 / 1; display: block; }
+    .watch-mode-slot.cam-live #btnWatchModeTop .wlab-a { animation: watchWordA 3.2s steps(1, end) infinite; }
+    .watch-mode-slot.cam-live #btnWatchModeTop .wlab-b { animation: watchWordB 3.2s steps(1, end) infinite; }
+    #btnWatchCamStop {
+      display: none; color: #fff; background: #b71c1c; border: none;
+      border-radius: 0 4px 4px 0; padding: 8px 10px; font-weight: bold; font-size: 13px;
+      cursor: pointer; white-space: nowrap;
+    }
+    .watch-mode-slot.cam-live:hover #btnWatchModeTop,
+    .watch-mode-slot.cam-live:focus-within #btnWatchModeTop {
+      border-radius: 4px 0 0 4px; animation: none; outline: 2px solid #7fd0ff;
+    }
+    .watch-mode-slot.cam-live:hover #btnWatchModeTop .wlab-a,
+    .watch-mode-slot.cam-live:focus-within #btnWatchModeTop .wlab-a { visibility: hidden; animation: none; }
+    .watch-mode-slot.cam-live:hover #btnWatchModeTop .wlab-b,
+    .watch-mode-slot.cam-live:focus-within #btnWatchModeTop .wlab-b { visibility: visible; animation: none; }
+    .watch-mode-slot.cam-live:hover #btnWatchCamStop,
+    .watch-mode-slot.cam-live:focus-within #btnWatchCamStop { display: inline-block; }
+    #btnWatchCamStop:hover { background: #c62828; }
+    @keyframes watchCamEdge {
+      0%, 100% { outline: 2px solid rgba(127, 208, 255, 0.28); outline-offset: 0; }
+      50% { outline: 2px solid #b3e5ff; outline-offset: 3px; }
+    }
+    @keyframes watchWordA { 0%, 49% { visibility: visible; } 50%, 100% { visibility: hidden; } }
+    @keyframes watchWordB { 0%, 49% { visibility: hidden; } 50%, 100% { visibility: visible; } }
+    @media (prefers-reduced-motion: reduce) {
+      .watch-mode-slot.cam-live #btnWatchModeTop { animation: none; outline: 2px solid #7fd0ff; }
+      .watch-mode-slot.cam-live #btnWatchModeTop .wlab-a { display: none; }
+      .watch-mode-slot.cam-live #btnWatchModeTop .wlab-b { visibility: visible; animation: none; }
+    }
     #vrmaWatchWin .watch-keys { margin: 0 0 10px; font-size: 12px; line-height: 1.55; color: #d5dde3; }
     #btnClusterPreview {
       color: white; border: none; padding: 8px 10px;
@@ -3807,7 +3849,10 @@
       <span class="play-sheen" aria-hidden="true"></span>
       <span id="previewPlayIcon">🎨</span><span id="previewPlayLabel">再生モード</span>
     </button>
-    <button id="btnWatchModeTop" type="button" data-feature="watch-mode" aria-pressed="false" title="鑑賞モードに入ります。全画面にはしません">鑑賞モード</button>
+    <div id="watchModeSlot" class="watch-mode-slot">
+      <button id="btnWatchModeTop" type="button" data-feature="watch-mode" aria-pressed="false" title="鑑賞モードに入ります。全画面にはしません"><span class="wlab wlab-a">鑑賞モード</span><span class="wlab wlab-b">カメラ作動中</span></button>
+      <button id="btnWatchCamStop" type="button" title="編集画面のまま、カメラトラッキングを止めます">カメラ終了</button>
+    </div>
   </div>
   <div id="topChromeRight">
     <button id="btnShakeTest" type="button" title="左画面をドラッグするとモデルが揺れ、スプリングの動きを確認できます。カメラは動きません。">シェイク</button>
@@ -3830,7 +3875,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.823</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.824</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -6124,7 +6169,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.823';
+    const APP_VERSION = 'v5.4.824';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -9473,6 +9518,16 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const gid = data && data.mesh && data.mesh.userData && data.mesh.userData.attachGroupId;
       return !!(gid && gid === g.id);
     }
+    function watchCamLivePaint() {
+      const slot = document.getElementById('watchModeSlot');
+      const top = document.getElementById('btnWatchModeTop');
+      const live = !!(typeof camOn !== 'undefined' && camOn) && !(typeof vrmaWatchOn !== 'undefined' && vrmaWatchOn);
+      if (slot) slot.classList.toggle('cam-live', live);
+      if (!top) return;
+      top.title = live
+        ? 'カメラトラッキングが続いています。このボタンで鑑賞モードへ戻ります。マウスを乗せると、右にカメラ終了が出ます。'
+        : '鑑賞モードに入ります。全画面にはしません';
+    }
     function setVrmaWatch(on) {
       const next = !!on;
       if (next === vrmaWatchOn) return;
@@ -9487,6 +9542,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         top.classList.toggle('on', vrmaWatchOn);
         top.setAttribute('aria-pressed', vrmaWatchOn ? 'true' : 'false');
       }
+      try { watchCamLivePaint(); } catch (_) {}
       document.body.classList.toggle('vrma-watch', vrmaWatchOn);
       if (!vrmaWatchOn) {
         const pop = document.getElementById('vceColorPop');
@@ -12931,6 +12987,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     const btnWatchModeTop = document.getElementById('btnWatchModeTop');
     if (btnWatchModeTop) btnWatchModeTop.addEventListener('click', () => {
       if (!vrmaWatchOn) setVrmaWatch(true);
+    });
+    const btnWatchCamStop = document.getElementById('btnWatchCamStop');
+    if (btnWatchCamStop) btnWatchCamStop.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      if (typeof camSet === 'function') camSet(false).catch(() => {});
     });
     const btnVrmaFaceClear = document.getElementById('btnVrmaFaceClear');
     if (btnVrmaFaceClear) btnVrmaFaceClear.addEventListener('click', () => { try { vceClearFaceSliders(); } catch (err) { console.error(err); } });
@@ -48588,7 +48650,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       };
     }
     function vmcSet(on) {
-      vmcOn = !!on;
+      const next = !!on;
+      const vmcWasGuest = typeof watchWantsGuest === 'function' && watchWantsGuest('watchVmcBody');
+      vmcOn = next;
       if (!vmcOn) {
         window.clearTimeout(vmcRetry);
         window.clearTimeout(vmcSilentTimer);
@@ -48599,9 +48663,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           try { vmcSocket.close(); } catch (_) {}
           vmcSocket = null;
         }
-        vmcReleaseModel(vrmEdited);
-        vmcReleaseModel(vrmOriginal);
-        if (typeof watchGuest !== 'undefined' && watchGuest && watchGuest.vrm) vmcReleaseModel(watchGuest.vrm);
+        if (vmcWasGuest) {
+          if (typeof watchGuest !== 'undefined' && watchGuest && watchGuest.vrm) vmcReleaseModel(watchGuest.vrm);
+        } else {
+          vmcReleaseModel(vrmEdited);
+          vmcReleaseModel(vrmOriginal);
+        }
         vmcBones.clear();
         vmcBlends.clear();
         vmcBlendFrame = new Map();
@@ -48637,7 +48704,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     }
     function vmcReleaseModel(vrm) {
       if (!vrm) return;
-      try { if (vrm.humanoid) vrm.humanoid.autoUpdateHumanBones = true; } catch (_) {}
+      const camHolds = typeof camOwnsVrm === 'function' && camOwnsVrm(vrm);
+      try { if (vrm.humanoid && !camHolds) vrm.humanoid.autoUpdateHumanBones = true; } catch (_) {}
       try { vmcReleaseLook(vrm); } catch (_) {}
       try { vmcReleaseFace(vrm); } catch (_) {}
     }
@@ -51317,6 +51385,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         camUi('止まっています。このパソコンのカメラで、顔の向きとまばたきと口の形をトラッキングします。');
       }
       camUi();
+      try { watchCamLivePaint(); } catch (_) {}
     }
     async function camSetMovie(file) {
       const gen = ++camGen;
@@ -51380,6 +51449,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         camPreviewHide();
         camUi('このムービーは再生できません。MP4（H.264）と WebM が確実です。.mov は H.264 なら開けます。');
       }
+      try { watchCamLivePaint(); } catch (_) {}
     }
     const watchCamBtn = document.getElementById('watchWebCam');
     if (watchCamBtn) watchCamBtn.addEventListener('click', () => { camSet(!camOn).catch((err) => { console.error(err); camUi('カメラを始められません。'); }); });
@@ -52005,6 +52075,16 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
             vmcReleaseModel(watchGuest.vrm);
           }
         }
+        if (id === 'watchCamTrackBody' && typeof camOn !== 'undefined' && camOn) {
+          try { if (typeof camRec !== 'undefined' && camRec.recording && typeof camRecStop === 'function') camRecStop(); } catch (_) {}
+          try { if (typeof camDropHandTargets === 'function') camDropHandTargets(); } catch (_) {}
+          if (watchWantsGuest('watchCamTrackBody')) {
+            try { if (typeof vrmEdited !== 'undefined' && vrmEdited) camReleaseFace(vrmEdited); } catch (_) {}
+            try { if (typeof vrmOriginal !== 'undefined' && vrmOriginal) camReleaseFace(vrmOriginal); } catch (_) {}
+          } else if (typeof watchGuest !== 'undefined' && watchGuest && watchGuest.vrm) {
+            try { camReleaseFace(watchGuest.vrm); } catch (_) {}
+          }
+        }
         try { camMarkSig = ''; camPaintMarks(); } catch (_) {}
       });
     });
@@ -52063,10 +52143,15 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         watchGizmoWhich = '';
         try { if (typeof transformControl !== 'undefined' && transformControl) transformControl.detach(); } catch (_) {}
         try { if (typeof watchAttachGizmo === 'function') watchAttachGizmo(); } catch (_) {}
+        try { if (typeof watchSyncGizmoBar === 'function') watchSyncGizmoBar(''); } catch (_) {}
       }
       if (typeof watchWantsGuest === 'function' && watchWantsGuest('watchCamTrackBody')) {
         try { if (typeof camRec !== 'undefined' && camRec.recording && typeof camRecStop === 'function') camRecStop(); } catch (_) {}
         try { if (typeof camDropHandTargets === 'function') camDropHandTargets(); } catch (_) {}
+        if (watchGuest.vrm) {
+          try { if (typeof camGuardHumanoid === 'function') camGuardHumanoid(watchGuest.vrm); } catch (_) {}
+          try { if (typeof camReleaseFace === 'function') camReleaseFace(watchGuest.vrm); } catch (_) {}
+        }
       }
       if (watchGuest.vrm && typeof vmcOn !== 'undefined' && vmcOn && typeof watchWantsGuest === 'function' && watchWantsGuest('watchVmcBody')) {
         try { vmcReleaseModel(watchGuest.vrm); } catch (_) {}
@@ -52418,11 +52503,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           const keepVrma = watchGuest.vrma;
           const keepVrmaName = watchGuest.vrmaName;
           const was = watchGuest.vrm;
+          try { watchGuestReleaseDrivers(); } catch (_) {}
           watchGuest.vrm = null;
-          if (typeof watchGizmoWhich !== 'undefined' && watchGizmoWhich === 'guest') {
-            watchGizmoWhich = '';
-            try { if (typeof transformControl !== 'undefined' && transformControl) transformControl.detach(); } catch (_) {}
-          }
           if (was && was.scene) {
             try { sceneEdited.remove(was.scene); } catch (_) {}
             try { VRMUtils.deepDispose(was.scene); } catch (_) {}
