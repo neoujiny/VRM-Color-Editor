@@ -1,7 +1,7 @@
 # VRM Color Editor
 
 ブラウザだけで動く、VRMモデル用のWebアプリです。インストールは不要です。
-（パソコンの Chrome 推奨）
+（パソコンの Chrome 推奨、タッチOSには非対応）
 
 ## 使ってみる
 👉 https://neoujiny.github.io/VRM-Color-Editor/
