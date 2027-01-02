@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.847-PRO
+  Version: v5.4.849-PRO
   Description: Watch Guest Rest Order, Watch Exit Camera Window, Watch Camera Pose Record Fix, Watch Camera Pose Record, Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas, Night Train Window v4, Train Exit Restore, Slide Clock, VRMA Preset Credit, Seated Train VRMA Samples, Watch VRM Tune, Skinned Face Cull, Night Train Both Windows, Train Banner Hover, Mirror Keeps VRoid Eyes, Window Reflection Sharp, VRoid Eye Depth, One Window Reflects, Phone YUCO Guide, Either YUCO, Charm Spring Once, Shade Range Offset, Stage Mirror Screen Size, Watch Focus Point, Slide Height And Reach, Loop Row Slide, Swan Sample Redraw, Watch Blink, Watch Splat Brush, Splat Library Inside Html, Splat Draws After Sky, Splat Readback And Dense Center, Splat Shader Precision, Splat Gizmo And Brush Ring, Splat Gizmo Brace, Splat Erase Click And Trim, Splat Keep Distance Slider, Splat Hides Outside Watch, Safari Color Slider, Tint Color Button, Tint Sliders Vertical, Color History In Tabs, Float Tint Vertical, Float Blend Color And Opacity, Guide Hides Colliders, Guide Movie Two Steps, Watch Panel Tabs, White Patrol Cat Sample, VMC Relay Downloads, Navigator Mode, Navigator Position, Navigator Movie Seconds, VMC Pose Owns Eyes, VMC VRM1 Joint Direction, VMC Eyes Not Crossed, VMC Lip Sync, Watch Webcam Track, VMC Face Blink Mouth Gaze, VMC Link Silence, VMC Status While Receiving, VMC Status Ticker, VMC Bone Apply Count, VMC Gaze And Morph Gain, VMC Eyes Not Pinned Sideways, VMC Eye Delta From Sender, VMC VRM1 Bone Pitch, VMC VRM1 Eye Same Rotation, VMC VRM1 Normalized Bones, VMC VRM1 Rotation Direction, VMC VRM1 Raw Bones Again, VMC VRM1 Head Pitch Sign, VMC VRM1 Yaw And Arm Swing, Watch Camera Yaw And Finger Bend, Watch Camera V0 And V1, Watch Camera Yaw From The Picture, Watch Camera Arms Follow The Hands, Watch Camera Device Choice, Watch Camera Resolution Choice, Watch Camera Preview Window, Watch Camera Mirror Eyes Blink Roll, Watch Camera Hand Mirror X And Palm Curl, Watch Camera Wrist Follows Hand, Watch Camera Hand Beside Face, Watch Camera Tab Title, Watch Camera Movie File, Watch Camera Hand Hold Then Rest, Watch Camera Hand Face Sliders, Watch Camera Hand Swap Button, Watch Camera Hand Shown Clamp, Watch Camera Hand Height Independent, VMC VRM1 ReverseX Quaternion, Watch Pose VRMA Export, Watch Camera Bone Gizmo Lock, Watch Bone Joint Rings, VMC Relay Status And Log
   ==================================================
 -->
@@ -12,6 +12,14 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.849 / 2027-01-02 / Super Grok（土台は v5.4.848）
+    追加: 中継 010 を作り直した。窓を閉じたときは終了の合図が来て、帯は「待機中」になり、故障の警告は出さない。強制終了で合図が無いときだけ「再接続中」にする。読めないパケットを捨てた件数は、増えたときだけログに残す。
+
+  v5.4.848 / 2027-01-02 / Super Grok（土台は v5.4.847）
+    修正: 脚が VMC のまま再生を再開すると、持ち上げた腰が 1 フレームで落ちて足が床に沈む。持ち上げた分は覚え、脚の重みが下がるのに合わせて戻す。
+    修正: 描画が 0.18 秒以上止まったあとの補間を、受信の重みが 1 のときだけでなく、カメラへ渡している途中でも使う。
+    追加: 中継は 010。窓の右上の「畳む」で、状態の一行だけに畳む。中継のプロトコルは 009 のまま。
 
   v5.4.847 / 2027-01-02 / Super Grok（土台は v5.4.846）
     追加: ブラウザのタブの印。VCE Navigator と同じ favicon.ico、favicon-32.png、apple-touch-icon.png。ファイルはこの HTML には入れず、samples/icon に置く。タブの印は、このページが一番外側のときだけ付く。ナビゲーターの中では、タブはナビゲーターの印のまま。
@@ -2074,7 +2082,7 @@
       }
     })();
   </script>
-  <title>VRM Color Editor - v5.4.847</title>
+  <title>VRM Color Editor - v5.4.849</title>
   <link rel="icon" href="samples/icon/favicon.ico?v=54847" type="image/x-icon">
   <link rel="icon" href="samples/icon/favicon-32.png?v=54847" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="samples/icon/apple-touch-icon.png?v=54847">
@@ -3985,7 +3993,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.847</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.849</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5459,8 +5467,8 @@
           <label class="watch-row">ポート<input id="watchVmcSendPort" type="number" min="1" max="65535" value="9000" title="clusterのOSC入力は9000です"></label>
           <p class="watch-note" id="watchVmcSendStatus">止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の同じ体も、画面の姿勢を送ります。</p>
           <p class="watch-note">送り元は、このPCの 127.0.0.1、ポート 39539 へ出します。中継を先に起動してから、上のボタンを押します。渡す口は ws://127.0.0.1:39540/ です。Chrome は GitHub Pages のままで使えます。Safari は https のページからこの口を止めることがあるので、そのときは手元のファイルか、手元のサーバで開いてください。</p>
-          <a class="watch-dl" href="vmc-relay/macOS/VMCRelay-Xcode-009.zip" download="VMCRelay-Xcode-009.zip">macOS版をダウンロード</a>
-          <p class="watch-note">VMCRelay-Xcode-009.zip。19,377 バイト。アプリそのものは入っていません。いま動いている中継を止めてから、展開して VMCRelay.xcodeproj を開き、自分の Apple ID で実行します。窓の左が受信、右が送信です。上の ws://127.0.0.1:39540/ は VCE との口で、送り先ではありません。見出しが「VMC中継  009」なら、状態を VCE へ出せます。008 も状態は出ますが、従来の送信が成功したあとに拒否の文言が残ることがあります。</p>
+          <a class="watch-dl" href="vmc-relay/macOS/VMCRelay-Xcode-010.zip" download="VMCRelay-Xcode-010.zip">macOS版をダウンロード</a>
+          <p class="watch-note">VMCRelay-Xcode-010.zip。20,568 バイト。アプリそのものは入っていません。いま動いている中継を止めてから、展開して VMCRelay.xcodeproj を開き、自分の Apple ID で実行します。窓の左が受信、右が送信です。右上の「畳む」で一行に畳み、「開く」で戻します。窓を閉じると終了の合図を出して止まります。上の ws://127.0.0.1:39540/ は VCE との口で、送り先ではありません。見出しが「VMC中継  010」なら、この版です。</p>
           <ul class="watch-zip">
             <li>README.txt … 2,165 バイト</li>
             <li>vmc-relay-xcode/.gitignore … 70 バイト</li>
@@ -5470,8 +5478,8 @@
             <li>vmc-relay-xcode/VMCRelay/VMCRelayApp.swift … 9,336 バイト</li>
             <li>vmc-relay-xcode/VMCRelay/RelayServer.swift … 48,353 バイト</li>
           </ul>
-          <a class="watch-dl" href="vmc-relay/Windows/vmc-relay-python-009.zip" download="vmc-relay-python-009.zip">Windows版をダウンロード</a>
-          <p class="watch-note">vmc-relay-python-009.zip。10,541 バイト。展開して start.bat をダブルクリックします。Python 3.8 以降が必要です。初回だけ、同じフォルダで pip install -r requirements.txt を実行します。窓の分け方は macOS 版と同じです。中身は展開後の大きさです。</p>
+          <a class="watch-dl" href="vmc-relay/Windows/vmc-relay-python-010.zip" download="vmc-relay-python-010.zip">Windows版をダウンロード</a>
+          <p class="watch-note">vmc-relay-python-010.zip。11,369 バイト。展開して start.bat をダブルクリックします。Python 3.8 以降が必要です。初回だけ、同じフォルダで pip install -r requirements.txt を実行します。窓の分け方は macOS 版と同じです。右上の「畳む」で一行に畳みます。窓を閉じるか終了の信号で、終了の合図を出してから止まります。</p>
           <ul class="watch-zip">
             <li>vmc-relay-python/vmc_relay.py … 37,827 バイト</li>
             <li>vmc-relay-python/README.md … 1,506 バイト</li>
@@ -6309,7 +6317,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.847';
+    const APP_VERSION = 'v5.4.849';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -49555,6 +49563,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     const VMC_PART_LABEL = { head: '頭', leftArm: '左腕', rightArm: '右腕', spine: '背骨', legs: '腰と脚' };
     const _vmcQin = new THREE.Quaternion();
     const _vmcQout = new THREE.Quaternion();
+    const _vmcQgap = new THREE.Quaternion();
     const _vmcFoot = new THREE.Vector3();
     const _vmcHipW = new THREE.Vector3();
     const vmcShownQ = new WeakMap();
@@ -49728,20 +49737,24 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       });
       return isFinite(min) ? min : null;
     }
-    function vmcPlantFeet(vrm, hips) {
-      if (!hips) return;
-      try { if (vrm.scene) vrm.scene.updateMatrixWorld(true); } catch (_) {}
-      const nowY = vmcLowestFoot(vrm);
-      const floorY = vrm.userData && vrm.userData.vmcFloorY;
-      if (nowY == null || typeof floorY !== 'number') return;
-      const lift = floorY - nowY;
-      if (Math.abs(lift) < 0.0004) return;
+    function vmcRaiseHips(hips, lift) {
+      if (!hips || !(Math.abs(lift) > 0.0004)) return;
       hips.getWorldPosition(_vmcHipW);
       _vmcHipW.y += lift;
       if (hips.parent) hips.parent.worldToLocal(_vmcHipW);
       hips.position.copy(_vmcHipW);
       hips.updateMatrix();
       hips.matrixWorldNeedsUpdate = true;
+    }
+    function vmcPlantFeet(vrm, hips, legsW) {
+      if (!hips) return;
+      try { if (vrm.scene) vrm.scene.updateMatrixWorld(true); } catch (_) {}
+      const nowY = vmcLowestFoot(vrm);
+      const floorY = vrm.userData && vrm.userData.vmcFloorY;
+      if (nowY == null || typeof floorY !== 'number') return;
+      const lift = floorY - nowY;
+      if (legsW > 0.2) vrm.userData.vmcFootLift = lift / legsW;
+      vmcRaiseHips(hips, lift);
     }
     function vmcShownMap(vrm) {
       let mem = vmcShownQ.get(vrm);
@@ -49770,12 +49783,14 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (!prev) { prev = new THREE.Quaternion(); shown.set(name, prev); }
       const held = vmcGapFrom.get(vrm);
       const from = held && held.get(name);
-      if (from && vmcGapBlend < 0.999 && weight >= 0.999) {
-        node.quaternion.copy(from);
-        if (node.quaternion.dot(_vmcQout) < 0) _vmcQout.set(-_vmcQout.x, -_vmcQout.y, -_vmcQout.z, -_vmcQout.w);
-        node.quaternion.slerp(_vmcQout, vmcGapBlend);
-      } else if (weight >= 0.999) node.quaternion.copy(_vmcQout);
+      if (weight >= 0.999) node.quaternion.copy(_vmcQout);
       else node.quaternion.slerp(_vmcQout, weight);
+      if (from && vmcGapBlend < 0.999) {
+        _vmcQgap.copy(node.quaternion);
+        node.quaternion.copy(from);
+        if (node.quaternion.dot(_vmcQgap) < 0) _vmcQgap.set(-_vmcQgap.x, -_vmcQgap.y, -_vmcQgap.z, -_vmcQgap.w);
+        node.quaternion.slerp(_vmcQgap, vmcGapBlend);
+      }
       prev.copy(node.quaternion);
     }
     function vmcApplyOne(vrm) {
@@ -49792,7 +49807,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           const base = vmcLowestFoot(vrm);
           if (base != null) vrm.userData.vmcFloorY = base;
         }
-      } else vrm.userData.vmcFloorY = undefined;
+      }
       if (!vrm.humanoid) {
         if (vmcBones.size && !vmcBoneMissText) vmcBoneMissText = '人型なし';
       } else {
@@ -49829,9 +49844,15 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
             if (!vmcBoneMissText) vmcBoneMissText = name;
           }
         });
-        if (legsW > 0.001 && !dance) {
+        if (legsW <= 0.001) {
+          vrm.userData.vmcFloorY = undefined;
+          vrm.userData.vmcFootLift = 0;
+        } else if (!dance) {
           if (!hipsNode) { try { hipsNode = vrm.humanoid.getRawBoneNode('hips'); } catch (_) { hipsNode = null; } }
-          try { vmcPlantFeet(vrm, hipsNode); } catch (_) {}
+          try { vmcPlantFeet(vrm, hipsNode, legsW); } catch (_) {}
+        } else if (vrm.userData.vmcFootLift) {
+          if (!hipsNode) { try { hipsNode = vrm.humanoid.getRawBoneNode('hips'); } catch (_) { hipsNode = null; } }
+          try { vmcRaiseHips(hipsNode, vrm.userData.vmcFootLift * legsW); } catch (_) {}
         }
         try { if (vrm.scene) vrm.scene.updateMatrixWorld(true); } catch (_) {}
       }
@@ -49872,7 +49893,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function vmcApplyFrame(step) {
       if (!vmcOn) return;
       const rawDt = (typeof step === 'number' && step >= 0) ? step : 0.016;
-      if (rawDt > 0.25) {
+      if (rawDt > 0.18) {
         vmcShiftTimes(rawDt * 1000);
         vmcGapBlend = 0;
         vmcGapFromSet();
@@ -50237,6 +50258,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     let vmcRelayStatusAt = 0;
     let vmcRelayHello = false;
     let vmcRelaySeenOpen = false;
+    let vmcRelayBye = false;
+    let vmcRelayDropped = 0;
     let vmcRelaySeq = 0;
     let vmcRelayWait = '';
     let vmcRelayWaitTimer = 0;
@@ -50391,7 +50414,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const st = vmcRelayStatus;
       const add = (code, severity, icon, text, addr) => out.push({ code, severity, icon, text, addr: addr || '' });
       if (vmcRelayWs !== 'open') {
-        if (vmcRelaySeenOpen) add('relay-down', 'fault', 'link', '中継機と切断されました。再接続中です。今の数字は古いです。', '');
+        if (vmcRelaySeenOpen && !vmcRelayBye) add('relay-down', 'fault', 'link', '中継機と切断されました。再接続中です。今の数字は古いです。', '');
         return out;
       }
       if (vmcRelayHello && !vmcRelayCaps) {
@@ -50484,7 +50507,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const st = vmcRelayStatus;
         const rx = st && st.receive;
         const tx = st && st.send;
-        if (!vmcRelayHello && vmcRelayWs !== 'open') {
+        if (vmcRelayBye && vmcRelayWs !== 'open') {
+          strip.appendChild(vmcCell('relay', 'off', '待機中'));
+        } else if (!vmcRelayHello && vmcRelayWs !== 'open') {
           strip.appendChild(vmcCell('relay', 'off', '中継を探しています'));
         } else if (!vmcRelayCaps) {
           strip.appendChild(vmcCell('relay', 'attn', '未対応の中継'));
@@ -50493,7 +50518,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           const ver = (st && st.version) || vmcRelayVersion || '009';
           const src = (rx && rx.sources && rx.sources[0]) ? (rx.sources[0].host + ':' + rx.sources[0].port) : '';
           strip.appendChild(vmcCell('relay', toneOf('relay', 'ok'), ver));
-          strip.appendChild(vmcCell('link', toneOf('link', vmcRelayWs === 'open' ? 'ok' : 'fault'), vmcRelayWs === 'open' ? '接続中' : '再接続中'));
+          strip.appendChild(vmcCell('link', toneOf('link', vmcRelayWs === 'open' ? 'ok' : 'fault'), vmcRelayWs === 'open' ? '接続中' : (vmcRelayBye ? '待機中' : '再接続中')));
           strip.appendChild(vmcCell('rx', toneOf('rx', rx && rx.on ? 'ok' : 'off'), '受信 ' + ((rx && rx.on) ? rxShown : '切')));
           const dest = tx && tx.on ? ((tx.host || '') + ':' + (tx.port || '')) : '送信切';
           strip.appendChild(vmcCell('tx', toneOf('tx', tx && tx.on ? 'ok' : 'off'), dest));
@@ -50526,13 +50551,14 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         const st = vmcRelayStatus;
         const lines = [];
         lines.push('外部アプリ → 39539 → 中継 ↔ 39540 ↔ VCE → 送り先');
-        if (!vmcRelayCaps) lines.push(vmcRelayWs === 'open' ? 'この中継は詳細と操作に未対応です。' : '中継を探しています。');
+        if (vmcRelayBye && vmcRelayWs !== 'open') lines.push('中継は終了しました。待機中です。開き直すと、またつながります。');
+        else if (!vmcRelayCaps) lines.push(vmcRelayWs === 'open' ? 'この中継は詳細と操作に未対応です。' : '中継を探しています。');
         else if (st) {
           const rx = st.receive || {};
           const tx = st.send || {};
           const src = (rx.sources && rx.sources[0]) ? (rx.sources[0].host + ':' + rx.sources[0].port) : '送り元はまだありません';
-          lines.push('中継 ' + (st.version || '009') + '　' + (vmcRelayWs === 'open' ? '接続中' : '再接続中') + '　接続 ' + (st.clients || 0));
-          lines.push('受信 ' + (rx.on ? '入' : '切') + '　' + src + '　' + rxShown + '件/秒　合計 ' + (rx.total || 0));
+          lines.push('中継 ' + (st.version || '010') + '　' + (vmcRelayWs === 'open' ? '接続中' : (vmcRelayBye ? '待機中' : '再接続中')) + '　接続 ' + (st.clients || 0));
+          lines.push('受信 ' + (rx.on ? '入' : '切') + '　' + src + '　' + rxShown + '件/秒　合計 ' + (rx.total || 0) + (rx.dropped ? ('　捨てた ' + rx.dropped) : ''));
           const live = tx.on ? (tx.host + ':' + tx.port) : (vmcRelayPrimary ? ('自動 ' + vmcRelayPrimary + ':' + (typeof vmcSendPort === 'function' ? vmcSendPort() : '9000')) : '送り先はまだありません');
           lines.push('送信 ' + (tx.on ? '入' : '切') + '　' + live + (tx.on ? ('　' + txShown + '件/秒') : ''));
           let pose = 'VRMA';
@@ -50604,6 +50630,11 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         vmcRelayStatus = relay;
         vmcRelayStatusAt = Date.now();
         vmcRelayVersion = relay.version || vmcRelayVersion;
+        const dropped = relay.receive && relay.receive.dropped;
+        if (typeof dropped === 'number' && dropped > vmcRelayDropped) {
+          vmcRelayDropped = dropped;
+          vmcLogEvent('state', { code: 'rx-drop', severity: 'warn', text: '中継が読めないパケットを捨てました。合計 ' + dropped + '件', addr: '' }, 0);
+        }
       } else if (relay.status && relay.status.type === 'status') {
         vmcRelayStatus = relay.status;
         vmcRelayStatusAt = Date.now();
@@ -50634,6 +50665,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         if (vmcRelaySock !== ws) return;
         vmcRelayWs = 'open';
         vmcRelaySeenOpen = true;
+        vmcRelayBye = false;
         vmcRelayHello = false;
         vmcRelayPaint();
       };
@@ -50642,6 +50674,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         let data = null;
         try { data = JSON.parse(ev.data); } catch (_) { return; }
         if (!data) return;
+        if (data.bye) {
+          vmcRelayBye = true;
+          vmcLogEvent('state', { code: 'relay-bye', severity: 'info', text: '中継を終了しました。待機中です。', addr: '' }, 0);
+          vmcRelayPaint();
+          return;
+        }
         if (data.hello) {
           vmcRelayHello = true;
           vmcRelayVersion = data.relayVersion || '';
