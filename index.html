@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.842-PRO
+  Version: v5.4.844-PRO
   Description: Watch Guest Rest Order, Watch Exit Camera Window, Watch Camera Pose Record Fix, Watch Camera Pose Record, Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas, Night Train Window v4, Train Exit Restore, Slide Clock, VRMA Preset Credit, Seated Train VRMA Samples, Watch VRM Tune, Skinned Face Cull, Night Train Both Windows, Train Banner Hover, Mirror Keeps VRoid Eyes, Window Reflection Sharp, VRoid Eye Depth, One Window Reflects, Phone YUCO Guide, Either YUCO, Charm Spring Once, Shade Range Offset, Stage Mirror Screen Size, Watch Focus Point, Slide Height And Reach, Loop Row Slide, Swan Sample Redraw, Watch Blink, Watch Splat Brush, Splat Library Inside Html, Splat Draws After Sky, Splat Readback And Dense Center, Splat Shader Precision, Splat Gizmo And Brush Ring, Splat Gizmo Brace, Splat Erase Click And Trim, Splat Keep Distance Slider, Splat Hides Outside Watch, Safari Color Slider, Tint Color Button, Tint Sliders Vertical, Color History In Tabs, Float Tint Vertical, Float Blend Color And Opacity, Guide Hides Colliders, Guide Movie Two Steps, Watch Panel Tabs, White Patrol Cat Sample, VMC Relay Downloads, Navigator Mode, Navigator Position, Navigator Movie Seconds, VMC Pose Owns Eyes, VMC VRM1 Joint Direction, VMC Eyes Not Crossed, VMC Lip Sync, Watch Webcam Track, VMC Face Blink Mouth Gaze, VMC Link Silence, VMC Status While Receiving, VMC Status Ticker, VMC Bone Apply Count, VMC Gaze And Morph Gain, VMC Eyes Not Pinned Sideways, VMC Eye Delta From Sender, VMC VRM1 Bone Pitch, VMC VRM1 Eye Same Rotation, VMC VRM1 Normalized Bones, VMC VRM1 Rotation Direction, VMC VRM1 Raw Bones Again, VMC VRM1 Head Pitch Sign, VMC VRM1 Yaw And Arm Swing, Watch Camera Yaw And Finger Bend, Watch Camera V0 And V1, Watch Camera Yaw From The Picture, Watch Camera Arms Follow The Hands, Watch Camera Device Choice, Watch Camera Resolution Choice, Watch Camera Preview Window, Watch Camera Mirror Eyes Blink Roll, Watch Camera Hand Mirror X And Palm Curl, Watch Camera Wrist Follows Hand, Watch Camera Hand Beside Face, Watch Camera Tab Title, Watch Camera Movie File, Watch Camera Hand Hold Then Rest, Watch Camera Hand Face Sliders, Watch Camera Hand Swap Button, Watch Camera Hand Shown Clamp, Watch Camera Hand Height Independent, VMC VRM1 ReverseX Quaternion, Watch Pose VRMA Export, Watch Camera Bone Gizmo Lock, Watch Bone Joint Rings, VMC Relay Status And Log
   ==================================================
 -->
@@ -12,6 +12,20 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.844 / 2027-01-02 / Super Grok（土台は v5.4.843）
+    変更: VMCは、受信した体を全身では持たない。頭・首・目・表情、左腕、右腕、背骨は、受信が新しいあいだ VMC。腰と両脚は、VRMAの再生中は常に VRMA。再生が止まっていて「脚も VMC」がオンで、両脚とも来ているときだけ VMC。途切れは受信時刻で 0.4 秒、復帰は 0.2 秒続いてから、部位だけ約 0.3 秒で渡す。
+    変更: 同じ体にカメラトラッキングと VMC は重ねない。後から入れた方が使い、止めたことを受信の欄と画面端の帯に出す。「VMCが優先します」は消した。
+    修正: 受けた回転は、送るときと逆にしてから素の骨へ書く。腰の高さは送り元の Y を使わず、書く前の高さを残す。横と前後は Root/Pos、無ければ腰の位置。再生中は脚も Root/Pos も使わない。
+    追加: 担当が替わった部位だけ、ログに1行残す。時刻は現地と UTC。ギズモで固定した骨は、VMCのあとにも上書きする。
+
+  v5.4.843 / 2027-01-02 / Super Grok（土台は v5.4.842）
+    修正: 中継の接続状態 vmcRelayWs を宣言していなかった。起動の途中で例外になり、その後ろのカメラと描画が始まらなかった。宣言し、開始は描画の直前へ移す。ここが失敗しても描画は続ける。
+    修正: 送り元が一度もないのに「1秒以上パケットが来ていません」と出していた。一度でも受けてから途絶したときだけ出す。すべて停止で VCE 側も止めた食い違いの警告は、2秒待たず消す。
+    修正: 注意の印は、出たときだけ短く点滅し、そのあと点いたままにする。毎秒の件数は直近を少しならして出す。
+    追加: ログの時刻は現地のまま、UTC を併記する。捕捉できない例外と、拒否された Promise も1行残す。
+    変更: 中継の配布は 009。Python 版は、従来の送信開始が成功したあと、または送信を止めたあとも、拒否の文言を残していた。成功と停止で消す。Swift の成功時と同じ。
+    未着手: 受信と VRMA の部位別の分担、途絶後の失効、切り替えの補間、YUCO の再送のずれ。姿勢の経路は v5.4.841 のまま。
 
   v5.4.842 / 2027-01-02 / Super Grok（土台は v5.4.841）
     追加: 中継 008 の状態を、画面端と VMC 欄に出す。印の形は役割、色は状態。問題のときだけ警告の三角と、何が起きたかの文を出す。問題と操作は JSONL に残り、保存できる。中継の受信・送信・すべて停止は、VCE から操作できる。007 は詳細と操作に未対応と出し、操作は出さない。
@@ -2044,7 +2058,7 @@
       }
     })();
   </script>
-  <title>VRM Color Editor - v5.4.842</title>
+  <title>VRM Color Editor - v5.4.844</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3055,7 +3069,8 @@
     .vmc-cell.ok .vmc-glyph { background: #1e3d32; color: #8ee0b0; }
     .vmc-cell.vce .vmc-glyph { background: #1c3a44; color: #7fd0ff; }
     .vmc-cell.off .vmc-glyph { background: #3a4450; color: #9aa3ad; }
-    .vmc-cell.attn .vmc-glyph { background: #3a2a18; color: #ffb74d; animation: vmcBlink 1.4s ease-in-out infinite; }
+    .vmc-cell.attn .vmc-glyph { background: #3a2a18; color: #ffb74d; }
+    .vmc-cell.attn.is-blink .vmc-glyph { animation: vmcBlink 0.45s ease-in-out 3; }
     .vmc-cell.fault .vmc-glyph { background: #3a221c; color: #ff8a80; }
     .vmc-bang { width: 16px; height: 16px; display: inline-flex; color: #ffb74d; flex: 0 0 16px; }
     .vmc-bang svg { width: 16px; height: 16px; }
@@ -3951,7 +3966,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.842</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.844</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5409,7 +5424,9 @@
             <option value="1" selected>1体目</option>
             <option value="2">2体目</option>
           </select></label>
-          <p class="watch-note" id="watchVmcStatus">止まっています。中継を開いたまま押します。受信中は、選んだ体の姿勢と表情をVMCが優先します。もう片方は、今の再生のままです。</p>
+          <label class="watch-row"><input type="checkbox" id="watchVmcLegs"> 脚も VMC</label>
+          <p class="watch-note">既定はオフです。オンでも、VRMAの再生中は腰と脚を動かしません。腰の高さは床に合わせ、送り元の高さは使いません。</p>
+          <p class="watch-note" id="watchVmcStatus">止まっています。中継を開いたまま押します。頭・腕・背骨は受信を使い、腰と脚はVRMAです。もう片方の体は、今の再生のままです。</p>
           <button type="button" class="watch-move" id="watchVmcSend" aria-pressed="false">動きを送る</button>
           <label class="watch-row">送る体<select id="watchVmcSendBody" title="送るのは、選んだ片方だけです">
             <option value="1" selected>1体目</option>
@@ -5423,8 +5440,8 @@
           <label class="watch-row">ポート<input id="watchVmcSendPort" type="number" min="1" max="65535" value="9000" title="clusterのOSC入力は9000です"></label>
           <p class="watch-note" id="watchVmcSendStatus">止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の同じ体も、画面の姿勢を送ります。</p>
           <p class="watch-note">送り元は、このPCの 127.0.0.1、ポート 39539 へ出します。中継を先に起動してから、上のボタンを押します。渡す口は ws://127.0.0.1:39540/ です。Chrome は GitHub Pages のままで使えます。Safari は https のページからこの口を止めることがあるので、そのときは手元のファイルか、手元のサーバで開いてください。</p>
-          <a class="watch-dl" href="vmc-relay/macOS/VMCRelay-Xcode-008.zip" download="VMCRelay-Xcode-008.zip">macOS版をダウンロード</a>
-          <p class="watch-note">VMCRelay-Xcode-008.zip。19,380 バイト。アプリそのものは入っていません。いま動いている中継を止めてから、展開して VMCRelay.xcodeproj を開き、自分の Apple ID で実行します。窓の左が受信、右が送信です。上の ws://127.0.0.1:39540/ は VCE との口で、送り先ではありません。見出しが「VMC中継  008」なら、状態を VCE へ出せます。</p>
+          <a class="watch-dl" href="vmc-relay/macOS/VMCRelay-Xcode-009.zip" download="VMCRelay-Xcode-009.zip">macOS版をダウンロード</a>
+          <p class="watch-note">VMCRelay-Xcode-009.zip。19,377 バイト。アプリそのものは入っていません。いま動いている中継を止めてから、展開して VMCRelay.xcodeproj を開き、自分の Apple ID で実行します。窓の左が受信、右が送信です。上の ws://127.0.0.1:39540/ は VCE との口で、送り先ではありません。見出しが「VMC中継  009」なら、状態を VCE へ出せます。008 も状態は出ますが、従来の送信が成功したあとに拒否の文言が残ることがあります。</p>
           <ul class="watch-zip">
             <li>README.txt … 2,165 バイト</li>
             <li>vmc-relay-xcode/.gitignore … 70 バイト</li>
@@ -5432,12 +5449,12 @@
             <li>vmc-relay-xcode/VMCRelay.xcodeproj/project.pbxproj … 7,283 バイト</li>
             <li>vmc-relay-xcode/VMCRelay.xcodeproj/xcshareddata/xcschemes/VMCRelay.xcscheme … 2,812 バイト</li>
             <li>vmc-relay-xcode/VMCRelay/VMCRelayApp.swift … 9,336 バイト</li>
-            <li>vmc-relay-xcode/VMCRelay/RelayServer.swift … 48,311 バイト</li>
+            <li>vmc-relay-xcode/VMCRelay/RelayServer.swift … 48,353 バイト</li>
           </ul>
-          <a class="watch-dl" href="vmc-relay/Windows/vmc-relay-python-008.zip" download="vmc-relay-python-008.zip">Windows版をダウンロード</a>
-          <p class="watch-note">vmc-relay-python-008.zip。10,541 バイト。展開して start.bat をダブルクリックします。Python 3.8 以降が必要です。初回だけ、同じフォルダで pip install -r requirements.txt を実行します。窓の分け方は macOS 版と同じです。中身は展開後の大きさです。</p>
+          <a class="watch-dl" href="vmc-relay/Windows/vmc-relay-python-009.zip" download="vmc-relay-python-009.zip">Windows版をダウンロード</a>
+          <p class="watch-note">vmc-relay-python-009.zip。10,541 バイト。展開して start.bat をダブルクリックします。Python 3.8 以降が必要です。初回だけ、同じフォルダで pip install -r requirements.txt を実行します。窓の分け方は macOS 版と同じです。中身は展開後の大きさです。</p>
           <ul class="watch-zip">
-            <li>vmc-relay-python/vmc_relay.py … 37,765 バイト</li>
+            <li>vmc-relay-python/vmc_relay.py … 37,827 バイト</li>
             <li>vmc-relay-python/README.md … 1,506 バイト</li>
             <li>vmc-relay-python/requirements.txt … 17 バイト</li>
             <li>vmc-relay-python/start.bat … 331 バイト</li>
@@ -5472,7 +5489,7 @@
           </div>
           <button type="button" class="watch-move" id="watchBoneLockBtn" aria-pressed="false">骨を直接動かす</button>
           <p class="watch-note" id="watchBoneLockNote">始めると、動かせる関節に光る輪が出ます。輪は直径およそ6cmです。輪をクリックすると、一覧でその骨を選んだのと同じです。輪をドラッグすると、その関節の位置を変えます。骨の長さを超えた先へは動きません。向きは「回転」の矢印、位置の矢印は「位置」です。初めは回転の矢印が出ています。</p>
-          <p class="watch-note">カメラトラッキングは描画と別の間隔です。顔も手も、おおよそ毎秒15回です。手の処理が重いときだけ、手は1回おきになります。使うカメラは、内蔵と USB の Web カメラから選べます。解像度も選べます。ムービーでカメラトラッキングは、カメラの代わりにそのファイルを使います。MP4 と WebM が確実です。.mov は H.264 なら開けます。終わると先頭から繰り返します。映像は別の窓です。タブに畳め、閉じてもカメラトラッキングは続きます。名前は、カメラを許可したあとに出ます。左右は鏡のように合わせます。VMCを受けているあいだは、VMCを優先します。鏡とスプラットは、ここではオンにしません。Chrome で使うのが確実です。カメラトラッキングの部品は、ボタンを押したときだけ読み込みます。</p>
+          <p class="watch-note">カメラトラッキングは描画と別の間隔です。顔も手も、おおよそ毎秒15回です。手の処理が重いときだけ、手は1回おきになります。使うカメラは、内蔵と USB の Web カメラから選べます。解像度も選べます。ムービーでカメラトラッキングは、カメラの代わりにそのファイルを使います。MP4 と WebM が確実です。.mov は H.264 なら開けます。終わると先頭から繰り返します。映像は別の窓です。タブに畳め、閉じてもカメラトラッキングは続きます。名前は、カメラを許可したあとに出ます。左右は鏡のように合わせます。同じ体でカメラトラッキングを始めると、VMCの受信は止まります。鏡とスプラットは、ここではオンにしません。Chrome で使うのが確実です。カメラトラッキングの部品は、ボタンを押したときだけ読み込みます。</p>
           <h4><span class="watch-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle class="solid" cx="9" cy="11" r="1.1"/><circle class="solid" cx="15" cy="11" r="1.1"/><path d="M9 15.2c1 1.3 5 1.3 6 0"/></svg></span>表情と目線</h4>
           <p class="watch-note">表情の強さと、カメラを見るかを、別の窓で変えます。</p>
           <button type="button" id="watchFaceOpen">表情と目線を開く</button>
@@ -5763,7 +5780,7 @@
             <span class="cam-mark off" id="camMarkFace" data-tip="顔のカメラトラッキングは外れています"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle class="cut" cx="9" cy="11" r="1.15"/><circle class="cut" cx="15" cy="11" r="1.15"/><path class="cut" d="M8.2 15.1c1.2 1.5 6.4 1.5 7.6 0-.9 1-2.5 1.7-3.8 1.7s-2.9-.7-3.8-1.7z"/></svg><span class="cam-mark-name">顔</span></span>
             <span class="cam-mark off" id="camMarkLeft" data-tip="モデルの左手は、カメラトラッキングもVRMAも外れています"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V6.2a1.3 1.3 0 0 1 2.6 0V11M11.6 10.2V5.4a1.3 1.3 0 0 1 2.6 0V11M14.2 11V7.2a1.3 1.3 0 0 1 2.6 0v5.2c0 2.8-1.8 4.8-4.4 4.8h-.8c-2.6 0-4.4-1.8-4.4-4.4V9.2a1.3 1.3 0 0 1 2.6 0V11"/></svg><span class="cam-mark-name">左</span></span>
             <span class="cam-mark off" id="camMarkRight" data-tip="モデルの右手は、カメラトラッキングもVRMAも外れています"><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="scale(-1,1) translate(-24,0)" d="M9 11V6.2a1.3 1.3 0 0 1 2.6 0V11M11.6 10.2V5.4a1.3 1.3 0 0 1 2.6 0V11M14.2 11V7.2a1.3 1.3 0 0 1 2.6 0v5.2c0 2.8-1.8 4.8-4.4 4.8h-.8c-2.6 0-4.4-1.8-4.4-4.4V9.2a1.3 1.3 0 0 1 2.6 0V11"/></svg><span class="cam-mark-name">右</span></span>
-            <span class="cam-mark-vmc" id="camMarkVmc" hidden data-tip="VMCが優先しています。カメラトラッキングは書いていません">VMC</span>
+            <span class="cam-mark-vmc" id="camMarkVmc" hidden data-tip="同じ体は一つだけです。いまは VMC が書いています">VMC</span>
           </div>
           <div class="cam-hand-tools">
             <label class="watch-row watch-check"><input id="watchWebCamHands" type="checkbox">手もカメラトラッキングする</label>
@@ -6273,7 +6290,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.842';
+    const APP_VERSION = 'v5.4.844';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -11403,7 +11420,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     }
 
     function vceApplyCanonicalHumanoid(vrm) {
-      if (typeof vmcDrives === 'function' && vmcDrives(vrm)) return;
       if (!camAllowCanonical && typeof camOwnsVrm === 'function' && camOwnsVrm(vrm)) return;
       const map = vceCanonicalRest.get(vrm);
       if (!map || !vrm || !vrm.humanoid) return;
@@ -11426,15 +11442,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
       const camRecHere = (typeof camRec !== 'undefined' && camRec.exporting && camRec.tracks && camRec.tracks.has(vrm));
       const camOwns = (typeof camOwnsVrm === 'function' && camOwnsVrm(vrm)) || camRecHere;
-      if (typeof vmcDrives === 'function' && vmcDrives(vrm)) {
-        try { vmcApplyOne(vrm); } catch (_) {}
-        try { if (vrm.nodeConstraintManager && vrm.nodeConstraintManager.update) vrm.nodeConstraintManager.update(); } catch (_) {}
-        try { if (vrm.springBoneManager && vrm.springBoneManager.update) vrm.springBoneManager.update(delta); } catch (_) {}
-        try {
-          if (vrm.materials) vrm.materials.forEach((material) => { if (material && material.update) material.update(delta); });
-        } catch (_) {}
-        return;
-      }
       if (!vceCanonicalPreviewOn() || !vceCanonicalRest.has(vrm)) {
         if (!camOwns) vrm.update(delta);
         else {
@@ -11450,7 +11457,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
       try { if (!camOwns && vrm.humanoid && vrm.humanoid.update) vrm.humanoid.update(); } catch (_) {}
       try { if (!camOwns) vceApplyCanonicalHumanoid(vrm); } catch (_) {}
-      try { if (vrm.expressionManager && vrm.expressionManager.update && !(typeof vmcDrives === 'function' && vmcDrives(vrm))) vrm.expressionManager.update(); } catch (_) {}
+      try { if (vrm.expressionManager && vrm.expressionManager.update) vrm.expressionManager.update(); } catch (_) {}
       try { watchFaceApply(vrm); } catch (_) {}
       try { watchBlinkApply(vrm, delta); } catch (_) {}
       try { if (vrm.nodeConstraintManager && vrm.nodeConstraintManager.update) vrm.nodeConstraintManager.update(); } catch (_) {}
@@ -11948,7 +11955,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       return true;
     }
     function vrmaAdvanceMixers(step) {
-      if (typeof vmcOn !== 'undefined' && vmcOn && typeof vmcBones !== 'undefined' && vmcBones.size && typeof vmcDrives === 'function' && vmcDrives(vrmEdited)) return;
       if (vrmaStepBridge(step)) return;
       const dur = vrmaClipDuration();
       const bridge = vrmaBridgeSeconds();
@@ -12600,7 +12606,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
     }
     function watchBoneLockApply() {
-      if (!watchBoneEditOn || vmcOn || (typeof vrmaWatchOn !== 'undefined' && !vrmaWatchOn)) return;
+      if (!watchBoneEditOn || (typeof vrmaWatchOn !== 'undefined' && !vrmaWatchOn)) return;
       watchBoneHold.forEach((q, node) => {
         if (!node || !q) return;
         node.quaternion.copy(q);
@@ -42674,13 +42680,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       try { watchSceneSkyLayer(); } catch (err) { console.error(err); }
       try { watchSceneVrmReceive(watchSceneFarActive()); } catch (err) { console.error(err); }
       try { vceSyncViewFar(); } catch (err) { console.error(err); }
-      try {
-        if (typeof vmcOn !== 'undefined' && vmcOn && !previewPoseFrozen && !vceHoldAddedSpring && (vmcBones.size || vmcBlends.size)) {
-          if (typeof vmcDrives === 'function' && vmcDrives(vrmEdited)) vmcApplyFace(vrmEdited);
-          if (vrmOriginal && typeof vmcDrives === 'function' && vmcDrives(vrmOriginal)) vmcApplyFace(vrmOriginal);
-          if (typeof watchGuest !== 'undefined' && watchGuest && watchGuest.vrm && typeof vmcDrives === 'function' && vmcDrives(watchGuest.vrm)) vmcApplyFace(watchGuest.vrm);
-        }
-      } catch (_) {}
     }
     function watchAfterRender(camera) {
       if (!vrmaWatchOn || !watchReady || !vrmEdited) return;
@@ -44085,7 +44084,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
               watchMovieStepMaterials(step);
               try { if (typeof watchUpdatePropMixers === 'function') watchUpdatePropMixers(step); } catch (_) {}
               try { vceApplyFaceSliders(); } catch (_) {}
-              try { vmcApplyFrame(); } catch (_) {}
+              try { vmcApplyFrame(step); } catch (_) {}
               if (!camRec.exporting) {
                 try { camApplyFrame(step); } catch (err) { console.error(err); }
               }
@@ -44135,7 +44134,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
             try { if (i === 0) watchGuestStep(0); } catch (_) {}
             if (i === 0) watchMovieStepMaterials(0);
             try { vceApplyFaceSliders(); } catch (_) {}
-            try { vmcApplyFrame(); } catch (_) {}
+            try { vmcApplyFrame(i === 0 ? 0 : step); } catch (_) {}
             if (!camRec.exporting) {
               try { camApplyFrame(i === 0 ? 0 : step); } catch (err) { console.error(err); }
             }
@@ -48507,6 +48506,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
 
 
     let vmcOn = false;
+    let vmcYieldNote = '';
     let vmcSocket = null;
     let vmcRetry = 0;
     let vmcCount = 0;
@@ -48525,6 +48525,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     let vmcLastAddress = '';
     let vmcBones = new Map();
     let vmcBlends = new Map();
+    let vmcBlendAt = 0;
+    let vmcRoot = null;
+    let vmcOwnMap = new Map();
     let vmcBlendFrame = new Map();
     let vmcBlendUsed = 0;
     let vmcMorphHits = 0;
@@ -48655,7 +48658,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
             qx: vmcNum(args[4], 0),
             qy: vmcNum(args[5], 0),
             qz: vmcNum(args[6], 0),
-            qw: vmcNum(args[7], 1)
+            qw: vmcNum(args[7], 1),
+            at: performance.now()
           });
           vmcBoneSeen += 1;
         } else if (String(msg.address || '').toLowerCase().indexOf('/vmc/ext/blend/val') === 0) {
@@ -48672,7 +48676,16 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           if (value > 1) value = 1;
           vmcBlendFrame.set(name, value);
           vmcBlends.set(name, value);
+          vmcBlendAt = performance.now();
           vmcBlendSeen += 1;
+        } else if (String(msg.address || '').toLowerCase() === '/vmc/ext/root/pos' && args.length >= 4) {
+          const named = args[0] && args[0].s != null;
+          vmcRoot = {
+            x: vmcNum(args[named ? 1 : 0], 0),
+            y: vmcNum(args[named ? 2 : 1], 0),
+            z: vmcNum(args[named ? 3 : 2], 0),
+            at: performance.now()
+          };
         } else if (String(msg.address || '').toLowerCase() === '/vmc/ext/blend/apply') {
           vmcBlends = vmcBlendFrame;
           vmcBlendFrame = new Map();
@@ -48773,8 +48786,19 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         vmcSchedule();
       };
     }
+    function vmcSameBodyAsCam() {
+      const vmcGuest = typeof watchWantsGuest === 'function' && watchWantsGuest('watchVmcBody');
+      const camGuest = typeof watchWantsGuest === 'function' && watchWantsGuest('watchCamTrackBody');
+      return vmcGuest === camGuest;
+    }
     function vmcSet(on) {
       const next = !!on;
+      if (next && typeof camOn !== 'undefined' && camOn && vmcSameBodyAsCam()) {
+        vmcYieldNote = '同じ体なので、カメラトラッキングを止めました。';
+        try { camSet(false); } catch (_) {}
+      } else if (!next) {
+        if (!vmcYieldNote || vmcYieldNote.indexOf('受信を止めました') < 0) vmcYieldNote = '';
+      } else if (vmcYieldNote.indexOf('受信を止めました') >= 0) vmcYieldNote = '';
       vmcOn = next;
       if (!vmcOn) {
         window.clearTimeout(vmcRetry);
@@ -48790,10 +48814,13 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         vmcBones.clear();
         vmcBlends.clear();
         vmcBlendFrame = new Map();
+        vmcBlendAt = 0;
+        vmcRoot = null;
+        vmcOwnMap = new Map();
         vmcBlendUsed = 0;
         vmcEyeRefV0.clear();
         vmcEyeRefV1.clear();
-        vmcUi('止まっています。中継を開いたまま押します。受信中は、姿勢と表情をVMCが優先します。');
+        vmcUi(vmcYieldNote || '止まっています。中継を開いたまま押します。頭・腕・背骨は受信を使い、腰と脚はVRMAです。もう片方の体は、今の再生のままです。');
         try { camPaintMarks(); } catch (_) {}
         return;
       }
@@ -49358,14 +49385,55 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       vmcWriteEyesYawPitch(vrm, yaw, pitch);
       vmcRefreshSkin(vrm);
     }
-    function vmcApplyFace(vrm) {
+    function vmcApplyFace(vrm, weight) {
       if (!vrm) return;
+      const w = weight == null ? 1 : weight;
+      if (w <= 0.001) return;
       const v0 = vmcModelIsV0(vrm);
+      const em = vrm.expressionManager;
+      const prevFace = new Map();
+      if (em && em.expressionMap && w < 0.999) {
+        Object.keys(em.expressionMap).forEach((name) => {
+          let value = 0;
+          try { if (typeof em.getValue === 'function') value = em.getValue(name); } catch (_) { value = 0; }
+          if (typeof value !== 'number' || !isFinite(value)) {
+            const expr = em.expressionMap[name];
+            value = expr && typeof expr.weight === 'number' ? expr.weight : 0;
+          }
+          prevFace.set(name, value);
+        });
+      }
+      const prevEyes = {};
+      if (w < 0.999 && vrm.humanoid) {
+        ['leftEye', 'rightEye'].forEach((name) => {
+          let node = null;
+          try { node = vrm.humanoid.getRawBoneNode(name); } catch (_) { node = null; }
+          if (node) prevEyes[name] = node.quaternion.clone();
+        });
+      }
       try { vmcApplyExpressions(vrm); } catch (_) {}
       if (vrm.humanoid) {
         try { vmcApplyGaze(vrm, v0); } catch (_) {}
       }
       vmcFinishExpressions(vrm);
+      if (w >= 0.999) return;
+      if (em && em.setValue) {
+        prevFace.forEach((before, name) => {
+          let now = before;
+          try { if (typeof em.getValue === 'function') now = em.getValue(name); } catch (_) { now = before; }
+          if (typeof now !== 'number' || !isFinite(now)) now = before;
+          try { em.setValue(name, before + (now - before) * w); } catch (_) {}
+        });
+        try { if (em.update) em.update(); } catch (_) {}
+      }
+      Object.keys(prevEyes).forEach((name) => {
+        let node = null;
+        try { node = vrm.humanoid.getRawBoneNode(name); } catch (_) { node = null; }
+        if (!node || !prevEyes[name]) return;
+        node.quaternion.copy(prevEyes[name]).slerp(node.quaternion, w);
+        node.updateMatrix();
+        node.matrixWorldNeedsUpdate = true;
+      });
     }
     function vmcApplyExpressions(vrm) {
       vmcClearTouched(vrm);
@@ -49447,39 +49515,150 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
       vmcWriteLoose(vrm);
     }
+    const VMC_PART_OF = {};
+    [
+      ['head', ['neck', 'head', 'jaw', 'leftEye', 'rightEye']],
+      ['spine', ['spine', 'chest', 'upperChest']],
+      ['leftArm', ['leftShoulder', 'leftUpperArm', 'leftLowerArm', 'leftHand', 'leftThumbMetacarpal', 'leftThumbProximal', 'leftThumbDistal', 'leftIndexProximal', 'leftIndexIntermediate', 'leftIndexDistal', 'leftMiddleProximal', 'leftMiddleIntermediate', 'leftMiddleDistal', 'leftRingProximal', 'leftRingIntermediate', 'leftRingDistal', 'leftLittleProximal', 'leftLittleIntermediate', 'leftLittleDistal']],
+      ['rightArm', ['rightShoulder', 'rightUpperArm', 'rightLowerArm', 'rightHand', 'rightThumbMetacarpal', 'rightThumbProximal', 'rightThumbDistal', 'rightIndexProximal', 'rightIndexIntermediate', 'rightIndexDistal', 'rightMiddleProximal', 'rightMiddleIntermediate', 'rightMiddleDistal', 'rightRingProximal', 'rightRingIntermediate', 'rightRingDistal', 'rightLittleProximal', 'rightLittleIntermediate', 'rightLittleDistal']],
+      ['legs', ['hips', 'leftUpperLeg', 'leftLowerLeg', 'leftFoot', 'leftToes', 'rightUpperLeg', 'rightLowerLeg', 'rightFoot', 'rightToes']]
+    ].forEach((row) => { row[1].forEach((name) => { VMC_PART_OF[name] = row[0]; }); });
+    const VMC_PART_IDS = ['head', 'leftArm', 'rightArm', 'spine', 'legs'];
+    const VMC_PART_LABEL = { head: '頭', leftArm: '左腕', rightArm: '右腕', spine: '背骨', legs: '腰と脚' };
+    const _vmcQin = new THREE.Quaternion();
+    const _vmcQout = new THREE.Quaternion();
+    function vmcLegSideFresh(prefix, now) {
+      let last = 0;
+      ['UpperLeg', 'LowerLeg', 'Foot', 'Toes'].forEach((tail) => {
+        const bone = vmcBones.get(prefix + tail);
+        if (bone && bone.at > last) last = bone.at;
+      });
+      return last > 0 && now - last < 400;
+    }
+    function vmcPartFresh(part, now) {
+      if (part === 'legs') return vmcLegSideFresh('left', now) && vmcLegSideFresh('right', now);
+      let last = part === 'head' ? (vmcBlendAt || 0) : 0;
+      Object.keys(VMC_PART_OF).forEach((name) => {
+        if (VMC_PART_OF[name] !== part || name === 'hips') return;
+        const bone = vmcBones.get(name);
+        if (bone && bone.at > last) last = bone.at;
+      });
+      return last > 0 && now - last < 400;
+    }
+    function vmcPartDecide(st, opt) {
+      const armed = !!(opt.fresh && opt.freshFor >= 200);
+      if (opt.part === 'legs') {
+        if (opt.playing) return { goal: 0, reason: st.goal ? '再生開始' : '' };
+        if (!opt.allowLegs) return { goal: 0, reason: st.goal ? '脚のスイッチ' : '' };
+        if (armed) return { goal: 1, reason: st.goal ? '' : '復帰' };
+        if (!opt.fresh && st.goal) return { goal: 0, reason: '途切れ' };
+        return { goal: st.goal, reason: '' };
+      }
+      if (armed) return { goal: 1, reason: st.goal ? '' : '復帰' };
+      if (!opt.fresh && st.goal) return { goal: 0, reason: '途切れ' };
+      return { goal: st.goal, reason: '' };
+    }
+    function vmcLegSwitch() {
+      const el = document.getElementById('watchVmcLegs');
+      return !!(el && el.checked);
+    }
+    function vmcOwnRow(vrm) {
+      const key = (typeof watchGuest !== 'undefined' && watchGuest && vrm === watchGuest.vrm) ? 'g' : (vrm === vrmOriginal ? 'o' : 'e');
+      let row = vmcOwnMap.get(key);
+      if (!row) {
+        row = { playing: false, ready: false };
+        VMC_PART_IDS.forEach((part) => { row[part] = { weight: 0, goal: 0, freshAt: 0, shown: '' }; });
+        vmcOwnMap.set(key, row);
+      }
+      return row;
+    }
+    function vmcBodyLabel(vrm) {
+      return (typeof watchGuest !== 'undefined' && watchGuest && vrm === watchGuest.vrm) ? '2体目' : '1体目';
+    }
+    function vmcLogOwner(vrm, part, from, to, why) {
+      if (!from || from === to || typeof vmcLogEvent !== 'function') return;
+      if (typeof vrmOriginal !== 'undefined' && vrm === vrmOriginal && typeof vrmEdited !== 'undefined' && vrmEdited && vrm !== vrmEdited) return;
+      vmcLogEvent('owner', {
+        code: 'owner',
+        severity: 'info',
+        text: vmcBodyLabel(vrm) + 'の' + (VMC_PART_LABEL[part] || part) + 'を' + from + 'から' + to + 'へ。' + (why || ''),
+        addr: '',
+        part: part,
+        from: from,
+        to: to,
+        reason: why || ''
+      }, 0);
+    }
+    function vmcPartAdvance(vrm, dt) {
+      const now = performance.now();
+      const row = vmcOwnRow(vrm);
+      const playing = typeof camVrmaPoseOn === 'function' && camVrmaPoseOn(vrm);
+      const allow = vmcLegSwitch();
+      VMC_PART_IDS.forEach((part) => {
+        const st = row[part];
+        const fresh = vmcPartFresh(part, now);
+        if (fresh) { if (!st.freshAt) st.freshAt = now; }
+        else st.freshAt = 0;
+        const decided = vmcPartDecide(st, { part: part, fresh: fresh, freshFor: st.freshAt ? now - st.freshAt : 0, playing: playing, allowLegs: allow });
+        const prevLabel = st.goal ? 'VMC' : (row.playing ? 'VRMA' : '休息');
+        const nextLabel = decided.goal ? 'VMC' : (playing ? 'VRMA' : '休息');
+        let why = decided.reason;
+        if (!why && row.ready && row.playing !== playing && prevLabel !== nextLabel) why = playing ? '再生開始' : '再生停止';
+        if (row.ready && prevLabel !== nextLabel && why) vmcLogOwner(vrm, part, prevLabel, nextLabel, why);
+        st.goal = decided.goal;
+        const step = Math.max(0, dt) / 0.3;
+        if (st.weight < st.goal) st.weight = Math.min(st.goal, st.weight + step);
+        else if (st.weight > st.goal) st.weight = Math.max(st.goal, st.weight - step);
+        st.shown = nextLabel;
+      });
+      row.playing = playing;
+      row.ready = true;
+    }
+    function vmcRawQuat(vrm, name, bone, v0, out) {
+      vmcFillQuat(bone, v0, _vmcQin);
+      const rig = vrm.humanoid && vrm.humanoid._normalizedHumanBones;
+      const pw = rig && rig._parentWorldRotations ? rig._parentWorldRotations[name] : null;
+      const br = rig && rig._boneRotations ? rig._boneRotations[name] : null;
+      if (!pw || !br) return out.copy(_vmcQin);
+      out.copy(pw).invert().multiply(_vmcQin).multiply(pw).multiply(br);
+      if (out.lengthSq() < 1e-8) out.identity();
+      else out.normalize();
+      return out;
+    }
     function vmcApplyOne(vrm) {
-      if (!vrm) return 0;
-      let placed = 0;
-      let normalized = false;
-      const driving = vmcBones.size > 0 || vmcBlends.size > 0;
+      if (!vrm || !vmcDrives(vrm)) return 0;
+      const row = vmcOwnRow(vrm);
       const v0 = vmcModelIsV0(vrm);
+      let placed = 0;
       if (!vrm.humanoid) {
         if (vmcBones.size && !vmcBoneMissText) vmcBoneMissText = '人型なし';
-      } else if (!vmcBones.size) {
-        try { vrm.humanoid.autoUpdateHumanBones = true; } catch (_) {}
       } else {
-        vmcBones.forEach((b, name) => {
+        vmcBones.forEach((bone, name) => {
+          const part = VMC_PART_OF[name];
+          if (!part || name === 'leftEye' || name === 'rightEye') return;
+          const weight = row[part] ? row[part].weight : 0;
+          if (weight <= 0.001) return;
           let found = null;
           try { found = vmcBoneNode(vrm, name); } catch (_) { found = null; }
           if (!found || !found.node) {
             if (!vmcBoneMissText) vmcBoneMissText = name;
             return;
           }
-          if (found.normalized) normalized = true;
           const node = found.node;
           try {
-            if (name === 'leftEye' || name === 'rightEye') {
-              placed += 1;
-              return;
+            vmcRawQuat(vrm, name, bone, v0, _vmcQout);
+            if (weight >= 0.999) node.quaternion.copy(_vmcQout);
+            else node.quaternion.slerp(_vmcQout, weight);
+            if (name === 'hips' && !(typeof camVrmaPoseOn === 'function' && camVrmaPoseOn(vrm))) {
+              const keepY = node.position.y;
+              const now = performance.now();
+              const src = (vmcRoot && vmcRoot.at && now - vmcRoot.at < 400) ? vmcRoot : bone;
+              const tx = v0 ? src.x : -src.x;
+              const tz = v0 ? -src.z : src.z;
+              node.position.x += (tx - node.position.x) * weight;
+              node.position.z += (tz - node.position.z) * weight;
+              node.position.y = keepY;
             }
-            if (v0) {
-              if (name === 'hips') node.position.set(b.x, b.y, -b.z);
-            } else if (name === 'hips') node.position.set(-b.x, b.y, b.z);
-            if (name === 'jaw') {
-              const rest = vmcRestQuat(vrm, 'jaw');
-              if (rest) node.quaternion.copy(rest);
-              else vmcFillQuat(b, v0, node.quaternion);
-            } else vmcFillQuat(b, v0, node.quaternion);
             node.updateMatrix();
             node.matrixWorldNeedsUpdate = true;
             placed += 1;
@@ -49487,15 +49666,19 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
             if (!vmcBoneMissText) vmcBoneMissText = name;
           }
         });
-        try { vrm.humanoid.autoUpdateHumanBones = normalized || placed === 0; } catch (_) {}
         try { if (vrm.scene) vrm.scene.updateMatrixWorld(true); } catch (_) {}
       }
-      if (driving && vrm.lookAt) {
-        if (!vrm.userData) vrm.userData = {};
-        if (!vrm.userData.vmcLookSaved) vrm.userData.vmcLookSaved = { auto: !!vrm.lookAt.autoUpdate };
-        vrm.lookAt.autoUpdate = false;
+      const headW = row.head ? row.head.weight : 0;
+      if (headW > 0.001) {
+        if (vrm.lookAt) {
+          if (!vrm.userData) vrm.userData = {};
+          if (!vrm.userData.vmcLookSaved) vrm.userData.vmcLookSaved = { auto: !!vrm.lookAt.autoUpdate };
+          vrm.lookAt.autoUpdate = false;
+        }
+        vmcApplyFace(vrm, headW);
+      } else {
+        try { vmcReleaseLook(vrm); } catch (_) {}
       }
-      if (driving) vmcApplyFace(vrm);
       return placed;
     }
     function vmcPaintStatus() {
@@ -49514,9 +49697,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       else if (vmcParseFail > 0 && vmcCount === 0) link += '届いた中身を読めません。' + vmcParseSample;
       else if (vmcCount === 0) link += '合図だけで、骨のパケットが来ていません。';
       else link += (vmcLastAddress || '');
+      if (vmcYieldNote) link += vmcYieldNote;
       vmcUi(link);
     }
-    function vmcApplyFrame() {
+    function vmcApplyFrame(step) {
       if (!vmcOn) return;
       vmcBlendUsed = 0;
       vmcMorphHits = 0;
@@ -49530,7 +49714,11 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         if (typeof vrmEdited !== 'undefined' && vrmEdited) list.push(vrmEdited);
         if (typeof vrmOriginal !== 'undefined' && vrmOriginal) list.push(vrmOriginal);
       }
-      list.forEach((vrm) => { try { placed = Math.max(placed, vmcApplyOne(vrm)); } catch (_) {} });
+      const dt = (typeof step === 'number' && step >= 0) ? Math.min(0.1, step) : 0.016;
+      list.forEach((vrm) => {
+        try { vmcPartAdvance(vrm, dt); } catch (_) {}
+        try { placed = Math.max(placed, vmcApplyOne(vrm)); } catch (_) {}
+      });
       vmcApplied = placed;
       vmcPaintStatus();
     }
@@ -49644,7 +49832,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         return;
       }
       vmcSendArmTimer = window.setTimeout(() => {
-        if (vmcSendOn && !vmcSendReady) vmcSendStop('中継が送り先を受け取れません。中継 008 の窓が開いているか確認してください。');
+        if (vmcSendOn && !vmcSendReady) vmcSendStop('中継が送り先を受け取れません。中継の窓が開いているか確認してください。');
       }, 800);
     }
     function vmcSendTake(text) {
@@ -49861,6 +50049,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     });
 
     const VMC_LOG_KEY = 'vce.vmc.log.v1';
+    let vmcRelayWs = 'closed';
     let vmcRelaySock = null;
     let vmcRelayRetry = 0;
     let vmcRelayCaps = false;
@@ -49879,6 +50068,18 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     let vmcRelayBangUntil = 0;
     let vmcRelayStateSig = '';
     let vmcRelayRxSince = 0;
+    let vmcPpsRx = 0;
+    let vmcPpsTx = 0;
+    let vmcRelayBlink = new Map();
+    function vmcPps(which, raw) {
+      const v = Math.max(0, Number(raw) || 0);
+      if (which === 'rx') {
+        vmcPpsRx = vmcPpsRx ? vmcPpsRx * 0.65 + v * 0.35 : v;
+        return Math.round(vmcPpsRx);
+      }
+      vmcPpsTx = vmcPpsTx ? vmcPpsTx * 0.65 + v * 0.35 : v;
+      return Math.round(vmcPpsTx);
+    }
     let vmcLog = [];
     let vmcLogSession = '';
     function vmcLogSessionId() {
@@ -49926,6 +50127,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const snap = vmcLogSnap();
       const row = {
         t: vmcLogStamp(),
+        utc: new Date().toISOString(),
         v: (typeof APP_VERSION !== 'undefined' ? APP_VERSION : ''),
         session: vmcLogSession,
         kind: kind,
@@ -49933,6 +50135,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         severity: problem.severity || 'info',
         text: problem.text || '',
         addr: problem.addr || '',
+        part: problem.part || '',
+        from: problem.from || '',
+        to: problem.to || '',
+        reason: problem.reason || '',
         heldMs: heldMs || 0,
         ws: vmcRelayWs,
         seq: vmcRelayStatus && vmcRelayStatus.seq || 0,
@@ -49999,6 +50205,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       mark.appendChild(vmcMark(kind));
       cell.appendChild(mark);
       cell.appendChild(document.createTextNode(label));
+      if (tone === 'attn' && (vmcRelayBlink.get(kind) || 0) > Date.now()) cell.classList.add('is-blink');
       return cell;
     }
     function vmcRelayProblems() {
@@ -50026,8 +50233,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       if (vmcSendOn && !(tx && tx.on)) add('tx-mismatch', 'attention', 'tx', 'VCEは送る状態ですが、中継の送信が切れているので届きません。', '');
       if (vmcOn && rx && rx.on === false) add('rx-mismatch', 'attention', 'rx', 'VCEは受ける状態ですが、中継の受信が切れているので姿勢は届きません。', '');
       if (rx && rx.on) {
+        const seen = (rx.total > 0) || (rx.sources && rx.sources.length > 0);
         const age = (typeof rx.ageMs === 'number') ? rx.ageMs : null;
-        const quiet = age == null ? (vmcRelayRxSince && Date.now() - vmcRelayRxSince > 1000) : age > 1000;
+        const quiet = seen && (age == null ? (vmcRelayRxSince && Date.now() - vmcRelayRxSince > 1000) : age > 1000);
         if (quiet) add('rx-silent', 'attention', 'rx', '受信は入っていますが、1秒以上パケットが来ていません。', rx.sources && rx.sources[0] ? (rx.sources[0].host + ':' + rx.sources[0].port) : '');
         if (rx.sources && rx.sources.length > 1) add('rx-multi', 'attention', 'rx', '送り元が複数あります。39539 へ出しているアプリを確認してください。', rx.sources.map((s) => s.host + ':' + s.port).join(' '));
       }
@@ -50045,6 +50253,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         if (!vmcRelayActive.has(code)) {
           vmcRelayActive.set(code, { code: p.code, severity: p.severity, icon: p.icon, text: p.text, addr: p.addr, since: now });
           if (p.severity === 'fault') vmcRelayBangUntil = now + 700;
+          if (p.severity === 'attention') vmcRelayBlink.set(p.icon, now + 1500);
           vmcLogEvent('raise', p, 0);
         } else {
           const cur = vmcRelayActive.get(code);
@@ -50056,7 +50265,9 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       });
       Array.from(vmcRelayActive.keys()).forEach((code) => {
         if (want.has(code)) return;
-        const immediate = code === 'relay-down' || code === 'status-stale';
+        const rxLive = !!(vmcRelayStatus && vmcRelayStatus.receive && vmcRelayStatus.receive.on);
+        const stopped = (code === 'rx-mismatch' && !vmcOn) || (code === 'tx-mismatch' && !vmcSendOn) || (code === 'rx-silent' && !rxLive);
+        const immediate = code === 'relay-down' || code === 'status-stale' || stopped;
         if (!immediate) {
           if (!vmcRelayArm.has(code)) vmcRelayArm.set(code, now + 2000);
           if (now < vmcRelayArm.get(code)) return;
@@ -50084,6 +50295,11 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const faultIcons = {};
       ranked.forEach((p) => { if (!faultIcons[p.icon]) faultIcons[p.icon] = p.severity; });
       const toneOf = (icon, base) => faultIcons[icon] === 'fault' ? 'fault' : (faultIcons[icon] === 'attention' ? 'attn' : base);
+      const stNow = vmcRelayStatus;
+      const rxNow = stNow && stNow.receive;
+      const txNow = stNow && stNow.send;
+      const rxShown = (rxNow && rxNow.on) ? vmcPps('rx', rxNow.pps) : (vmcPpsRx = 0);
+      const txShown = (txNow && txNow.on) ? vmcPps('tx', txNow.pps) : (vmcPpsTx = 0);
       const strip = document.getElementById('vmcRelayStrip');
       if (strip) {
         strip.replaceChildren();
@@ -50096,17 +50312,23 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           strip.appendChild(vmcCell('relay', 'attn', '未対応の中継'));
           strip.appendChild(vmcCell('link', vmcRelayWs === 'open' ? 'ok' : 'fault', vmcRelayWs === 'open' ? '接続中' : '再接続中'));
         } else {
-          const ver = (st && st.version) || vmcRelayVersion || '008';
+          const ver = (st && st.version) || vmcRelayVersion || '009';
           const src = (rx && rx.sources && rx.sources[0]) ? (rx.sources[0].host + ':' + rx.sources[0].port) : '';
           strip.appendChild(vmcCell('relay', toneOf('relay', 'ok'), ver));
           strip.appendChild(vmcCell('link', toneOf('link', vmcRelayWs === 'open' ? 'ok' : 'fault'), vmcRelayWs === 'open' ? '接続中' : '再接続中'));
-          strip.appendChild(vmcCell('rx', toneOf('rx', rx && rx.on ? 'ok' : 'off'), '受信 ' + ((rx && rx.on && typeof rx.pps === 'number') ? rx.pps : (rx && rx.on ? '入' : '切'))));
+          strip.appendChild(vmcCell('rx', toneOf('rx', rx && rx.on ? 'ok' : 'off'), '受信 ' + ((rx && rx.on) ? rxShown : '切')));
           const dest = tx && tx.on ? ((tx.host || '') + ':' + (tx.port || '')) : '送信切';
           strip.appendChild(vmcCell('tx', toneOf('tx', tx && tx.on ? 'ok' : 'off'), dest));
           const rxBody = document.getElementById('watchVmcBody');
           const txBody = document.getElementById('watchVmcSendBody');
           if (vmcOn) strip.appendChild(vmcCell('apply', 'vce', (rxBody && rxBody.value === '2' ? '2' : '1') + '体へ'));
           if (vmcSendOn) strip.appendChild(vmcCell('shown', 'vce', (txBody && txBody.value === '2' ? '2' : '1') + '体から'));
+        }
+        if (vmcYieldNote) {
+          const heldNote = document.createElement('span');
+          heldNote.className = 'vmc-strip-note';
+          heldNote.textContent = vmcYieldNote;
+          strip.appendChild(heldNote);
         }
         if (top) {
           const bang = document.createElement('span');
@@ -50131,12 +50353,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           const rx = st.receive || {};
           const tx = st.send || {};
           const src = (rx.sources && rx.sources[0]) ? (rx.sources[0].host + ':' + rx.sources[0].port) : '送り元はまだありません';
-          lines.push('中継 ' + (st.version || '008') + '　' + (vmcRelayWs === 'open' ? '接続中' : '再接続中') + '　接続 ' + (st.clients || 0));
-          lines.push('受信 ' + (rx.on ? '入' : '切') + '　' + src + '　' + (rx.pps || 0) + '件/秒　合計 ' + (rx.total || 0));
+          lines.push('中継 ' + (st.version || '009') + '　' + (vmcRelayWs === 'open' ? '接続中' : '再接続中') + '　接続 ' + (st.clients || 0));
+          lines.push('受信 ' + (rx.on ? '入' : '切') + '　' + src + '　' + rxShown + '件/秒　合計 ' + (rx.total || 0));
           const live = tx.on ? (tx.host + ':' + tx.port) : (vmcRelayPrimary ? ('自動 ' + vmcRelayPrimary + ':' + (typeof vmcSendPort === 'function' ? vmcSendPort() : '9000')) : '送り先はまだありません');
-          lines.push('送信 ' + (tx.on ? '入' : '切') + '　' + live + (tx.on ? ('　' + (tx.pps || 0) + '件/秒') : ''));
+          lines.push('送信 ' + (tx.on ? '入' : '切') + '　' + live + (tx.on ? ('　' + txShown + '件/秒') : ''));
           let pose = 'VRMA';
-          if (vmcOn) pose = 'VMCの受信';
+          if (vmcOn) pose = '頭・腕・背骨はVMC、腰と脚はVRMA';
           else if (typeof camOn !== 'undefined' && camOn) pose = 'カメラトラッキング';
           lines.push('画面の姿勢は ' + pose + ' です。');
         }
@@ -50273,6 +50495,20 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       return { host: host, port: port, preset: 'cluster' };
     }
     function vmcRelayStart() {
+      if (!window.__vmcLogHook) {
+        window.__vmcLogHook = true;
+        window.addEventListener('error', (ev) => {
+          try {
+            vmcLogEvent('raise', { code: 'exception', severity: 'fault', text: String(ev.message || 'error') + ' @' + (ev.filename || '') + ':' + (ev.lineno || 0), addr: '' }, 0);
+          } catch (_) {}
+        });
+        window.addEventListener('unhandledrejection', (ev) => {
+          try {
+            const reason = ev.reason && (ev.reason.message || ev.reason);
+            vmcLogEvent('raise', { code: 'rejection', severity: 'fault', text: String(reason || 'rejection'), addr: '' }, 0);
+          } catch (_) {}
+        });
+      }
       vmcLogLoad();
       if (!document.getElementById('vmcRelayStrip')) {
         const strip = document.createElement('div');
@@ -50303,7 +50539,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       vmcRelayConnect();
       window.setInterval(vmcRelayPaint, 500);
     }
-    vmcRelayStart();
 
 
     let camOn = false;
@@ -50579,7 +50814,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     }
     function camMarkTip(kind, mode) {
       const who = kind === 'face' ? '顔' : (kind === 'left' ? 'モデルの左手' : 'モデルの右手');
-      if (camVmcBlocks()) return who + 'は書いていません。VMCが優先しています。';
+      if (camVmcBlocks()) return who + 'は書いていません。同じ体は、後から入れた方が使います。';
       if (kind === 'face' && camOn && !camNeutral) return '正面を覚えています。カメラを見てください。';
       if (mode === 'cam') return who + 'をカメラトラッキングしています。';
       if (mode === 'hold') return who + 'は映っていません。最後の' + (kind === 'face' ? '頭と表情' : '姿勢') + 'を保っています。';
@@ -52323,6 +52558,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     async function camSet(on) {
       const gen = ++camGen;
       if (on) {
+        if (typeof vmcOn !== 'undefined' && vmcOn && typeof vmcSameBodyAsCam === 'function' && vmcSameBodyAsCam()) {
+          vmcYieldNote = '同じ体なので、VMCの受信を止めました。';
+          try { vmcSet(false); } catch (_) {}
+        }
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
           camUi('このブラウザはカメラを開けません。Chrome で開いてください。');
           return;
@@ -52380,7 +52619,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         try { camPaintHandTools(); } catch (_) {}
         try { camPaintMarks(); } catch (_) {}
         if (typeof camRec !== 'undefined' && camRec.recording) camRecStop();
-        camUi('止まっています。このパソコンのカメラで、顔の向きとまばたきと口の形をトラッキングします。');
+        camUi((vmcYieldNote && vmcYieldNote.indexOf('カメラトラッキングを止めました') >= 0) ? vmcYieldNote : '止まっています。このパソコンのカメラで、顔の向きとまばたきと口の形をトラッキングします。');
       }
       camUi();
       try { watchCamLivePaint(); } catch (_) {}
@@ -52388,6 +52627,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     }
     async function camSetMovie(file) {
       const gen = ++camGen;
+      if (typeof vmcOn !== 'undefined' && vmcOn && typeof vmcSameBodyAsCam === 'function' && vmcSameBodyAsCam()) {
+        vmcYieldNote = '同じ体なので、VMCの受信を止めました。';
+        try { vmcSet(false); } catch (_) {}
+      }
       camDetachVideo();
       camOn = true;
       camOwnFade = 0;
@@ -53433,11 +53676,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function watchGuestStep(delta) {
       if (!watchGuest.on || !watchGuest.vrm || !vrmaWatchOn) return;
       const dt = delta > 0 ? delta : 0;
-      const vmcHere = typeof vmcOn !== 'undefined' && vmcOn && typeof vmcBones !== 'undefined' && vmcBones.size && vmcDrives(watchGuest.vrm);
       if (typeof camGuardHumanoid === 'function') {
         try { camGuardHumanoid(watchGuest.vrm); } catch (_) {}
       }
-      if (watchGuest.mixer && !vmcHere) {
+      if (watchGuest.mixer) {
         let scale = 1;
         if (typeof watchMovieBusy !== 'undefined' && watchMovieBusy) scale = typeof watchMovieRate === 'function' ? watchMovieRate() : 1;
         else if (typeof vrmaUserPaused !== 'undefined' && vrmaUserPaused) scale = 0;
@@ -53941,7 +54183,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           if (vrmEdited) vceUpdateVrmPreview(vrmEdited, step);
           if (vrmOriginal) vceUpdateVrmPreview(vrmOriginal, step);
           try { watchGuestStep(step); } catch (_) {}
-          try { vmcApplyFrame(); } catch (_) {}
+          try { vmcApplyFrame(step); } catch (_) {}
           try { camApplyFrame(step); } catch (err) { console.error(err); }
           try { vceApplyFaceSliders(); } catch (_) {}
           try { watchLookRepaint(); } catch (_) {}
@@ -55525,6 +55767,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       guideShow();
     }
 
+    try { vmcRelayStart(); } catch (err) { console.error(err); }
     animate();
     if (window.__bootDone) window.__bootDone();
     window.__vceGetActiveAttachGroup = getActiveAttachGroup;
