@@ -2,7 +2,7 @@
 <!-- 
   ==================================================
   VRM Color Editor
-  Version: v5.4.839-PRO
+  Version: v5.4.841-PRO
   Description: Watch Guest Rest Order, Watch Exit Camera Window, Watch Camera Pose Record Fix, Watch Camera Pose Record, Trial Guide, YUCO Sample VRM Not CC0, Watch Guest VRM Beta, Seagull Pair Sample GLB, Loop Auto Align Beta, Watch Loop Panel, Orbit Lap Ease, Slide Returns To Center, Picture Shadow Opacity, Watch Shadow Soft And Picture Frame, Watch Movie Straight Through, Watch Scene Json, Watch Movie Name Field, Watch Movie Uses Continue Export Name, Watch Movie Progress Bar, Picture Shadow Meets The Feet, Watch Movie Includes Loop Return, Watch Movie Export At Fixed 30fps, Watch Gizmos Hide On Every Exit Path, Not Only Escape, Camera Far Fifty Percent, Watch Motes Bounce On Floor And Stage, Watch Motes Bounce During Movie Export, Merge Fixed Data Into This Html, Merge Fixed Text File, Watch Motes Bounce On Body Colliders, Part Frame Follows Skinned Pose, Body Mesh Export Group, Body Parts On Node Graph, Sound Export Hold Note, Solid Color Keeps Original, Keep Single Sided Parts, Thin Sheet Double Side Option, Watch Loads Many GLB, Safari Watch Movie Mp4, Watch Floor Uses Stage Root, Safari Save Leaves Fullscreen, Picture Shadow Every Other Frame, Safari Save Needs A Second Press, Planar Shadow Smooth Blur And Shared Opacity, Watch Non Chrome Mp4 Note, Face Expression Sliders, Face Expression Strength In File, Blend Shape Tab, Blend Shape Note Shorter, Safari Movie Encode Proof, Watch Color Pop Above, Watch File Keeps Mode, Force Single Side On Load, Vpo Flip Single Side, Watch Movie Auto Download, Watch Fullscreen Frame Rate, Watch Sky Poly Haven, Watch Panel Title And Poly Haven Credit, Watch Sky Wait Bar, Watch Sky Texture Not Raw, Watch Panel Above Color, Watch Panel Height, Planar Shadow Behind Model, Watch Grid Move, Watch Sky Catalog Float, Watch Sky Yaw Actually Turns, Watch Sky Spin Options, Watch Sky Thumb Crop, Watch Resize Grip Stable, Sky List Thumb Same Crop, Watch Face And LookAt, Watch LookAt Rest After Turn, Watch Eyes Follow Camera, Eye Curve Reaches Full Angle, Watch Mode Button On Top Bar, Watch Gizmo Handles And Wind Arrow, Watch Grid Toggle And Sky Grade, Watch Floor Grid Wording, Watch Auto Camera, Watch Sky On Stage GLB, Watch Shade Choice, Built In Cyber Stage, Watch Floor Reflector, Watch Mirror Noise, Watch Vmc Receive, Watch Vmc Pose After Canonical, Watch Movie Keeps Vmc Pose, Watch Mirror Grade, Samples Folder, Local Or Web Detect, Baked Samples List, Watch Stage Camera Focus, Local Sky HDR, Finnish Winter Sample, Watch Focus Gizmo Fix, Xmas Table Sample, Watch Prop Shadow, Watch Prop Shadow Grade, Watch Movie Motion Blur, Samples Folder Paths And Progress, Atoll Sunset Skies, Samples Progress For Every File, Built-in Stage v2, Watch Focus Gizmo Steady, One Samples Progress Bar, Camera Orbit Clock Switch, Camera Path Curve, Path Point Height, Path Curve Always Drawn, No Dummy Path Dots, Path Group Gizmo, Sky Export Color, Movie Progress, Movie Color Matches The Screen, Watch Movie Gaze Before Draw, Samples Progress One Line, Path Points On Edited View, Straight Export Bar Only, New Sample Skies And Stages, Camera Fov Home, Bloom Off, Path Line Switch, Auto Camera Button, Cat Sample GLBs, Sample Sky Thumbs, Sky List Divider, Deep Space Sample Skies, Watch Section Icons, Sky Infinite Switch, Infinite Sky In Mirror, Sky Pole Soften, Camera Fov Lock And Lateral Slide, Orbit And Slide Exclusive, Circle And Path Exclusive, Slide End Gizmos, Watch Prop Gizmo, Garden Faces, Samples Download Ring, Loop Align Window Shown, Loop Drag Grip, New Year Dawn Skies, Underwater Reef Skies, Green Sea Turtle GLB, No Fullscreen Watch, Movie Frame On Canvas, Night Train Window v4, Train Exit Restore, Slide Clock, VRMA Preset Credit, Seated Train VRMA Samples, Watch VRM Tune, Skinned Face Cull, Night Train Both Windows, Train Banner Hover, Mirror Keeps VRoid Eyes, Window Reflection Sharp, VRoid Eye Depth, One Window Reflects, Phone YUCO Guide, Either YUCO, Charm Spring Once, Shade Range Offset, Stage Mirror Screen Size, Watch Focus Point, Slide Height And Reach, Loop Row Slide, Swan Sample Redraw, Watch Blink, Watch Splat Brush, Splat Library Inside Html, Splat Draws After Sky, Splat Readback And Dense Center, Splat Shader Precision, Splat Gizmo And Brush Ring, Splat Gizmo Brace, Splat Erase Click And Trim, Splat Keep Distance Slider, Splat Hides Outside Watch, Safari Color Slider, Tint Color Button, Tint Sliders Vertical, Color History In Tabs, Float Tint Vertical, Float Blend Color And Opacity, Guide Hides Colliders, Guide Movie Two Steps, Watch Panel Tabs, White Patrol Cat Sample, VMC Relay Downloads, Navigator Mode, Navigator Position, Navigator Movie Seconds, VMC Pose Owns Eyes, VMC VRM1 Joint Direction, VMC Eyes Not Crossed, VMC Lip Sync, Watch Webcam Track, VMC Face Blink Mouth Gaze, VMC Link Silence, VMC Status While Receiving, VMC Status Ticker, VMC Bone Apply Count, VMC Gaze And Morph Gain, VMC Eyes Not Pinned Sideways, VMC Eye Delta From Sender, VMC VRM1 Bone Pitch, VMC VRM1 Eye Same Rotation, VMC VRM1 Normalized Bones, VMC VRM1 Rotation Direction, VMC VRM1 Raw Bones Again, VMC VRM1 Head Pitch Sign, VMC VRM1 Yaw And Arm Swing, Watch Camera Yaw And Finger Bend, Watch Camera V0 And V1, Watch Camera Yaw From The Picture, Watch Camera Arms Follow The Hands, Watch Camera Device Choice, Watch Camera Resolution Choice, Watch Camera Preview Window, Watch Camera Mirror Eyes Blink Roll, Watch Camera Hand Mirror X And Palm Curl, Watch Camera Wrist Follows Hand, Watch Camera Hand Beside Face, Watch Camera Tab Title, Watch Camera Movie File, Watch Camera Hand Hold Then Rest, Watch Camera Hand Face Sliders, Watch Camera Hand Swap Button, Watch Camera Hand Shown Clamp, Watch Camera Hand Height Independent, VMC VRM1 ReverseX Quaternion, Watch Pose VRMA Export, Watch Camera Bone Gizmo Lock, Watch Bone Joint Rings
   ==================================================
 -->
@@ -12,6 +12,12 @@
   ==================================================
   鉄則 / 2026-11-11 / Super Grok
     編集する前に、そのファイルの控えを artifacts に残し、控えがあることを確認してから直す。提出前に、構文チェックと、ワークスペースの整合を済ませる。整合とは、public の本体と、artifacts の名前付き差分の、版番号と大きさが一致すること。古い版のファイルは消さない。
+
+  v5.4.841 / 2027-01-02 / Super Grok（土台は v5.4.840）
+    修正: 受信中の同じ体は送らない、としていた。外から受けた姿勢が cluster へ出ていなかった。受信中でも、画面に出ている姿勢を送る。中継の 39539 へ戻す輪は、中継側で止めたまま。
+
+  v5.4.840 / 2027-01-02 / Super Grok（土台は v5.4.839）
+    修正: 「手が消えたら止めたまま」は、チェックの向きは合っていた。VRMA があるときだけ、入れても腕がすぐ VRMA に戻り、外すと 2 秒止まって見えていた。入れたときは、消えた手の最後の腕と指を残す。外したときは、これまでどおり 2 秒後から VRMA へ戻す。
 
   v5.4.839 / 2027-01-02 / Super Grok（土台は v5.4.838）
     修正: 親指を Unity の名前で送る。実行時は 0.x も 1.0 も Metacarpal / Proximal / Distal なので、版では分けない。送るときは Metacarpal を Proximal、Proximal を Intermediate、Distal はそのまま。受けたときはその逆。cluster では未確認。
@@ -2035,7 +2041,7 @@
       }
     })();
   </script>
-  <title>VRM Color Editor - v5.4.839</title>
+  <title>VRM Color Editor - v5.4.841</title>
   <style>
     html, body {
       margin: 0; padding: 0; overflow: hidden;
@@ -3922,7 +3928,7 @@
   <div id="app">
     <div id="guiPanel">
       <div id="panelHead">
-        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.839</small></h3>
+        <h3>🎨 VRM 色彩編集ツール <small id="appVersionLabel" style="color:#aaa;">v5.4.841</small></h3>
         <div id="libStatusLine" style="font-size:11px; color:#90caf9; margin:0; line-height:1.5;">作業中: …</div>
         <div id="clusterLimitBanner" style="display:none;"></div>
       </div>
@@ -5376,7 +5382,7 @@
           </select></label>
           <label class="watch-row" id="watchVmcSendHostRow" hidden>アドレス<input id="watchVmcSendHost" type="text" inputmode="decimal" placeholder="clusterのOSC設定のアドレス" autocomplete="off" spellcheck="false"></label>
           <label class="watch-row">ポート<input id="watchVmcSendPort" type="number" min="1" max="65535" value="9000" title="clusterのOSC入力は9000です"></label>
-          <p class="watch-note" id="watchVmcSendStatus">止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の体は送りません。</p>
+          <p class="watch-note" id="watchVmcSendStatus">止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の同じ体も、画面の姿勢を送ります。</p>
           <p class="watch-note">送り元は、このPCの 127.0.0.1、ポート 39539 へ出します。中継を先に起動してから、上のボタンを押します。渡す口は ws://127.0.0.1:39540/ です。Chrome は GitHub Pages のままで使えます。Safari は https のページからこの口を止めることがあるので、そのときは手元のファイルか、手元のサーバで開いてください。</p>
           <a class="watch-dl" href="vmc-relay/macOS/VMCRelay-Xcode-007.zip" download="VMCRelay-Xcode-007.zip">macOS版をダウンロード</a>
           <p class="watch-note">VMCRelay-Xcode-007.zip。16,729 バイト。アプリそのものは入っていません。いま動いている中継を止めてから、展開して VMCRelay.xcodeproj を開き、自分の Apple ID で実行します。窓の左が受信、右が送信です。上の ws://127.0.0.1:39540/ は VCE との口で、送り先ではありません。「動きを送る」は、このパソコンの今のアドレスと、ポート 9000 を中継へ渡します。</p>
@@ -6228,7 +6234,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     import { VRMLoaderPlugin, VRMMetaLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
     import { MToonMaterial } from '@pixiv/three-vrm-materials-mtoon';
     import { createVRMAnimationClip, VRMAnimationLoaderPlugin, VRMLookAtQuaternionProxy } from '@pixiv/three-vrm-animation';
-    const APP_VERSION = 'v5.4.839';
+    const APP_VERSION = 'v5.4.841';
     (function initExportDebugBox() {
       const gate = document.getElementById('vceExportDebug');
       const box = document.getElementById('vceExportDebugBox');
@@ -49544,7 +49550,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         btn.classList.remove('is-on');
         btn.textContent = '動きを送る';
       }
-      vmcSendStatus(note || '止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の体は送りません。');
+      vmcSendStatus(note || '止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の同じ体も、画面の姿勢を送ります。');
       window.clearTimeout(vmcSendRetryTimer);
       window.clearTimeout(vmcSendArmTimer);
       vmcSendRetryTimer = 0;
@@ -49643,7 +49649,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     }
     function vmcSendSet(on) {
       if (!on) {
-        vmcSendStop('止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の体は送りません。');
+        vmcSendStop('止まっています。送るたびに、このパソコンの今のアドレスを使います。ポートは 9000 です。cluster の表示と違えば、手入力にします。受信中の同じ体も、画面の姿勢を送ります。');
         return;
       }
       if (typeof vrmaWatchOn !== 'undefined' && !vrmaWatchOn) {
@@ -49653,10 +49659,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const vrm = vmcSendVrm();
       if (!vrm) {
         vmcSendStop(watchWantsGuest('watchVmcSendBody') ? '2体目がありません。' : '送る体がありません。');
-        return;
-      }
-      if (typeof vmcDrives === 'function' && vmcDrives(vrm)) {
-        vmcSendStop('受信中の体は送りません。受けるを切るか、もう片方を選んでください。');
         return;
       }
       vmcSendOn = true;
@@ -49698,7 +49700,7 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
     function vmcSendShownQuat(vrm, name, out) {
       let norm = null;
       try { norm = vrm.humanoid.getNormalizedBoneNode(name); } catch (_) { norm = null; }
-      const owned = typeof camOwnsVrm === 'function' && camOwnsVrm(vrm);
+      const owned = (typeof camOwnsVrm === 'function' && camOwnsVrm(vrm)) || (typeof vmcDrives === 'function' && vmcDrives(vrm));
       if (!owned) {
         if (norm) out.copy(norm.quaternion);
         else out.identity();
@@ -49730,14 +49732,6 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       }
       const vrm = vmcSendVrm();
       if (!vrm || !vrm.humanoid || !vrm.humanoid.getNormalizedBoneNode) return;
-      if (typeof vmcDrives === 'function' && vmcDrives(vrm)) {
-        const nowHold = performance.now();
-        if (nowHold - vmcSendUiAt > 250) {
-          vmcSendUiAt = nowHold;
-          vmcSendStatus('受信中の体は送りません。受けるを切るか、もう片方を選んでください。');
-        }
-        return;
-      }
       const now = performance.now();
       if (now - vmcSendAt < 33) return;
       vmcSendAt = now;
@@ -49752,6 +49746,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         try { node = vrm.humanoid.getNormalizedBoneNode(pair[0]); } catch (_) { node = null; }
         if (!node) return;
         const q = vmcSendShownQuat(vrm, pair[0], _vmcSendQn);
+        let posNode = node;
+        if ((typeof camOwnsVrm === 'function' && camOwnsVrm(vrm)) || (typeof vmcDrives === 'function' && vmcDrives(vrm))) {
+          let raw = null;
+          try { raw = vrm.humanoid.getRawBoneNode(pair[0]); } catch (_) { raw = null; }
+          if (raw) posNode = raw;
+        }
         let x = 0;
         let y = 0;
         let z = 0;
@@ -49760,8 +49760,8 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
         let qz;
         let qw;
         if (pair[0] === 'hips') {
-          if (v0) { x = node.position.x; y = node.position.y; z = -node.position.z; }
-          else { x = -node.position.x; y = node.position.y; z = node.position.z; }
+          if (v0) { x = posNode.position.x; y = posNode.position.y; z = -posNode.position.z; }
+          else { x = -posNode.position.x; y = posNode.position.y; z = posNode.position.z; }
         }
         if (v0) { qx = q.x; qy = q.y; qz = -q.z; qw = -q.w; }
         else { qx = -q.x; qy = q.y; qz = q.z; qw = -q.w; }
@@ -51333,7 +51333,10 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
       const dt = Math.max(0.001, camPlaceStep);
       const follow = 1 - Math.exp(-8 * dt);
       ['left', 'right'].forEach((side) => {
+        const st = camArmState[side];
+        const lost = !!(st && st.lostFor != null);
         const live = !!(camHandsOn && aimed && aimed[side] && !lowering);
+        const holdLost = !lowering && lost && camHandStay;
         camArmBoneNames(side).forEach((name) => {
           const stash = mem[name];
           if (!stash) return;
@@ -51342,6 +51345,12 @@ window.__VRMA_PRESETS=[{"id":"VRMA_01","name":"プリセット 1（VRMA_01）","
           if (!node) return;
           let shown = camShownGet(vrm, name);
           if (!shown) return;
+          if (holdLost && !live) {
+            node.quaternion.copy(shown);
+            node.updateMatrix();
+            node.matrixWorldNeedsUpdate = true;
+            return;
+          }
           if (live) _camHDesired.copy(node.quaternion);
           else _camHDesired.copy(stash);
           if (shown.dot(_camHDesired) < 0) camQuatFlip(_camHDesired);
